@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-11-28T08:46:08+00:00",
-    "generated_at_display": "2026-11-28 16:46 CST",
+    "generated_at": "2026-11-29T08:30:36+00:00",
+    "generated_at_display": "2026-11-29 16:30 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -14,98 +14,21 @@
       "AI news RSS: HTTPError: 429 Client Error: Too Many Requests for url: https://venturebeat.com/category/ai/feed/"
     ],
     "notices": [],
-    "candidate_pool_size": 38,
+    "candidate_pool_size": 29,
     "pool_by_source": {
-      "GitHub": 15,
+      "GitHub": 11,
       "Hacker News": 15,
-      "Product Hunt": 8
+      "Product Hunt": 3
     },
     "pool_by_type": {
       "OpenClaw型": 17,
-      "其他Agent": 13,
-      "Manus型": 8
+      "Manus型": 3,
+      "其他Agent": 9
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
   },
   "candidates": [
-    {
-      "id": "github-fe56798bfd7e",
-      "source": "GitHub",
-      "name": "w01fb0ss/PiBot",
-      "url": "https://github.com/w01fb0ss/PiBot",
-      "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
-      "published_at": "2026-11-21T06:54:24Z",
-      "discovered_at": "2026-11-28T08:46:04+00:00",
-      "author": "w01fb0ss",
-      "metrics": {
-        "stars": 688,
-        "forks": 101,
-        "open_issues": 7,
-        "watchers": 688
-      },
-      "tags": [
-        "agent",
-        "ai-agent",
-        "ai-agents",
-        "ai-assistant",
-        "android",
-        "automation",
-        "chatgpt",
-        "coding-agent",
-        "computer-use",
-        "desktop-app",
-        "electron",
-        "llm",
-        "local-first",
-        "mcp",
-        "multi-agent",
-        "ollama",
-        "openai",
-        "privacy",
-        "self-hosted",
-        "typescript"
-      ],
-      "evidence": [
-        "+24 stars since last run",
-        "688 GitHub stars",
-        "101 forks",
-        "Created 2026-11-21"
-      ],
-      "raw_text": "w01fb0ss/PiBot Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi. agent ai-agent ai-agents ai-assistant android automation chatgpt coding-agent computer-use desktop-app electron llm local-first mcp multi-agent ollama openai privacy self-hosted typescript",
-      "opportunity_type": "OpenClaw型",
-      "score": 77.2,
-      "dimension_scores": {
-        "growth_speed": 90.8,
-        "agent_innovation": 68,
-        "community_signal": 100.0,
-        "api_consumption_potential": 71,
-        "commercialization": 18,
-        "kimi_strategic_fit": 65
-      },
-      "recommended_action": "立即联系",
-      "reason_to_contact_now": "+24 stars since last run；688 GitHub stars；101 forks；local-first multi-agent desktop平台，支持MCP和多种模型接入",
-      "commercial_summary": "本地优先多Agent桌面框架，MCP生态位明确，可争取成为默认模型Provider或联合推广",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分 + kimi-k2.6判断",
-      "metadata": {
-        "language": "TypeScript",
-        "updated_at": "2026-11-28T07:30:13Z",
-        "homepage": "https://pibot.space",
-        "agent_keyword_hits": [
-          "ai agent",
-          "computer use",
-          "mcp",
-          "multi-agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "self-hosted"
-        ],
-        "metric_delta": 24.0,
-        "metric_velocity_per_day": 24.81302875468176
-      }
-    },
     {
       "id": "github-9956e220e2c1",
       "source": "GitHub",
@@ -113,13 +36,13 @@
       "url": "https://github.com/nexu-io/opengame",
       "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "published_at": "2026-11-25T10:35:45Z",
-      "discovered_at": "2026-11-28T08:46:04+00:00",
+      "discovered_at": "2026-11-29T08:30:32+00:00",
       "author": "nexu-io",
       "metrics": {
-        "stars": 2526,
-        "forks": 397,
+        "stars": 3139,
+        "forks": 469,
         "open_issues": 79,
-        "watchers": 2526
+        "watchers": 3139
       },
       "tags": [
         "agent-skills",
@@ -144,9 +67,9 @@
         "wechat-minigame"
       ],
       "evidence": [
-        "+881 stars since last run",
-        "2,526 GitHub stars",
-        "397 forks",
+        "+613 stars since last run",
+        "3,139 GitHub stars",
+        "469 forks",
         "Created 2026-11-25"
       ],
       "raw_text": "nexu-io/opengame The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more. agent-skills ai-agents ai-game-generator claude-code codex deepseek deepseek-harness dsh dsh-plugin game-development game-engine indie-game local-first mcp mini-games threejs unity unreal-engine vibe-coding wechat-minigame",
@@ -161,13 +84,13 @@
         "kimi_strategic_fit": 61
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+881 stars since last run；2,526 GitHub stars；397 forks；支持20+ coding agents和WeChat/Douyin/TikTok等多平台发布",
-      "commercial_summary": "AI游戏生成引擎，聚合多模型coding agent，高星增速快，可观察模型接入策略和出海合作空间",
+      "reason_to_contact_now": "+613 stars since last run，3,139 GitHub stars，469 forks，支持20+ coding agents（Claude Code、Codex、DeepSeek等）作为游戏工作室引擎",
+      "commercial_summary": "多模型游戏生成框架，若成为主流AI游戏开发入口，可争取作为默认模型选项或联合社区运营，API消耗潜力随游戏发布量增长",
       "confidence": "medium",
       "scoring_mode": "规则预评分 + kimi-k2.6判断",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-11-28T08:45:57Z",
+        "updated_at": "2026-11-29T08:29:41Z",
         "homepage": null,
         "agent_keyword_hits": [
           "ai agent",
@@ -178,8 +101,8 @@
           "plugin",
           "skill"
         ],
-        "metric_delta": 881.0,
-        "metric_velocity_per_day": 910.844930536443
+        "metric_delta": 613.0,
+        "metric_velocity_per_day": 619.6845603032714
       }
     },
     {
@@ -189,13 +112,13 @@
       "url": "https://github.com/erkamyaman/safe-anything",
       "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
       "published_at": "2026-11-22T16:44:10Z",
-      "discovered_at": "2026-11-28T08:46:04+00:00",
+      "discovered_at": "2026-11-29T08:30:32+00:00",
       "author": "erkamyaman",
       "metrics": {
-        "stars": 842,
-        "forks": 99,
-        "open_issues": 13,
-        "watchers": 842
+        "stars": 859,
+        "forks": 102,
+        "open_issues": 3,
+        "watchers": 859
       },
       "tags": [
         "ai-agents",
@@ -220,16 +143,16 @@
         "xss"
       ],
       "evidence": [
-        "+37 stars since last run",
-        "842 GitHub stars",
-        "99 forks",
+        "+17 stars since last run",
+        "859 GitHub stars",
+        "102 forks",
         "Created 2026-11-22"
       ],
       "raw_text": "erkamyaman/safe-anything Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups. ai-agents claude-code claude-code-plugin cli codex cursor devsecops mcp osv owasp rust sast secret-scanning secrets security security-scanner sql-injection vulnerability vulnerability-scanner xss",
       "opportunity_type": "OpenClaw型",
-      "score": 67.4,
+      "score": 67.9,
       "dimension_scores": {
-        "growth_speed": 97.1,
+        "growth_speed": 95.0,
         "agent_innovation": 46,
         "community_signal": 100.0,
         "api_consumption_potential": 39,
@@ -237,13 +160,13 @@
         "kimi_strategic_fit": 53
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+37 stars since last run；842 GitHub stars；99 forks；Rust安全扫描器覆盖AI agent setups和MCP",
-      "commercial_summary": "安全工具切入AI agent生态，MCP/plugin关键词出现，可观察是否形成agent安全标准",
+      "reason_to_contact_now": "859 GitHub stars，102 forks，明确扫描AI agent setups漏洞，支持Claude Code/Codex/Cursor插件生态",
+      "commercial_summary": "安全扫描工具切入AI agent开发链路，若成为devsecops标准工具，可通过模型安全合作或默认集成扩大Kimi在开发者工具链的覆盖",
       "confidence": "medium",
       "scoring_mode": "规则预评分 + kimi-k2.6判断",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-11-28T08:05:56Z",
+        "updated_at": "2026-11-29T08:23:24Z",
         "homepage": "",
         "agent_keyword_hits": [
           "ai agent",
@@ -253,80 +176,71 @@
         "ecosystem_keyword_hits": [
           "plugin"
         ],
-        "metric_delta": 37.0,
-        "metric_velocity_per_day": 38.253419330134385
+        "metric_delta": 17.0,
+        "metric_velocity_per_day": 17.185379323255486
       }
     },
     {
-      "id": "github-409a90925ade",
+      "id": "github-e875edc9d90b",
       "source": "GitHub",
-      "name": "qianyiai/KuroCat",
-      "url": "https://github.com/qianyiai/KuroCat",
-      "description": "KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫",
-      "published_at": "2026-11-21T15:49:31Z",
-      "discovered_at": "2026-11-28T08:46:04+00:00",
-      "author": "qianyiai",
+      "name": "dvcfiji/chronos-multi-agent-os",
+      "url": "https://github.com/dvcfiji/chronos-multi-agent-os",
+      "description": "Chronos Multi-Agent OS: Modular Autonomous Python Operating System with Telegram Control",
+      "published_at": "2026-11-26T20:44:35Z",
+      "discovered_at": "2026-11-29T08:30:33+00:00",
+      "author": "dvcfiji",
       "metrics": {
-        "stars": 1831,
-        "forks": 259,
-        "open_issues": 75,
-        "watchers": 1831
+        "stars": 210,
+        "forks": 0,
+        "open_issues": 0,
+        "watchers": 210
       },
       "tags": [
-        "3d",
-        "ai-companion",
-        "android",
-        "bongo-cat",
-        "bongocat",
-        "claude-code",
-        "codex",
-        "cross-platform",
-        "desktop-pet",
-        "keyboard-visualizer",
-        "kurocat",
-        "linux",
-        "macos",
-        "mcp",
-        "obs-studio",
-        "open-source",
-        "rust",
-        "tauri",
-        "typing-cat",
-        "windows"
+        "animal-behavior",
+        "business-automation",
+        "chatbot-automation",
+        "customer-support-automation",
+        "deeplabcut",
+        "dog",
+        "dual-ai-fallback",
+        "emotion-recognition",
+        "podman",
+        "pose-estimation",
+        "yamnet",
+        "yolo"
       ],
       "evidence": [
-        "+194 stars since last run",
-        "1,831 GitHub stars",
-        "259 forks",
-        "Created 2026-11-21"
+        "210 GitHub stars",
+        "0 forks",
+        "Created 2026-11-26"
       ],
-      "raw_text": "qianyiai/KuroCat KuroCat — Free open-source 3D/2D desktop typing cat & AI companion (Bongo Cat alternative · MCP · Win/Mac/Linux/Android) 开源3D桌面打字小黑猫 3d ai-companion android bongo-cat bongocat claude-code codex cross-platform desktop-pet keyboard-visualizer kurocat linux macos mcp obs-studio open-source rust tauri typing-cat windows",
+      "raw_text": "dvcfiji/chronos-multi-agent-os Chronos Multi-Agent OS: Modular Autonomous Python Operating System with Telegram Control animal-behavior business-automation chatbot-automation customer-support-automation deeplabcut dog dual-ai-fallback emotion-recognition podman pose-estimation yamnet yolo",
       "opportunity_type": "OpenClaw型",
-      "score": 65.5,
+      "score": 62.9,
       "dimension_scores": {
-        "growth_speed": 100.0,
+        "growth_speed": 88.7,
         "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
+        "community_signal": 76.9,
+        "api_consumption_potential": 55,
+        "commercialization": 32,
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "6天新增1831星，日增速约200星，带MCP标签，跨平台桌面宠物",
-      "commercial_summary": "高热度开源桌面Agent伴侣，MCP生态潜在节点，可观察是否接入LLM API及默认模型配置",
+      "reason_to_contact_now": "3日内获210 stars，增长速度快，但0 forks说明参与度浅；标签含dual-ai-fallback暗示多模型接入",
+      "commercial_summary": "多Agent操作系统框架，若形成开发者自托管部署习惯，可能成为模型API接入渠道，需验证实际模型调用配置和开发者留存",
       "confidence": "medium",
       "scoring_mode": "规则预评分 + kimi-k2.6判断",
       "metadata": {
-        "language": "TypeScript",
-        "updated_at": "2026-11-28T08:38:02Z",
-        "homepage": "https://kurocat.org",
+        "language": "HTML",
+        "updated_at": "2026-11-28T15:41:57Z",
+        "homepage": null,
         "agent_keyword_hits": [
-          "mcp"
+          "multi-agent"
         ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 194.0,
-        "metric_velocity_per_day": 200.57198243367756
+        "commercial_keyword_hits": [
+          "customer"
+        ],
+        "ecosystem_keyword_hits": []
       }
     },
     {
@@ -334,15 +248,15 @@
       "source": "GitHub",
       "name": "gary23w/f-ck_data_brokers",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "published_at": "2026-11-26T17:53:07Z",
-      "discovered_at": "2026-11-28T08:46:04+00:00",
+      "discovered_at": "2026-11-29T08:30:32+00:00",
       "author": "gary23w",
       "metrics": {
-        "stars": 955,
-        "forks": 91,
-        "open_issues": 2,
-        "watchers": 955
+        "stars": 1495,
+        "forks": 165,
+        "open_issues": 8,
+        "watchers": 1495
       },
       "tags": [
         "ccpa",
@@ -361,13 +275,14 @@
         "python"
       ],
       "evidence": [
-        "955 GitHub stars",
-        "91 forks",
+        "+540 stars since last run",
+        "1,495 GitHub stars",
+        "165 forks",
         "Created 2026-11-26"
       ],
-      "raw_text": "gary23w/f-ck_data_brokers fck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. ccpa cli data-brokers data-deletion gdpr lgpd mcp mcp-server opt-out personal-data pipeda privacy privacy-tools python",
+      "raw_text": "gary23w/f-ck_data_brokers f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. ccpa cli data-brokers data-deletion gdpr lgpd mcp mcp-server opt-out personal-data pipeda privacy privacy-tools python",
       "opportunity_type": "OpenClaw型",
-      "score": 64.5,
+      "score": 62.5,
       "dimension_scores": {
         "growth_speed": 100.0,
         "agent_innovation": 35,
@@ -377,98 +292,292 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "2天获955星，带MCP-server标签，隐私工具类Agent有明确使用场景",
-      "commercial_summary": "MCP Server形态开源工具，可观察是否扩展为多模型支持及企业合规场景需求",
+      "reason_to_contact_now": "+540 stars since last run，1,495 GitHub stars，165 forks，带mcp-server标签",
+      "commercial_summary": "隐私工具+MCP server形态，增长快但API消耗潜力有限，观察其是否扩展为更通用的agent数据操作基础设施",
       "confidence": "medium",
       "scoring_mode": "规则预评分 + kimi-k2.6判断",
       "metadata": {
         "language": "Python",
-        "updated_at": "2026-11-28T08:42:37Z",
+        "updated_at": "2026-11-29T08:30:01Z",
         "homepage": "https://agent.garrettstimpson.ca/remove",
         "agent_keyword_hits": [
           "mcp"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 540.0,
+        "metric_velocity_per_day": 545.8885196798801
+      }
+    },
+    {
+      "id": "github-4e8e6defa5a9",
+      "source": "GitHub",
+      "name": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "published_at": "2026-11-22T16:08:49Z",
+      "discovered_at": "2026-11-29T08:30:32+00:00",
+      "author": "clipy-recorder",
+      "metrics": {
+        "stars": 630,
+        "forks": 2909,
+        "open_issues": 300,
+        "watchers": 630
+      },
+      "tags": [
+        "agent-readable",
+        "ai-agents",
+        "arec",
+        "claude-code",
+        "codex",
+        "cursor",
+        "local-first",
+        "macos",
+        "privacy",
+        "rust",
+        "screen-recorder",
+        "screen-recording",
+        "tauri",
+        "transcription",
+        "typescript",
+        "windows"
+      ],
+      "evidence": [
+        "630 GitHub stars",
+        "2,909 forks",
+        "Created 2026-11-22"
+      ],
+      "raw_text": "clipy-recorder/clipy The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. agent-readable ai-agents arec claude-code codex cursor local-first macos privacy rust screen-recorder screen-recording tauri transcription typescript windows",
+      "opportunity_type": "OpenClaw型",
+      "score": 61.1,
+      "dimension_scores": {
+        "growth_speed": 90.4,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 39
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "630 GitHub stars，2,909 forks（异常高fork比），agent-readable格式，支持Claude Code/Codex/Cursor",
+      "commercial_summary": "AI-native屏幕录制工具，agent-readable格式可能形成数据标准，需验证fork真实性及是否扩展为agent协作平台",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分 + kimi-k2.6判断",
+      "metadata": {
+        "language": "Rust",
+        "updated_at": "2026-11-29T08:20:16Z",
+        "homepage": "https://clipy.online",
+        "agent_keyword_hits": [
+          "ai agent"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
       }
     },
     {
-      "id": "github-ed501b499600",
+      "id": "github-3166998ac037",
       "source": "GitHub",
-      "name": "Developing-Gamer/agent-sim",
-      "url": "https://github.com/Developing-Gamer/agent-sim",
-      "description": "iOS simulators for AI agents, on Linux. The agent layer for x86Sim.",
-      "published_at": "2026-11-21T20:26:12Z",
-      "discovered_at": "2026-11-28T08:46:04+00:00",
-      "author": "Developing-Gamer",
+      "name": "agentnativeinc/v2",
+      "url": "https://github.com/agentnativeinc/v2",
+      "description": "Version control for video projects made with coding agents",
+      "published_at": "2026-11-23T20:15:22Z",
+      "discovered_at": "2026-11-29T08:30:34+00:00",
+      "author": "agentnativeinc",
       "metrics": {
-        "stars": 631,
-        "forks": 65,
-        "open_issues": 4,
-        "watchers": 631
+        "stars": 402,
+        "forks": 35,
+        "open_issues": 5,
+        "watchers": 402
       },
-      "tags": [
-        "ai-agents",
-        "claude-code",
-        "ios",
-        "ios-simulator",
-        "linux",
-        "mcp",
-        "mobile-testing",
-        "testing"
-      ],
+      "tags": [],
       "evidence": [
-        "+12 stars since last run",
-        "631 GitHub stars",
-        "65 forks",
-        "Created 2026-11-21"
+        "402 GitHub stars",
+        "35 forks",
+        "Created 2026-11-23"
       ],
-      "raw_text": "Developing-Gamer/agent-sim iOS simulators for AI agents, on Linux. The agent layer for x86Sim. ai-agents claude-code ios ios-simulator linux mcp mobile-testing testing",
+      "raw_text": "agentnativeinc/v2 Version control for video projects made with coding agents ",
       "opportunity_type": "OpenClaw型",
-      "score": 64.0,
+      "score": 57.3,
       "dimension_scores": {
-        "growth_speed": 90.8,
-        "agent_innovation": 46,
+        "growth_speed": 86.6,
+        "agent_innovation": 24,
         "community_signal": 100.0,
-        "api_consumption_potential": 39,
+        "api_consumption_potential": 25,
         "commercialization": 18,
-        "kimi_strategic_fit": 45
+        "kimi_strategic_fit": 33
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+12 stars since last run；631 GitHub stars；65 forks；Linux上iOS simulator for AI agents，MCP支持",
-      "commercial_summary": "AI agent移动测试基础设施，MCP生态参与者，可观察是否形成agent测试标准",
+      "reason_to_contact_now": "6日内402 stars、35 forks，社区信号强；但项目为视频版本控制工具，coding agents仅为使用场景而非核心产品",
+      "commercial_summary": "开发者工具属性明确，若coding agents成为核心工作流依赖，可追踪其默认模型配置和API消耗规模",
       "confidence": "medium",
       "scoring_mode": "规则预评分 + kimi-k2.6判断",
       "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-11-28T05:37:15Z",
-        "homepage": null,
-        "agent_keyword_hits": [
-          "ai agent",
-          "mcp"
-        ],
+        "language": "Go",
+        "updated_at": "2026-11-29T08:26:47Z",
+        "homepage": "https://v2.video",
+        "agent_keyword_hits": [],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 12.0,
-        "metric_velocity_per_day": 12.40651437734088
+        "ecosystem_keyword_hits": []
       }
     },
     {
-      "id": "product-hunt-9e267e6ee684",
+      "id": "github-5ca7094497ab",
+      "source": "GitHub",
+      "name": "biTQ-m/awesome-antigravity-plugins",
+      "url": "https://github.com/biTQ-m/awesome-antigravity-plugins",
+      "description": "🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文)",
+      "published_at": "2026-11-23T01:47:25Z",
+      "discovered_at": "2026-11-29T08:30:33+00:00",
+      "author": "biTQ-m",
+      "metrics": {
+        "stars": 90,
+        "forks": 23,
+        "open_issues": 8,
+        "watchers": 90
+      },
+      "tags": [
+        "ai-agents",
+        "antigravity",
+        "antigravity-plugin",
+        "awesome",
+        "awesome-list",
+        "gemini",
+        "google-antigravity",
+        "mcp"
+      ],
+      "evidence": [
+        "90 GitHub stars",
+        "23 forks",
+        "Created 2026-11-23"
+      ],
+      "raw_text": "biTQ-m/awesome-antigravity-plugins 🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文) ai-agents antigravity antigravity-plugin awesome awesome-list gemini google-antigravity mcp",
+      "opportunity_type": "OpenClaw型",
+      "score": 54.4,
+      "dimension_scores": {
+        "growth_speed": 62.9,
+        "agent_innovation": 35,
+        "community_signal": 93.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 55
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "awesome-list聚合仓库，90 stars/23 forks，自身非产品而是Google Antigravity生态的 curated list",
+      "commercial_summary": "Google Antigravity（Gemini生态）的插件/技能/MCP聚合信号，反映竞品生态建设动态，可作为对标研究，但非直接客户或伙伴",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分 + kimi-k2.6判断",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-11-28T12:29:53Z",
+        "homepage": null,
+        "agent_keyword_hits": [
+          "mcp"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "plugin",
+          "skill"
+        ]
+      }
+    },
+    {
+      "id": "hackernews-5bd563390a47",
+      "source": "Hacker News",
+      "name": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "url": "https://trost.co/venndetta/",
+      "description": "Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
+      "published_at": "1795902433",
+      "discovered_at": "2026-11-29T08:30:36+00:00",
+      "author": "matthewtoast",
+      "metrics": {
+        "points": 49,
+        "comments": 20
+      },
+      "tags": [],
+      "evidence": [
+        "49 HN points",
+        "20 comments"
+      ],
+      "raw_text": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please check it out: https://trost.co/venndetta/ Every puzzle comes from a published source (Pew, Gallup, CDC, TRAC, etc.) with the link shown after you answer. The overlaps have to come from real cross-tabs or counts. Scoring is 40 pts for structure (which circles overlap, sit inside each other, or stay apart), 20 for circle sizes and 40 for region sizes. There are 4 new puzzles launched every day, and after the day's set you can play past puzzles in the archive. Progress stays in your browser. Candidate puzzles are researched by Claude agents, then each one is checked against its source by a separate agent. Feedback welcome!",
+      "opportunity_type": "Manus型",
+      "score": 43.4,
+      "dimension_scores": {
+        "growth_speed": 53.3,
+        "agent_innovation": 24,
+        "community_signal": 97.3,
+        "api_consumption_potential": 25,
+        "commercialization": 18,
+        "kimi_strategic_fit": 33
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "49 HN points，20 comments，Claude agents用于研究谜题+单独agent验证来源",
+      "commercial_summary": "小型每日益智游戏，AI用于内容生产而非核心产品，API调用规模有限且已绑定Claude，无明确商业化扩展信号",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分 + kimi-k2.6判断",
+      "metadata": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50682432",
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "hackernews-c2d4a84b91f3",
+      "source": "Hacker News",
+      "name": "Show HN: Dash, a desktop canvas where coding agents work beside your running app",
+      "url": "https://dashcanvas.dev/",
+      "description": "Show HN: Dash, a desktop canvas where coding agents work beside your running app",
+      "published_at": "1795902764",
+      "discovered_at": "2026-11-29T08:30:36+00:00",
+      "author": "pbroas127",
+      "metrics": {
+        "points": 3,
+        "comments": 0
+      },
+      "tags": [],
+      "evidence": [
+        "3 HN points",
+        "0 comments"
+      ],
+      "raw_text": "Show HN: Dash, a desktop canvas where coding agents work beside your running app ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 33.1,
+        "agent_innovation": 24,
+        "community_signal": 43.3,
+        "api_consumption_potential": 25,
+        "commercialization": 18,
+        "kimi_strategic_fit": 33
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Show HN仅3 points、0评论，早期桌面canvas产品，无用户规模或付费信号",
+      "commercial_summary": "编码Agent的桌面交互层创新，若后续验证开发者付费意愿和模型接入开放性，可升级为观察对象",
+      "confidence": "low",
+      "scoring_mode": "规则预评分 + kimi-k2.6判断",
+      "metadata": {
+        "discussion_url": "https://news.ycombinator.com/item?id=50682492",
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-2f54f66a7a73",
       "source": "Product Hunt",
-      "name": "Pushary Calls",
-      "url": "https://www.producthunt.com/products/pushary",
-      "description": "Miss your AI agent’s ping? Pushary calls you. Discussion | Link",
-      "published_at": "2026-11-22T07:44:08-08:00",
-      "discovered_at": "2026-11-28T08:46:07+00:00",
-      "author": "Aadil Ghani",
+      "name": "Tallhorn",
+      "url": "https://www.producthunt.com/products/tallhorn",
+      "description": "A native MongoDB® client where AI agents ask before writing Discussion | Link",
+      "published_at": "2026-11-22T05:31:17-08:00",
+      "discovered_at": "2026-11-29T08:30:36+00:00",
+      "author": "Aleks 👨‍💻",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-11-22T07:44:08-08:00"
+        "2026-11-22T05:31:17-08:00"
       ],
-      "raw_text": "Pushary Calls Miss your AI agent’s ping? Pushary calls you. Discussion | Link ",
+      "raw_text": "Tallhorn A native MongoDB® client where AI agents ask before writing Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 27.6,
       "dimension_scores": {
@@ -480,140 +589,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Product Hunt发布，无用户量、收入或模型调用证据，仅通知类功能",
-      "commercial_summary": "终端用户通知工具，API消耗潜力低，暂无企业客户价值",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分 + kimi-k2.6判断",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Pushary Calls",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-3660aef63530",
-      "source": "Product Hunt",
-      "name": "Stacktrace",
-      "url": "https://www.producthunt.com/products/stacktrace",
-      "description": "Real-time steering and guardrails for AI agents Discussion | Link",
-      "published_at": "2026-11-27T14:38:05-08:00",
-      "discovered_at": "2026-11-28T08:46:07+00:00",
-      "author": "Nico Lumma",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-11-27T14:38:05-08:00"
-      ],
-      "raw_text": "Stacktrace Real-time steering and guardrails for AI agents Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 26.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Product Hunt发布仅1天，无用户/收入数据，仅描述为AI agent guardrails工具",
-      "commercial_summary": "AI Agent治理层工具，但信息极少，无法判断API消耗或商业化潜力",
+      "reason_to_contact_now": "Product Hunt发布，AI agents ask before writing，无用户/收入数据",
+      "commercial_summary": "MongoDB客户端+AI agent功能，垂直工具，信号极早且社区反馈不足，暂不具备高价值客户或生态合作条件",
       "confidence": "low",
       "scoring_mode": "规则预评分 + kimi-k2.6判断",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Stacktrace",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-8c0fdcd8500e",
-      "source": "Product Hunt",
-      "name": "Depost AI",
-      "url": "https://www.producthunt.com/products/depost-ai",
-      "description": "The LinkedIn AI agent that learns what works for your brand Discussion | Link",
-      "published_at": "2026-11-26T19:17:55-08:00",
-      "discovered_at": "2026-11-28T08:46:07+00:00",
-      "author": "Aleksandar Blazhev",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-11-26T19:17:55-08:00"
-      ],
-      "raw_text": "Depost AI The LinkedIn AI agent that learns what works for your brand Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 26.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Product Hunt发布2天，无用户/收入/融资数据，仅描述为LinkedIn品牌AI agent",
-      "commercial_summary": "LinkedIn营销Agent产品，信息不足，无法判断API调用规模或付费转化",
-      "confidence": "low",
-      "scoring_mode": "规则预评分 + kimi-k2.6判断",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Depost AI",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-4c79c61c9a41",
-      "source": "Product Hunt",
-      "name": "Ploid",
-      "url": "https://www.producthunt.com/products/ploid",
-      "description": "People search for AI agents, across 2B+ profiles Discussion | Link",
-      "published_at": "2026-11-26T13:06:26-08:00",
-      "discovered_at": "2026-11-28T08:46:07+00:00",
-      "author": "Nico Lumma",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-11-26T13:06:26-08:00"
-      ],
-      "raw_text": "Ploid People search for AI agents, across 2B+ profiles Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 26.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Product Hunt发布2天，无用户/收入数据，仅描述为2B+ profile的people search AI agent",
-      "commercial_summary": "AI people search产品，信息极少，无法判断API消耗或企业客户价值",
-      "confidence": "low",
-      "scoring_mode": "规则预评分 + kimi-k2.6判断",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Ploid",
+        "original_title": "Tallhorn",
         "agent_keyword_hits": [
           "ai agent"
         ],
