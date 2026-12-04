@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-02T22:33:58+00:00",
-    "generated_at_display": "2026-12-03 06:33 CST",
+    "generated_at": "2026-12-04T01:53:29+00:00",
+    "generated_at_display": "2026-12-04 09:53 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,225 +16,151 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 36,
+    "candidate_pool_size": 35,
     "pool_by_source": {
-      "GitHub": 10,
-      "Hacker News": 19,
-      "Product Hunt": 7
+      "GitHub": 9,
+      "Hacker News": 17,
+      "Product Hunt": 9
     },
     "pool_by_type": {
-      "OpenClaw型": 13,
+      "OpenClaw型": 10,
       "其他Agent": 16,
-      "Manus型": 7
+      "Manus型": 9
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
   },
   "candidates": [
     {
-      "id": "github-9956e220e2c1",
+      "id": "github-ceaa68c81eab",
       "source": "GitHub",
-      "name": "nexu-io/opengame",
-      "url": "https://github.com/nexu-io/opengame",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "published_at": "2026-11-25T10:35:45Z",
-      "discovered_at": "2026-12-02T22:33:54+00:00",
-      "author": "nexu-io",
+      "name": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "published_at": "2026-11-29T15:09:21Z",
+      "discovered_at": "2026-12-04T01:53:25+00:00",
+      "author": "mocasus",
       "metrics": {
-        "stars": 4914,
-        "forks": 741,
-        "open_issues": 107,
-        "watchers": 4914
+        "stars": 603,
+        "forks": 16,
+        "open_issues": 0,
+        "watchers": 603
       },
       "tags": [
+        "accessibility",
         "agent-skills",
         "ai-agents",
-        "ai-game-generator",
+        "anti-slop",
+        "antigravity",
         "claude-code",
         "codex",
-        "deepseek",
-        "deepseek-harness",
-        "dsh",
-        "game-development",
-        "game-engine",
-        "indie-game",
-        "local-first",
-        "mcp",
-        "mini-games",
-        "playable-ads",
-        "threejs",
-        "unity",
-        "unreal-engine",
-        "vibe-coding",
-        "wechat-minigame"
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
       ],
       "evidence": [
-        "+441 stars since last run",
-        "4,914 GitHub stars",
-        "741 forks",
-        "Created 2026-11-25"
+        "+117 stars since last run",
+        "603 GitHub stars",
+        "16 forks",
+        "Created 2026-11-29"
       ],
-      "raw_text": "nexu-io/opengame The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more). agent-skills ai-agents ai-game-generator claude-code codex deepseek deepseek-harness dsh game-development game-engine indie-game local-first mcp mini-games playable-ads threejs unity unreal-engine vibe-coding wechat-minigame",
+      "raw_text": "mocasus/unprompted Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server. accessibility agent-skills ai-agents anti-slop antigravity claude-code codex cursor cursor-rules design-system design-tokens hermes-agent mcp-server openclaw shadcn-ui tailwindcss ui-design wcag web-design",
       "opportunity_type": "OpenClaw型",
-      "score": 63.3,
+      "score": 67.2,
       "dimension_scores": {
         "growth_speed": 100.0,
-        "agent_innovation": 35,
+        "agent_innovation": 46,
         "community_signal": 100.0,
-        "api_consumption_potential": 32,
+        "api_consumption_potential": 39,
         "commercialization": 18,
-        "kimi_strategic_fit": 47
+        "kimi_strategic_fit": 53
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+441 stars since last run；4,914 GitHub stars；741 forks",
+      "reason_to_contact_now": "+117 stars since last run；603 GitHub stars；16 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "TypeScript",
-        "updated_at": "2026-12-02T22:26:24Z",
-        "homepage": null,
+        "language": "JavaScript",
+        "updated_at": "2026-12-04T01:26:27Z",
+        "homepage": "https://mocasus.github.io/unprompted/",
         "agent_keyword_hits": [
-          "mcp"
+          "mcp",
+          "openclaw"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [
           "skill"
         ],
-        "metric_delta": 441.0,
-        "metric_velocity_per_day": 360.2791278201176
+        "metric_delta": 117.0,
+        "metric_velocity_per_day": 49.52162603059829
       }
     },
     {
-      "id": "github-ebf907e32a19",
+      "id": "github-10835ef1d8fb",
       "source": "GitHub",
-      "name": "gary23w/f-ck_data_brokers",
-      "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "published_at": "2026-11-26T17:53:07Z",
-      "discovered_at": "2026-12-02T22:33:54+00:00",
-      "author": "gary23w",
+      "name": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "published_at": "2026-12-02T18:09:07Z",
+      "discovered_at": "2026-12-04T01:53:25+00:00",
+      "author": "wrong-nebula",
       "metrics": {
-        "stars": 4063,
-        "forks": 393,
-        "open_issues": 18,
-        "watchers": 4063
+        "stars": 5256,
+        "forks": 423,
+        "open_issues": 67,
+        "watchers": 5256
       },
       "tags": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "evidence": [
-        "+568 stars since last run",
-        "4,063 GitHub stars",
-        "393 forks",
-        "Created 2026-11-26"
-      ],
-      "raw_text": "gary23w/f-ck_data_brokers f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf. ccpa cli data-brokers data-deletion gdpr lgpd mcp mcp-server opt-out personal-data pipeda privacy privacy-tools python",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+568 stars since last run；4,063 GitHub stars；393 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-02T22:28:33Z",
-        "homepage": "https://agent.garrettstimpson.ca/remove",
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 568.0,
-        "metric_velocity_per_day": 464.0329809565234
-      }
-    },
-    {
-      "id": "github-73f423aaf7e3",
-      "source": "GitHub",
-      "name": "sherwinvishesh/clara",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "published_at": "2026-11-26T23:46:06Z",
-      "discovered_at": "2026-12-02T22:33:54+00:00",
-      "author": "sherwinvishesh",
-      "metrics": {
-        "stars": 744,
-        "forks": 150,
-        "open_issues": 2,
-        "watchers": 744
-      },
-      "tags": [
-        "agile",
+        "3d",
+        "3mf",
         "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "git-worktree",
-        "kanban",
-        "markdown",
+        "cad",
+        "gltf",
         "mcp",
-        "model-context-protocol",
-        "project-management",
-        "typescript"
+        "rust",
+        "step"
       ],
       "evidence": [
-        "+265 stars since last run",
-        "744 GitHub stars",
-        "150 forks",
-        "Created 2026-11-26"
+        "5,256 GitHub stars",
+        "423 forks",
+        "Created 2026-12-02"
       ],
-      "raw_text": "sherwinvishesh/clara Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP. agile ai-agents claude-code cli codex coding-agents developer-tools git-worktree kanban markdown mcp model-context-protocol project-management typescript",
+      "raw_text": "wrong-nebula/forma A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server 3d 3mf ai-agents cad gltf mcp rust step",
       "opportunity_type": "OpenClaw型",
-      "score": 62.5,
+      "score": 66.3,
       "dimension_scores": {
         "growth_speed": 100.0,
-        "agent_innovation": 35,
+        "agent_innovation": 46,
         "community_signal": 100.0,
-        "api_consumption_potential": 32,
+        "api_consumption_potential": 39,
         "commercialization": 18,
-        "kimi_strategic_fit": 39
+        "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+265 stars since last run；744 GitHub stars；150 forks",
+      "reason_to_contact_now": "5,256 GitHub stars；423 forks；Created 2026-12-02",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "TypeScript",
-        "updated_at": "2026-12-02T22:31:08Z",
-        "homepage": "https://sherwinvishesh.github.io/clara/",
+        "language": "Rust",
+        "updated_at": "2026-12-04T01:52:57Z",
+        "homepage": null,
         "agent_keyword_hits": [
+          "ai agent",
           "mcp"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 265.0,
-        "metric_velocity_per_day": 216.49426048147657
+        "ecosystem_keyword_hits": []
       }
     },
     {
@@ -244,19 +170,19 @@
       "url": "https://github.com/firecrawl/yoji",
       "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
       "published_at": "2026-11-27T22:17:06Z",
-      "discovered_at": "2026-12-02T22:33:56+00:00",
+      "discovered_at": "2026-12-04T01:53:25+00:00",
       "author": "firecrawl",
       "metrics": {
-        "stars": 495,
-        "forks": 46,
-        "open_issues": 4,
-        "watchers": 495
+        "stars": 590,
+        "forks": 55,
+        "open_issues": 0,
+        "watchers": 590
       },
       "tags": [],
       "evidence": [
-        "+107 stars since last run",
-        "495 GitHub stars",
-        "46 forks",
+        "+95 stars since last run",
+        "590 GitHub stars",
+        "55 forks",
         "Created 2026-11-27"
       ],
       "raw_text": "firecrawl/yoji yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters. ",
@@ -271,74 +197,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+107 stars since last run；495 GitHub stars；46 forks",
+      "reason_to_contact_now": "+95 stars since last run；590 GitHub stars；55 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-12-02T21:44:51Z",
+        "updated_at": "2026-12-04T01:49:57Z",
         "homepage": null,
         "agent_keyword_hits": [
           "agentic"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 107.0,
-        "metric_velocity_per_day": 87.41466366610562
-      }
-    },
-    {
-      "id": "github-bf90b5bdfd16",
-      "source": "GitHub",
-      "name": "es-ine/mcp",
-      "url": "https://github.com/es-ine/mcp",
-      "description": "MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language.",
-      "published_at": "2026-11-26T08:25:48Z",
-      "discovered_at": "2026-12-02T22:33:55+00:00",
-      "author": "es-ine",
-      "metrics": {
-        "stars": 266,
-        "forks": 15,
-        "open_issues": 1,
-        "watchers": 266
-      },
-      "tags": [],
-      "evidence": [
-        "+9 stars since last run",
-        "266 GitHub stars",
-        "15 forks",
-        "Created 2026-11-26"
-      ],
-      "raw_text": "es-ine/mcp MCP server connecting AI assistants to the Spanish National Statistics Institute (INE) public API. Enables access to official demographic, economic and social statistics, making it easy to search, retrieve and analyze reliable data using natural language. ",
-      "opportunity_type": "OpenClaw型",
-      "score": 59.1,
-      "dimension_scores": {
-        "growth_speed": 77.8,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 37,
-        "commercialization": 32,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+9 stars since last run；266 GitHub stars；15 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-02T14:43:23Z",
-        "homepage": null,
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [
-          "api"
-        ],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 9.0,
-        "metric_velocity_per_day": 7.352635261635053
+        "metric_delta": 95.0,
+        "metric_velocity_per_day": 83.43922497484014
       }
     },
     {
@@ -348,18 +221,19 @@
       "url": "https://github.com/finiteloop/truss",
       "description": "Truss is a programming language designed for agent-written software",
       "published_at": "2026-11-30T05:06:40Z",
-      "discovered_at": "2026-12-02T22:33:54+00:00",
+      "discovered_at": "2026-12-04T01:53:25+00:00",
       "author": "finiteloop",
       "metrics": {
-        "stars": 559,
-        "forks": 39,
+        "stars": 738,
+        "forks": 48,
         "open_issues": 24,
-        "watchers": 559
+        "watchers": 738
       },
       "tags": [],
       "evidence": [
-        "559 GitHub stars",
-        "39 forks",
+        "+179 stars since last run",
+        "738 GitHub stars",
+        "48 forks",
         "Created 2026-11-30"
       ],
       "raw_text": "finiteloop/truss Truss is a programming language designed for agent-written software ",
@@ -374,13 +248,61 @@
         "kimi_strategic_fit": 33
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "559 GitHub stars；39 forks；Created 2026-11-30",
+      "reason_to_contact_now": "+179 stars since last run；738 GitHub stars；48 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-02T22:28:32Z",
+        "updated_at": "2026-12-04T01:52:06Z",
+        "homepage": "",
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 179.0,
+        "metric_velocity_per_day": 157.2170660052251
+      }
+    },
+    {
+      "id": "github-42db14be1a9e",
+      "source": "GitHub",
+      "name": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
+      "published_at": "2026-11-30T23:33:35Z",
+      "discovered_at": "2026-12-04T01:53:25+00:00",
+      "author": "NebuSec",
+      "metrics": {
+        "stars": 573,
+        "forks": 208,
+        "open_issues": 2,
+        "watchers": 573
+      },
+      "tags": [],
+      "evidence": [
+        "573 GitHub stars",
+        "208 forks",
+        "Created 2026-11-30"
+      ],
+      "raw_text": "NebuSec/ArtexPot Honeypots that hack the hacking agent back ",
+      "opportunity_type": "OpenClaw型",
+      "score": 58.6,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 24,
+        "community_signal": 100.0,
+        "api_consumption_potential": 25,
+        "commercialization": 18,
+        "kimi_strategic_fit": 33
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "573 GitHub stars；208 forks；Created 2026-11-30",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-12-04T01:44:21Z",
         "homepage": "",
         "agent_keyword_hits": [],
         "commercial_keyword_hits": [],
@@ -388,64 +310,155 @@
       }
     },
     {
-      "id": "product-hunt-23c922462ddf",
+      "id": "github-2655b8d0d173",
+      "source": "GitHub",
+      "name": "Amanshakya-code/BitsLogicReelAutomation",
+      "url": "https://github.com/Amanshakya-code/BitsLogicReelAutomation",
+      "description": "No repository description provided.",
+      "published_at": "2026-11-30T14:42:01Z",
+      "discovered_at": "2026-12-04T01:53:25+00:00",
+      "author": "Amanshakya-code",
+      "metrics": {
+        "stars": 240,
+        "forks": 77,
+        "open_issues": 1,
+        "watchers": 240
+      },
+      "tags": [],
+      "evidence": [
+        "240 GitHub stars",
+        "77 forks",
+        "Created 2026-11-30"
+      ],
+      "raw_text": "Amanshakya-code/BitsLogicReelAutomation  ",
+      "opportunity_type": "OpenClaw型",
+      "score": 55.1,
+      "dimension_scores": {
+        "growth_speed": 85.8,
+        "agent_innovation": 24,
+        "community_signal": 100.0,
+        "api_consumption_potential": 25,
+        "commercialization": 18,
+        "kimi_strategic_fit": 33
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "240 GitHub stars；77 forks；Created 2026-11-30",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "JavaScript",
+        "updated_at": "2026-12-04T01:08:45Z",
+        "homepage": null,
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-a4dd74eb262e",
       "source": "Product Hunt",
-      "name": "Atelier Social MCP",
-      "url": "https://www.producthunt.com/products/atelier-social-mcp",
-      "description": "Let your AI agent run your social media Discussion | Link",
-      "published_at": "2026-12-01T15:03:56-08:00",
-      "discovered_at": "2026-12-02T22:33:57+00:00",
-      "author": "Ian Naylor",
+      "name": "SocialTap",
+      "url": "https://www.producthunt.com/products/socialtap",
+      "description": "Social media data API for developers and AI agents Discussion | Link",
+      "published_at": "2026-11-29T11:26:01-08:00",
+      "discovered_at": "2026-12-04T01:53:29+00:00",
+      "author": "Nate Schnell",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-01T15:03:56-08:00"
+        "2026-11-29T11:26:01-08:00"
       ],
-      "raw_text": "Atelier Social MCP Let your AI agent run your social media Discussion | Link ",
+      "raw_text": "SocialTap Social media data API for developers and AI agents Discussion | Link ",
       "opportunity_type": "Manus型",
-      "score": 33.5,
+      "score": 31.8,
       "dimension_scores": {
         "growth_speed": 30.0,
-        "agent_innovation": 46,
+        "agent_innovation": 35,
         "community_signal": 18.0,
-        "api_consumption_potential": 39,
-        "commercialization": 36,
-        "kimi_strategic_fit": 37
+        "api_consumption_potential": 37,
+        "commercialization": 50,
+        "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-01T15:03:56-08:00；Agent signals: ai agent, mcp",
+      "reason_to_contact_now": "Published via Product Hunt；2026-11-29T11:26:01-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Atelier Social MCP",
+        "original_title": "SocialTap",
         "agent_keyword_hits": [
-          "ai agent",
-          "mcp"
+          "ai agent"
         ],
-        "commercial_keyword_hits": [],
+        "commercial_keyword_hits": [
+          "api"
+        ],
         "ecosystem_keyword_hits": []
       }
     },
     {
-      "id": "product-hunt-ee29bc248eb7",
+      "id": "product-hunt-2b7f092c9068",
       "source": "Product Hunt",
-      "name": "readywhen",
-      "url": "https://www.producthunt.com/products/readywhen",
-      "description": "Your personal assistant on your phone Discussion | Link",
-      "published_at": "2026-11-25T05:56:27-08:00",
-      "discovered_at": "2026-12-02T22:33:57+00:00",
-      "author": "KP",
+      "name": "Dark Studio",
+      "url": "https://www.producthunt.com/products/dark-studio",
+      "description": "Turns AI agents into skilled video editors Discussion | Link",
+      "published_at": "2026-12-02T08:13:38-08:00",
+      "discovered_at": "2026-12-04T01:53:29+00:00",
+      "author": "John Judeh",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-11-25T05:56:27-08:00"
+        "2026-12-02T08:13:38-08:00"
       ],
-      "raw_text": "readywhen Your personal assistant on your phone Discussion | Link ",
+      "raw_text": "Dark Studio Turns AI agents into skilled video editors Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 30.4,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 39
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-02T08:13:38-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Dark Studio",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "skill"
+        ]
+      }
+    },
+    {
+      "id": "product-hunt-dbd99ecc2995",
+      "source": "Product Hunt",
+      "name": "CreateOS Sandbox OSS",
+      "url": "https://www.producthunt.com/products/createos",
+      "description": "Open-source sandboxes for AI agents. Fast and secure. Discussion | Link",
+      "published_at": "2026-12-01T07:12:25-08:00",
+      "discovered_at": "2026-12-04T01:53:29+00:00",
+      "author": "fmerian",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-01T07:12:25-08:00"
+      ],
+      "raw_text": "CreateOS Sandbox OSS Open-source sandboxes for AI agents. Fast and secure. Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -457,56 +470,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-11-25T05:56:27-08:00；Agent signals: personal assistant",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-01T07:12:25-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "readywhen",
-        "agent_keyword_hits": [
-          "personal assistant"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-bf8b1cadd4ba",
-      "source": "Product Hunt",
-      "name": "Squire",
-      "url": "https://www.producthunt.com/products/squire-7",
-      "description": "Run a 24/7 company of AI agents in the cloud Discussion | Link",
-      "published_at": "2026-12-01T11:40:40-08:00",
-      "discovered_at": "2026-12-02T22:33:57+00:00",
-      "author": "alexwang",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-12-01T11:40:40-08:00"
-      ],
-      "raw_text": "Squire Run a 24/7 company of AI agents in the cloud Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 29.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-01T11:40:40-08:00；Agent signals: ai agent",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Squire",
+        "original_title": "CreateOS Sandbox OSS",
         "agent_keyword_hits": [
           "ai agent"
         ],
@@ -515,44 +486,44 @@
       }
     },
     {
-      "id": "product-hunt-32a426e7b358",
+      "id": "product-hunt-b4f6c6699f8e",
       "source": "Product Hunt",
-      "name": "Next Gen Zaps by Zapier",
-      "url": "https://www.producthunt.com/products/zapier",
-      "description": "Your agent builds the workflow. Zapier keeps it running. Discussion | Link",
-      "published_at": "2026-12-01T14:42:58-08:00",
-      "discovered_at": "2026-12-02T22:33:57+00:00",
-      "author": "Joe Stych",
+      "name": "athletedata MCP",
+      "url": "https://www.producthunt.com/products/athletedata-mcp",
+      "description": "Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT Discussion | Link",
+      "published_at": "2026-11-30T09:14:23-08:00",
+      "discovered_at": "2026-12-04T01:53:29+00:00",
+      "author": "Surya",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-01T14:42:58-08:00"
+        "2026-11-30T09:14:23-08:00"
       ],
-      "raw_text": "Next Gen Zaps by Zapier Your agent builds the workflow. Zapier keeps it running. Discussion | Link ",
+      "raw_text": "athletedata MCP Garmin, WHOOP and 40+ apps, all inside Claude and ChatGPT Discussion | Link ",
       "opportunity_type": "Manus型",
-      "score": 27.9,
+      "score": 29.6,
       "dimension_scores": {
         "growth_speed": 30.0,
-        "agent_innovation": 24,
+        "agent_innovation": 35,
         "community_signal": 18.0,
-        "api_consumption_potential": 30,
-        "commercialization": 50,
-        "kimi_strategic_fit": 25
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-01T14:42:58-08:00",
+      "reason_to_contact_now": "Published via Product Hunt；2026-11-30T09:14:23-08:00；Agent signals: mcp",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Next Gen Zaps by Zapier",
-        "agent_keyword_hits": [],
-        "commercial_keyword_hits": [
-          "api"
+        "original_title": "athletedata MCP",
+        "agent_keyword_hits": [
+          "mcp"
         ],
+        "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
       }
     }
