@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-06T08:40:07+00:00",
-    "generated_at_display": "2026-12-06 16:40 CST",
+    "generated_at": "2026-12-07T09:38:47+00:00",
+    "generated_at_display": "2026-12-07 17:38 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,16 +16,16 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 38,
+    "candidate_pool_size": 39,
     "pool_by_source": {
-      "GitHub": 11,
-      "Hacker News": 23,
-      "Product Hunt": 4
+      "GitHub": 14,
+      "Hacker News": 18,
+      "Product Hunt": 7
     },
     "pool_by_type": {
-      "OpenClaw型": 13,
-      "其他Agent": 21,
-      "Manus型": 4
+      "OpenClaw型": 14,
+      "其他Agent": 18,
+      "Manus型": 7
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
@@ -38,13 +38,13 @@
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
       "published_at": "2026-12-04T15:18:15Z",
-      "discovered_at": "2026-12-06T08:40:02+00:00",
+      "discovered_at": "2026-12-07T09:38:42+00:00",
       "author": "okimesem1983",
       "metrics": {
-        "stars": 1215,
-        "forks": 3,
-        "open_issues": 30,
-        "watchers": 1215
+        "stars": 1581,
+        "forks": 5,
+        "open_issues": 40,
+        "watchers": 1581
       },
       "tags": [
         "ai-agents",
@@ -69,9 +69,9 @@
         "opencode"
       ],
       "evidence": [
-        "+709 stars since last run",
-        "1,215 GitHub stars",
-        "3 forks",
+        "+366 stars since last run",
+        "1,581 GitHub stars",
+        "5 forks",
         "Created 2026-12-04"
       ],
       "raw_text": "okimesem1983/blender-ai-mcp-addon AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. ai-agents ai-assistant blender blender-addon blender-ai blender-automation blender-mcp blender-plugin blender-scripting bpy chatgpt claude gemini llm mcp mcp-for-blender mcp-server model-context-protocol ollama opencode",
@@ -86,13 +86,13 @@
         "kimi_strategic_fit": 61
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+709 stars since last run；1,215 GitHub stars；3 forks",
+      "reason_to_contact_now": "+366 stars since last run；1,581 GitHub stars；5 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": null,
-        "updated_at": "2026-12-06T08:32:11Z",
+        "updated_at": "2026-12-07T09:19:32Z",
         "homepage": null,
         "agent_keyword_hits": [
           "mcp",
@@ -103,8 +103,8 @@
           "integration",
           "plugin"
         ],
-        "metric_delta": 709.0,
-        "metric_velocity_per_day": 715.8603281447203
+        "metric_delta": 366.0,
+        "metric_velocity_per_day": 351.6725978647687
       }
     },
     {
@@ -114,13 +114,13 @@
       "url": "https://github.com/wrong-nebula/forma",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "published_at": "2026-12-02T18:09:07Z",
-      "discovered_at": "2026-12-06T08:40:02+00:00",
+      "discovered_at": "2026-12-07T09:38:42+00:00",
       "author": "wrong-nebula",
       "metrics": {
-        "stars": 10393,
-        "forks": 820,
-        "open_issues": 146,
-        "watchers": 10393
+        "stars": 11897,
+        "forks": 969,
+        "open_issues": 156,
+        "watchers": 11897
       },
       "tags": [
         "3d",
@@ -133,9 +133,9 @@
         "step"
       ],
       "evidence": [
-        "+2,101 stars since last run",
-        "10,393 GitHub stars",
-        "820 forks",
+        "+1,504 stars since last run",
+        "11,897 GitHub stars",
+        "969 forks",
         "Created 2026-12-02"
       ],
       "raw_text": "wrong-nebula/forma A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server 3d 3mf ai-agents cad gltf mcp rust step",
@@ -150,13 +150,13 @@
         "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+2,101 stars since last run；10,393 GitHub stars；820 forks",
+      "reason_to_contact_now": "+1,504 stars since last run；11,897 GitHub stars；969 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-06T08:39:31Z",
+        "updated_at": "2026-12-07T09:37:34Z",
         "homepage": null,
         "agent_keyword_hits": [
           "ai agent",
@@ -164,8 +164,67 @@
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 2101.0,
-        "metric_velocity_per_day": 2121.3294068153136
+        "metric_delta": 1504.0,
+        "metric_velocity_per_day": 1445.1245551601423
+      }
+    },
+    {
+      "id": "github-2de2f9051748",
+      "source": "GitHub",
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "published_at": "2026-12-06T05:12:35Z",
+      "discovered_at": "2026-12-07T09:38:42+00:00",
+      "author": "HKUDS",
+      "metrics": {
+        "stars": 1406,
+        "forks": 146,
+        "open_issues": 0,
+        "watchers": 1406
+      },
+      "tags": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "evidence": [
+        "1,406 GitHub stars",
+        "146 forks",
+        "Created 2026-12-06"
+      ],
+      "raw_text": "HKUDS/Game-Anything Game-Anything: Play Games. Learn Anything agentic-ai ai-agents browser-games edtech game-based-learning game-development game-generation llm reinforcement-learning rl-environment",
+      "opportunity_type": "OpenClaw型",
+      "score": 62.5,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 39
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "1,406 GitHub stars；146 forks；Created 2026-12-06",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "JavaScript",
+        "updated_at": "2026-12-07T09:37:58Z",
+        "homepage": "https://agx.cool",
+        "agent_keyword_hits": [
+          "agentic"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
       }
     },
     {
@@ -175,13 +234,13 @@
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
       "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
       "published_at": "2026-12-03T11:33:09Z",
-      "discovered_at": "2026-12-06T08:40:02+00:00",
+      "discovered_at": "2026-12-07T09:38:42+00:00",
       "author": "sarvarbekabdupattoyev",
       "metrics": {
-        "stars": 759,
+        "stars": 758,
         "forks": 5,
         "open_issues": 0,
-        "watchers": 759
+        "watchers": 758
       },
       "tags": [
         "ai-agent",
@@ -191,8 +250,7 @@
         "windows"
       ],
       "evidence": [
-        "+5 stars since last run",
-        "759 GitHub stars",
+        "758 GitHub stars",
         "5 forks",
         "Created 2026-12-03"
       ],
@@ -208,45 +266,95 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+5 stars since last run；759 GitHub stars；5 forks",
+      "reason_to_contact_now": "758 GitHub stars；5 forks；Created 2026-12-03",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Python",
-        "updated_at": "2026-12-06T00:48:10Z",
+        "updated_at": "2026-12-07T07:17:41Z",
         "homepage": "https://diktator.uz",
         "agent_keyword_hits": [
           "ai agent"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 5.0,
-        "metric_velocity_per_day": 5.048380311316786
+        "metric_delta": -1.0,
+        "metric_velocity_per_day": 0.0
       }
     },
     {
-      "id": "github-6647b62fe0bd",
+      "id": "github-3ff379b8fadd",
       "source": "GitHub",
-      "name": "xikhar/pixelcore",
-      "url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "published_at": "2026-12-04T00:52:37Z",
-      "discovered_at": "2026-12-06T08:40:05+00:00",
-      "author": "xikhar",
+      "name": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "published_at": "2026-12-04T11:00:47Z",
+      "discovered_at": "2026-12-07T09:38:42+00:00",
+      "author": "datawhalechina",
       "metrics": {
-        "stars": 497,
-        "forks": 47,
-        "open_issues": 0,
-        "watchers": 497
+        "stars": 629,
+        "forks": 49,
+        "open_issues": 2,
+        "watchers": 629
       },
       "tags": [],
       "evidence": [
-        "497 GitHub stars",
-        "47 forks",
+        "629 GitHub stars",
+        "49 forks",
         "Created 2026-12-04"
       ],
-      "raw_text": "xikhar/pixelcore An Agent Skill for making pixel art games and animations ",
+      "raw_text": "datawhalechina/how-agentic 📚 《从零开始设计智能体》 ",
+      "opportunity_type": "OpenClaw型",
+      "score": 62.5,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 39
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "629 GitHub stars；49 forks；Created 2026-12-04",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-12-07T09:35:44Z",
+        "homepage": "http://datawhalechina.github.io/how-agentic/",
+        "agent_keyword_hits": [
+          "agentic"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "github-a7339fa8f5dd",
+      "source": "GitHub",
+      "name": "ibelick/skills",
+      "url": "https://github.com/ibelick/skills",
+      "description": "Making things with agents.",
+      "published_at": "2026-11-30T08:15:42Z",
+      "discovered_at": "2026-12-07T09:38:44+00:00",
+      "author": "ibelick",
+      "metrics": {
+        "stars": 2128,
+        "forks": 82,
+        "open_issues": 1,
+        "watchers": 2128
+      },
+      "tags": [
+        "skills"
+      ],
+      "evidence": [
+        "2,128 GitHub stars",
+        "82 forks",
+        "Created 2026-11-30"
+      ],
+      "raw_text": "ibelick/skills Making things with agents. skills",
       "opportunity_type": "OpenClaw型",
       "score": 59.4,
       "dimension_scores": {
@@ -258,14 +366,14 @@
         "kimi_strategic_fit": 41
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "497 GitHub stars；47 forks；Created 2026-12-04",
+      "reason_to_contact_now": "2,128 GitHub stars；82 forks；Created 2026-11-30",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "JavaScript",
-        "updated_at": "2026-12-06T08:40:03Z",
-        "homepage": "",
+        "language": "Markdown",
+        "updated_at": "2026-12-07T09:38:35Z",
+        "homepage": "https://ibelick.com/skills",
         "agent_keyword_hits": [],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [
@@ -274,119 +382,21 @@
       }
     },
     {
-      "id": "github-42db14be1a9e",
-      "source": "GitHub",
-      "name": "NebuSec/ArtexPot",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "description": "Honeypots that hack the hacking agent back",
-      "published_at": "2026-11-30T23:33:35Z",
-      "discovered_at": "2026-12-06T08:40:02+00:00",
-      "author": "NebuSec",
-      "metrics": {
-        "stars": 930,
-        "forks": 268,
-        "open_issues": 4,
-        "watchers": 930
-      },
-      "tags": [],
-      "evidence": [
-        "+124 stars since last run",
-        "930 GitHub stars",
-        "268 forks",
-        "Created 2026-11-30"
-      ],
-      "raw_text": "NebuSec/ArtexPot Honeypots that hack the hacking agent back ",
-      "opportunity_type": "OpenClaw型",
-      "score": 58.6,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 24,
-        "community_signal": 100.0,
-        "api_consumption_potential": 25,
-        "commercialization": 18,
-        "kimi_strategic_fit": 33
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+124 stars since last run；930 GitHub stars；268 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-06T08:36:48Z",
-        "homepage": "",
-        "agent_keyword_hits": [],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 124.0,
-        "metric_velocity_per_day": 125.19983172065629
-      }
-    },
-    {
-      "id": "github-d87712bec3bc",
-      "source": "GitHub",
-      "name": "finiteloop/truss",
-      "url": "https://github.com/finiteloop/truss",
-      "description": "Truss is a programming language designed for agent-written software",
-      "published_at": "2026-11-30T05:06:40Z",
-      "discovered_at": "2026-12-06T08:40:02+00:00",
-      "author": "finiteloop",
-      "metrics": {
-        "stars": 852,
-        "forks": 57,
-        "open_issues": 0,
-        "watchers": 852
-      },
-      "tags": [],
-      "evidence": [
-        "+24 stars since last run",
-        "852 GitHub stars",
-        "57 forks",
-        "Created 2026-11-30"
-      ],
-      "raw_text": "finiteloop/truss Truss is a programming language designed for agent-written software ",
-      "opportunity_type": "OpenClaw型",
-      "score": 57.7,
-      "dimension_scores": {
-        "growth_speed": 96.1,
-        "agent_innovation": 24,
-        "community_signal": 100.0,
-        "api_consumption_potential": 25,
-        "commercialization": 18,
-        "kimi_strategic_fit": 33
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+24 stars since last run；852 GitHub stars；57 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-12-06T08:35:40Z",
-        "homepage": "",
-        "agent_keyword_hits": [],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 24.0,
-        "metric_velocity_per_day": 24.232225494320573
-      }
-    },
-    {
-      "id": "product-hunt-5c7ba9146f6e",
+      "id": "product-hunt-6fc76e539ef5",
       "source": "Product Hunt",
-      "name": "Notion Notetaker",
-      "url": "https://www.producthunt.com/products/notion",
-      "description": "Meeting memory for you, your team and your AI agents Discussion | Link",
-      "published_at": "2026-12-01T09:14:30-08:00",
-      "discovered_at": "2026-12-06T08:40:07+00:00",
-      "author": "Rohan Chaubey",
+      "name": "OpenBase by Afterfault",
+      "url": "https://www.producthunt.com/products/openbase-by-afterfault",
+      "description": "Browser infrastructure for AI agents Discussion | Link",
+      "published_at": "2026-12-06T08:56:30-08:00",
+      "discovered_at": "2026-12-07T09:38:46+00:00",
+      "author": "Yashas Gunderia",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-01T09:14:30-08:00"
+        "2026-12-06T08:56:30-08:00"
       ],
-      "raw_text": "Notion Notetaker Meeting memory for you, your team and your AI agents Discussion | Link ",
+      "raw_text": "OpenBase by Afterfault Browser infrastructure for AI agents Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -398,14 +408,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-01T09:14:30-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-06T08:56:30-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Notion Notetaker",
+        "original_title": "OpenBase by Afterfault",
         "agent_keyword_hits": [
           "ai agent"
         ],
@@ -414,21 +424,21 @@
       }
     },
     {
-      "id": "product-hunt-ae10990f89b5",
+      "id": "product-hunt-c5cd15e6256b",
       "source": "Product Hunt",
-      "name": "Excalideo",
-      "url": "https://www.producthunt.com/products/excalideo",
-      "description": "The video editor for humans and AI agents Discussion | Link",
-      "published_at": "2026-11-30T15:47:54-08:00",
-      "discovered_at": "2026-12-06T08:40:07+00:00",
-      "author": "Tahirou LM",
+      "name": "Morrow",
+      "url": "https://www.producthunt.com/products/morrow-5",
+      "description": "One brain for your company's people and AI agents Discussion | Link",
+      "published_at": "2026-12-06T04:03:26-08:00",
+      "discovered_at": "2026-12-07T09:38:46+00:00",
+      "author": "Volkan Çetin",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-11-30T15:47:54-08:00"
+        "2026-12-06T04:03:26-08:00"
       ],
-      "raw_text": "Excalideo The video editor for humans and AI agents Discussion | Link ",
+      "raw_text": "Morrow One brain for your company's people and AI agents Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -440,14 +450,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-11-30T15:47:54-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-06T04:03:26-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Excalideo",
+        "original_title": "Morrow",
         "agent_keyword_hits": [
           "ai agent"
         ],
@@ -456,82 +466,86 @@
       }
     },
     {
-      "id": "product-hunt-68847187dbb5",
+      "id": "product-hunt-cdfb2403f9a7",
       "source": "Product Hunt",
-      "name": "PandaProbe",
-      "url": "https://www.producthunt.com/products/pandaprobe",
-      "description": "Help your agents make fewer mistakes. Discussion | Link",
-      "published_at": "2026-12-04T01:02:33-08:00",
-      "discovered_at": "2026-12-06T08:40:07+00:00",
-      "author": "Kate Ramakaieva",
+      "name": "Human Context MCP",
+      "url": "https://www.producthunt.com/products/socialprofiler",
+      "description": "Insights & icebreakers for every contact from Socialprofiler Discussion | Link",
+      "published_at": "2026-11-29T19:57:06-08:00",
+      "discovered_at": "2026-12-07T09:38:46+00:00",
+      "author": "Chris Messina",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-04T01:02:33-08:00"
+        "2026-11-29T19:57:06-08:00"
       ],
-      "raw_text": "PandaProbe Help your agents make fewer mistakes. Discussion | Link ",
+      "raw_text": "Human Context MCP Insights & icebreakers for every contact from Socialprofiler Discussion | Link ",
       "opportunity_type": "Manus型",
-      "score": 25.8,
+      "score": 29.6,
       "dimension_scores": {
         "growth_speed": 30.0,
-        "agent_innovation": 24,
+        "agent_innovation": 35,
         "community_signal": 18.0,
-        "api_consumption_potential": 25,
+        "api_consumption_potential": 32,
         "commercialization": 36,
-        "kimi_strategic_fit": 25
+        "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-04T01:02:33-08:00",
+      "reason_to_contact_now": "Published via Product Hunt；2026-11-29T19:57:06-08:00；Agent signals: mcp",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "PandaProbe",
-        "agent_keyword_hits": [],
+        "original_title": "Human Context MCP",
+        "agent_keyword_hits": [
+          "mcp"
+        ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
       }
     },
     {
-      "id": "product-hunt-cf15ad583da4",
+      "id": "product-hunt-41b456642f30",
       "source": "Product Hunt",
-      "name": "Toat",
-      "url": "https://www.producthunt.com/products/toat",
-      "description": "AI assistant with its own phone, so you can put yours down Discussion | Link",
-      "published_at": "2026-12-01T22:00:56-08:00",
-      "discovered_at": "2026-12-06T08:40:07+00:00",
-      "author": "Shruti Jain",
+      "name": "Postproxy Ads",
+      "url": "https://www.producthunt.com/products/postproxy",
+      "description": "Boost posts and run ad campaigns via API or your agent Discussion | Link",
+      "published_at": "2026-12-02T08:08:06-08:00",
+      "discovered_at": "2026-12-07T09:38:46+00:00",
+      "author": "Dmitry Sereda",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-01T22:00:56-08:00"
+        "2026-12-02T08:08:06-08:00"
       ],
-      "raw_text": "Toat AI assistant with its own phone, so you can put yours down Discussion | Link ",
+      "raw_text": "Postproxy Ads Boost posts and run ad campaigns via API or your agent Discussion | Link ",
       "opportunity_type": "Manus型",
-      "score": 25.8,
+      "score": 27.9,
       "dimension_scores": {
         "growth_speed": 30.0,
         "agent_innovation": 24,
         "community_signal": 18.0,
-        "api_consumption_potential": 25,
-        "commercialization": 36,
+        "api_consumption_potential": 30,
+        "commercialization": 50,
         "kimi_strategic_fit": 25
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-01T22:00:56-08:00",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-02T08:08:06-08:00",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Toat",
+        "original_title": "Postproxy Ads",
         "agent_keyword_hits": [],
-        "commercial_keyword_hits": [],
+        "commercial_keyword_hits": [
+          "api"
+        ],
         "ecosystem_keyword_hits": []
       }
     }
