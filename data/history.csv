@@ -1044,3 +1044,13 @@ run_at,id,name,source,score,opportunity_type,recommended_action,metric_name,metr
 2026-12-07T09:38:47+00:00,product-hunt-c5cd15e6256b,Morrow,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-07T09:38:47+00:00,product-hunt-cdfb2403f9a7,Human Context MCP,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-07T09:38:47+00:00,product-hunt-41b456642f30,Postproxy Ads,Product Hunt,27.9,Manus型,暂不跟进,none,0.0
+2026-12-08T11:45:40+00:00,github-10835ef1d8fb,wrong-nebula/sculta,GitHub,66.3,OpenClaw型,持续观察,stars,13383.0
+2026-12-08T11:45:40+00:00,github-38dd37ae8f9e,sarvarbekabdupattoyev/dictator-win,GitHub,66.3,OpenClaw型,持续观察,stars,818.0
+2026-12-08T11:45:40+00:00,github-2de2f9051748,HKUDS/Game-Anything,GitHub,62.5,OpenClaw型,持续观察,stars,3185.0
+2026-12-08T11:45:40+00:00,github-3ff379b8fadd,datawhalechina/how-agentic,GitHub,62.5,OpenClaw型,持续观察,stars,1102.0
+2026-12-08T11:45:40+00:00,github-03ce93c13a60,sai2fast/zword,GitHub,62.5,OpenClaw型,持续观察,stars,806.0
+2026-12-08T11:45:40+00:00,github-db002603146b,liebridunin1973/meshmuse,GitHub,62.5,OpenClaw型,持续观察,stars,690.0
+2026-12-08T11:45:40+00:00,product-hunt-16192d6b51d3,Suncly for Agent Tool Assurance,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-08T11:45:40+00:00,product-hunt-0884dbb8ba86,Trigger.dev: Agent observability,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-08T11:45:40+00:00,product-hunt-3a6b8b45eaf1,Postatron,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-08T11:45:40+00:00,product-hunt-cf35df42b646,Evals by Agnost AI,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
