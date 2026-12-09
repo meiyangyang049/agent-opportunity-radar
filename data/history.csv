@@ -1054,3 +1054,13 @@ run_at,id,name,source,score,opportunity_type,recommended_action,metric_name,metr
 2026-12-08T11:45:40+00:00,product-hunt-0884dbb8ba86,Trigger.dev: Agent observability,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-08T11:45:40+00:00,product-hunt-3a6b8b45eaf1,Postatron,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-08T11:45:40+00:00,product-hunt-cf35df42b646,Evals by Agnost AI,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-09T12:30:45+00:00,github-10835ef1d8fb,wrong-nebula/sculta,GitHub,66.3,OpenClaw型,持续观察,stars,14767.0
+2026-12-09T12:30:45+00:00,github-38dd37ae8f9e,sarvarbekabdupattoyev/dictator-win,GitHub,65.3,OpenClaw型,持续观察,stars,820.0
+2026-12-09T12:30:45+00:00,github-31943a277d8e,mrnote-ai/MRNote,GitHub,63.0,OpenClaw型,持续观察,stars,1170.0
+2026-12-09T12:30:45+00:00,github-2de2f9051748,HKUDS/Game-Anything,GitHub,62.5,OpenClaw型,持续观察,stars,3979.0
+2026-12-09T12:30:45+00:00,github-03ce93c13a60,sai2fast/zword,GitHub,62.5,OpenClaw型,持续观察,stars,1646.0
+2026-12-09T12:30:45+00:00,github-3ff379b8fadd,datawhalechina/how-agentic,GitHub,62.5,OpenClaw型,持续观察,stars,1300.0
+2026-12-09T12:30:45+00:00,product-hunt-a13c83212607,Canva Cora,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-09T12:30:45+00:00,product-hunt-36b8c52a1fd7,hivemon,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-09T12:30:45+00:00,product-hunt-8af869354936,ForeverLink,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-09T12:30:45+00:00,product-hunt-9769cb9c3763,Amnify,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
