@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-11T16:13:43+00:00",
-    "generated_at_display": "2026-12-12 00:13 CST",
+    "generated_at": "2026-12-12T15:29:10+00:00",
+    "generated_at_display": "2026-12-12 23:29 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,21 +16,87 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 50,
+    "candidate_pool_size": 39,
     "pool_by_source": {
-      "GitHub": 20,
-      "Hacker News": 25,
-      "Product Hunt": 5
+      "GitHub": 16,
+      "Hacker News": 15,
+      "Product Hunt": 8
     },
     "pool_by_type": {
-      "OpenClaw型": 22,
-      "Manus型": 6,
-      "其他Agent": 22
+      "OpenClaw型": 17,
+      "其他Agent": 14,
+      "Manus型": 8
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
   },
   "candidates": [
+    {
+      "id": "github-0560f3c264aa",
+      "source": "GitHub",
+      "name": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "published_at": "2026-12-11T21:31:11Z",
+      "discovered_at": "2026-12-12T15:29:07+00:00",
+      "author": "51bodila",
+      "metrics": {
+        "stars": 688,
+        "forks": 71,
+        "open_issues": 0,
+        "watchers": 688
+      },
+      "tags": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "evidence": [
+        "688 GitHub stars",
+        "71 forks",
+        "Created 2026-12-11"
+      ],
+      "raw_text": "51bodila/awesome-chatgpt-trading Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex. ai-trading algorithmic-trading alpaca backtesting chatgpt codex learn-trading llm multi-agent openai paper-trading python quant-trading quantitative-finance trading-agents trading-bot",
+      "opportunity_type": "OpenClaw型",
+      "score": 69.0,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 46,
+        "community_signal": 100.0,
+        "api_consumption_potential": 57,
+        "commercialization": 18,
+        "kimi_strategic_fit": 45
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "688 GitHub stars；71 forks；Created 2026-12-11",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-12-12T15:27:48Z",
+        "homepage": null,
+        "agent_keyword_hits": [
+          "ai agent",
+          "multi-agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
     {
       "id": "github-2de2f9051748",
       "source": "GitHub",
@@ -38,13 +104,13 @@
       "url": "https://github.com/HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "published_at": "2026-12-06T05:12:35Z",
-      "discovered_at": "2026-12-11T16:13:40+00:00",
+      "discovered_at": "2026-12-12T15:29:06+00:00",
       "author": "HKUDS",
       "metrics": {
-        "stars": 6152,
-        "forks": 572,
-        "open_issues": 17,
-        "watchers": 6152
+        "stars": 6418,
+        "forks": 600,
+        "open_issues": 25,
+        "watchers": 6418
       },
       "tags": [
         "agentic-ai",
@@ -59,9 +125,9 @@
         "rl-environment"
       ],
       "evidence": [
-        "+508 stars since last run",
-        "6,152 GitHub stars",
-        "572 forks",
+        "+266 stars since last run",
+        "6,418 GitHub stars",
+        "600 forks",
         "Created 2026-12-06"
       ],
       "raw_text": "HKUDS/Game-Anything Game-Anything: Play Games. Learn Anything agentic-ai ai-agents browser-games edtech game-based-learning game-development game-generation llm reinforcement-learning rl-environment",
@@ -76,21 +142,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+508 stars since last run；6,152 GitHub stars；572 forks",
+      "reason_to_contact_now": "+266 stars since last run；6,418 GitHub stars；600 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "JavaScript",
-        "updated_at": "2026-12-11T16:12:09Z",
+        "updated_at": "2026-12-12T15:28:55Z",
         "homepage": "https://agx.cool",
         "agent_keyword_hits": [
           "agentic"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 508.0,
-        "metric_velocity_per_day": 487.09007979225163
+        "metric_delta": 266.0,
+        "metric_velocity_per_day": 274.4920993227991
       }
     },
     {
@@ -100,19 +166,19 @@
       "url": "https://github.com/sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "published_at": "2026-12-07T06:58:03Z",
-      "discovered_at": "2026-12-11T16:13:40+00:00",
+      "discovered_at": "2026-12-12T15:29:06+00:00",
       "author": "sai2fast",
       "metrics": {
-        "stars": 2464,
-        "forks": 291,
-        "open_issues": 21,
-        "watchers": 2464
+        "stars": 2631,
+        "forks": 323,
+        "open_issues": 30,
+        "watchers": 2631
       },
       "tags": [],
       "evidence": [
-        "+430 stars since last run",
-        "2,464 GitHub stars",
-        "291 forks",
+        "+167 stars since last run",
+        "2,631 GitHub stars",
+        "323 forks",
         "Created 2026-12-07"
       ],
       "raw_text": "sai2fast/zword The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. ",
@@ -127,123 +193,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+430 stars since last run；2,464 GitHub stars；291 forks",
+      "reason_to_contact_now": "+167 stars since last run；2,631 GitHub stars；323 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-11T16:09:32Z",
+        "updated_at": "2026-12-12T15:25:42Z",
         "homepage": "https://zword.to/",
         "agent_keyword_hits": [
           "ai agent"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 430.0,
-        "metric_velocity_per_day": 412.3006580918665
-      }
-    },
-    {
-      "id": "github-73fc26d356eb",
-      "source": "GitHub",
-      "name": "QwinkleTee/fastsh",
-      "url": "https://github.com/QwinkleTee/fastsh",
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "published_at": "2026-12-06T10:15:16Z",
-      "discovered_at": "2026-12-11T16:13:40+00:00",
-      "author": "QwinkleTee",
-      "metrics": {
-        "stars": 1962,
-        "forks": 122,
-        "open_issues": 33,
-        "watchers": 1962
-      },
-      "tags": [],
-      "evidence": [
-        "+157 stars since last run",
-        "1,962 GitHub stars",
-        "122 forks",
-        "Created 2026-12-06"
-      ],
-      "raw_text": "QwinkleTee/fastsh Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe ",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+157 stars since last run；1,962 GitHub stars；122 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-12-11T16:02:36Z",
-        "homepage": null,
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 157.0,
-        "metric_velocity_per_day": 150.5376821405187
-      }
-    },
-    {
-      "id": "github-3ff379b8fadd",
-      "source": "GitHub",
-      "name": "datawhalechina/how-agentic",
-      "url": "https://github.com/datawhalechina/how-agentic",
-      "description": "📚 《从零开始设计智能体》",
-      "published_at": "2026-12-04T11:00:47Z",
-      "discovered_at": "2026-12-11T16:13:40+00:00",
-      "author": "datawhalechina",
-      "metrics": {
-        "stars": 1558,
-        "forks": 153,
-        "open_issues": 10,
-        "watchers": 1558
-      },
-      "tags": [],
-      "evidence": [
-        "+87 stars since last run",
-        "1,558 GitHub stars",
-        "153 forks",
-        "Created 2026-12-04"
-      ],
-      "raw_text": "datawhalechina/how-agentic 📚 《从零开始设计智能体》 ",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+87 stars since last run；1,558 GitHub stars；153 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-11T16:11:28Z",
-        "homepage": "http://datawhalechina.github.io/how-agentic/",
-        "agent_keyword_hits": [
-          "agentic"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 87.0,
-        "metric_velocity_per_day": 83.41897035812183
+        "metric_delta": 167.0,
+        "metric_velocity_per_day": 172.33150596581746
       }
     },
     {
@@ -253,13 +217,13 @@
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "published_at": "2026-12-09T22:12:08Z",
-      "discovered_at": "2026-12-11T16:13:41+00:00",
+      "discovered_at": "2026-12-12T15:29:08+00:00",
       "author": "warpdotdev",
       "metrics": {
-        "stars": 517,
-        "forks": 29,
-        "open_issues": 2,
-        "watchers": 517
+        "stars": 952,
+        "forks": 66,
+        "open_issues": 3,
+        "watchers": 952
       },
       "tags": [
         "agentic-ai",
@@ -271,8 +235,9 @@
         "software-factory"
       ],
       "evidence": [
-        "517 GitHub stars",
-        "29 forks",
+        "+435 stars since last run",
+        "952 GitHub stars",
+        "66 forks",
         "Created 2026-12-09"
       ],
       "raw_text": "warpdotdev/open-factory-spec Open Factory Spec is an open, declarative specification for building software factories. agentic-ai ai-agents coding-agents developer-tools factories-as-code open-specification software-factory",
@@ -287,19 +252,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "517 GitHub stars；29 forks；Created 2026-12-09",
+      "reason_to_contact_now": "+435 stars since last run；952 GitHub stars；66 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": null,
-        "updated_at": "2026-12-11T16:13:35Z",
+        "updated_at": "2026-12-12T15:21:31Z",
         "homepage": "",
         "agent_keyword_hits": [
           "agentic"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 435.0,
+        "metric_velocity_per_day": 448.88745565946465
       }
     },
     {
@@ -309,13 +276,13 @@
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "published_at": "2026-12-09T12:17:22Z",
-      "discovered_at": "2026-12-11T16:13:40+00:00",
+      "discovered_at": "2026-12-12T15:29:06+00:00",
       "author": "Misakago",
       "metrics": {
-        "stars": 2500,
-        "forks": 265,
-        "open_issues": 52,
-        "watchers": 2500
+        "stars": 2835,
+        "forks": 323,
+        "open_issues": 40,
+        "watchers": 2835
       },
       "tags": [
         "2d-animation",
@@ -338,8 +305,9 @@
         "zero-sdk"
       ],
       "evidence": [
-        "2,500 GitHub stars",
-        "265 forks",
+        "+335 stars since last run",
+        "2,835 GitHub stars",
+        "323 forks",
         "Created 2026-12-09"
       ],
       "raw_text": "Misakago/langcore-live2d-studio Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill) 2d-animation agent-skills ai-agent anime arkit avatar cloudflare-workers face-tracking gemini live2d mediapipe nano-banana-3 physics react typescript vtuber webgl2 zero-sdk",
@@ -354,13 +322,13 @@
         "kimi_strategic_fit": 41
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "2,500 GitHub stars；265 forks；Created 2026-12-09",
+      "reason_to_contact_now": "+335 stars since last run；2,835 GitHub stars；323 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-12-11T16:13:15Z",
+        "updated_at": "2026-12-12T15:21:51Z",
         "homepage": "https://langcore-live2d-studio.togetherconsider.workers.dev",
         "agent_keyword_hits": [],
         "commercial_keyword_hits": [
@@ -368,51 +336,78 @@
         ],
         "ecosystem_keyword_hits": [
           "skill"
-        ]
+        ],
+        "metric_delta": 335.0,
+        "metric_velocity_per_day": 345.694937117059
       }
     },
     {
-      "id": "hackernews-74cae6aac3db",
-      "source": "Hacker News",
-      "name": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
-      "url": "https://github.com/pandra-io/pandra/",
-      "description": "Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who've tried it, we decided to refine the idea and create an OSS CLI tool to facilitate it. We’re excited to launch it here and hope you’ll like it! Background: I too customized my coding agent setup with highly recommended skills, useful MCP server, comprehensive AGENTS.md rules, and what not. It started well, but over time this setup grew unwieldily. I lost track of what I put there and why, and what is relevant or stale. All of this baggage enters the context and drives my agent's behavior, decisions and results. A skill I once tried for a project, gets triggered in an arbitrary chat, and worse, could conflict with another prompt. Moving this into repo scope doesn't help because now I need to sync and update across many different repos. Plus, when others in my team work on the repo, that setup mixed with their's, which added a whole other dimension of friction. My solution was to reorganize the bloated coding agent setup into lean, self-contained packages of instructions, skills, MCPs, and hooks. In other words, to create purposeful agents out of my existing coding agent. Every agent declares its metadata and dependencies in a toml file, which is locked to ensure reproducibility (think uv). I push this agent to a Git repo, and share it with my team, use it in another project, or deploy it to another environment. The agent runs on the user’s coding agent, but doesn't mix with their personal settings or with other agents, so anyone who runs an agent gets exactly the setup originally intended (think Python virtual environments). The agent package is portable and harness agnostic, so I can mix different harnesses in the same flow (think adversary reviews), use the right harnesses&model for the job (think dev subscription vs production), and have the freedom to switch anytime. The CLI tool has even more useful features, such as secret management, scripting with agents, session management, micro VM, containerization and more. Hope you find this useful and looking forward to your questions and feedback.",
-      "published_at": "1797004320",
-      "discovered_at": "2026-12-11T16:13:43+00:00",
-      "author": "itaysk",
+      "id": "github-19867b978e27",
+      "source": "GitHub",
+      "name": "kaomei/explainer-video",
+      "url": "https://github.com/kaomei/explainer-video",
+      "description": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor.",
+      "published_at": "2026-12-06T11:32:02Z",
+      "discovered_at": "2026-12-12T15:29:07+00:00",
+      "author": "kaomei",
       "metrics": {
-        "points": 2,
-        "comments": 0
+        "stars": 287,
+        "forks": 51,
+        "open_issues": 0,
+        "watchers": 287
       },
-      "tags": [],
-      "evidence": [
-        "2 HN points",
-        "0 comments"
+      "tags": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "codex",
+        "codex-skill",
+        "cursor",
+        "data-visualization",
+        "explainer-video",
+        "faceless-youtube",
+        "google-antigravity",
+        "manim",
+        "mcp-server",
+        "motion-graphics",
+        "product-launch",
+        "remotion",
+        "threejs",
+        "video-generation",
+        "webgl",
+        "youtube-automation"
       ],
-      "raw_text": "Show HN: Pandra – Declarative, portable, and reproducible AI agents Recently I’ve been working with agents in a way that I think stands out among conventional methods. After receiving positive feedback from colleagues who've tried it, we decided to refine the idea and create an OSS CLI tool to facilitate it. We’re excited to launch it here and hope you’ll like it! Background: I too customized my coding agent setup with highly recommended skills, useful MCP server, comprehensive AGENTS.md rules, and what not. It started well, but over time this setup grew unwieldily. I lost track of what I put there and why, and what is relevant or stale. All of this baggage enters the context and drives my agent's behavior, decisions and results. A skill I once tried for a project, gets triggered in an arbitrary chat, and worse, could conflict with another prompt. Moving this into repo scope doesn't help because now I need to sync and update across many different repos. Plus, when others in my team work on the repo, that setup mixed with their's, which added a whole other dimension of friction. My solution was to reorganize the bloated coding agent setup into lean, self-contained packages of instructions, skills, MCPs, and hooks. In other words, to create purposeful agents out of my existing coding agent. Every agent declares its metadata and dependencies in a toml file, which is locked to ensure reproducibility (think uv). I push this agent to a Git repo, and share it with my team, use it in another project, or deploy it to another environment. The agent runs on the user’s coding agent, but doesn't mix with their personal settings or with other agents, so anyone who runs an agent gets exactly the setup originally intended (think Python virtual environments). The agent package is portable and harness agnostic, so I can mix different harnesses in the same flow (think adversary reviews), use the right harnesses&model for the job (think dev subscription vs production), and have the freedom to switch anytime. The CLI tool has even more useful features, such as secret management, scripting with agents, session management, micro VM, containerization and more. Hope you find this useful and looking forward to your questions and feedback.",
-      "opportunity_type": "Manus型",
-      "score": 39.9,
+      "evidence": [
+        "287 GitHub stars",
+        "51 forks",
+        "Created 2026-12-06"
+      ],
+      "raw_text": "kaomei/explainer-video Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex, Antigravity & Cursor. agent-skills claude-code claude-skills code-animation codex codex-skill cursor data-visualization explainer-video faceless-youtube google-antigravity manim mcp-server motion-graphics product-launch remotion threejs video-generation webgl youtube-automation",
+      "opportunity_type": "OpenClaw型",
+      "score": 60.4,
       "dimension_scores": {
-        "growth_speed": 30.8,
-        "agent_innovation": 46,
-        "community_signal": 39.4,
-        "api_consumption_potential": 44,
+        "growth_speed": 79.9,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 37,
         "commercialization": 32,
-        "kimi_strategic_fit": 53
+        "kimi_strategic_fit": 47
       },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "2 HN points；0 comments；Agent signals: ai agent, mcp",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "287 GitHub stars；51 forks；Created 2026-12-06",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50854743",
+        "language": "HTML",
+        "updated_at": "2026-12-12T15:21:17Z",
+        "homepage": "https://kaomei.github.io/explainer-video/",
         "agent_keyword_hits": [
-          "ai agent",
           "mcp"
         ],
         "commercial_keyword_hits": [
-          "subscription"
+          "api"
         ],
         "ecosystem_keyword_hits": [
           "skill"
@@ -426,7 +421,7 @@
       "url": "https://www.producthunt.com/products/behavly-2",
       "description": "Agentic Analytics and Lifecycle Email for SaaS Discussion | Link",
       "published_at": "2026-12-10T09:40:36-08:00",
-      "discovered_at": "2026-12-11T16:13:43+00:00",
+      "discovered_at": "2026-12-12T15:29:10+00:00",
       "author": "Ardit Karavidaj",
       "metrics": {},
       "tags": [],
@@ -464,21 +459,21 @@
       }
     },
     {
-      "id": "product-hunt-ccaab6242b8f",
+      "id": "product-hunt-ba40f443f04a",
       "source": "Product Hunt",
-      "name": "Hronika",
-      "url": "https://www.producthunt.com/products/hronika",
-      "description": "Version control for AI agents Discussion | Link",
-      "published_at": "2026-12-07T02:00:43-08:00",
-      "discovered_at": "2026-12-11T16:13:43+00:00",
-      "author": "Miodrag Vilotijević",
+      "name": "Weaver",
+      "url": "https://www.producthunt.com/products/weaver-5",
+      "description": "Your proactive AI agent for email and message Discussion | Link",
+      "published_at": "2026-12-10T17:56:00-08:00",
+      "discovered_at": "2026-12-12T15:29:10+00:00",
+      "author": "Zac Zuo",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-07T02:00:43-08:00"
+        "2026-12-10T17:56:00-08:00"
       ],
-      "raw_text": "Hronika Version control for AI agents Discussion | Link ",
+      "raw_text": "Weaver Your proactive AI agent for email and message Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -490,14 +485,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-07T02:00:43-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-10T17:56:00-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Hronika",
+        "original_title": "Weaver",
         "agent_keyword_hits": [
           "ai agent"
         ],
@@ -506,21 +501,21 @@
       }
     },
     {
-      "id": "product-hunt-46403c95d236",
+      "id": "product-hunt-48cb321993e2",
       "source": "Product Hunt",
-      "name": "Exa 3.1",
-      "url": "https://www.producthunt.com/products/exa-ai",
-      "description": "Faster search for AI agents, with a bigger structured index Discussion | Link",
-      "published_at": "2026-12-10T11:13:47-08:00",
-      "discovered_at": "2026-12-11T16:13:43+00:00",
-      "author": "Rohan Chaubey",
+      "name": "Roma",
+      "url": "https://www.producthunt.com/products/roma-2",
+      "description": "The to-do list for your AI agents Discussion | Link",
+      "published_at": "2026-12-11T07:47:27-08:00",
+      "discovered_at": "2026-12-12T15:29:10+00:00",
+      "author": "Nico Lumma",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-10T11:13:47-08:00"
+        "2026-12-11T07:47:27-08:00"
       ],
-      "raw_text": "Exa 3.1 Faster search for AI agents, with a bigger structured index Discussion | Link ",
+      "raw_text": "Roma The to-do list for your AI agents Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -532,14 +527,56 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-10T11:13:47-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-11T07:47:27-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Exa 3.1",
+        "original_title": "Roma",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-8ae6c9349078",
+      "source": "Product Hunt",
+      "name": "Claude Duet",
+      "url": "https://www.producthunt.com/products/claude",
+      "description": "Proactive AI agent for work Discussion | Link",
+      "published_at": "2026-12-10T16:59:43-08:00",
+      "discovered_at": "2026-12-12T15:29:10+00:00",
+      "author": "Rajiv Ayyangar",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-10T16:59:43-08:00"
+      ],
+      "raw_text": "Claude Duet Proactive AI agent for work Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-10T16:59:43-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Claude Duet",
         "agent_keyword_hits": [
           "ai agent"
         ],
