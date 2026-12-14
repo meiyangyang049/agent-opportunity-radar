@@ -1104,3 +1104,13 @@ run_at,id,name,source,score,opportunity_type,recommended_action,metric_name,metr
 2026-12-13T14:17:27+00:00,product-hunt-ba40f443f04a,Weaver,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-13T14:17:27+00:00,product-hunt-8df15888209b,Agent+ by Tarrasmart,Product Hunt,25.8,Manus型,暂不跟进,none,0.0
 2026-12-13T14:17:27+00:00,product-hunt-cfcdf4f2e6e3,BrewPing,Product Hunt,25.8,Manus型,暂不跟进,none,0.0
+2026-12-14T15:26:43+00:00,github-ccd80c9357de,future-agi/omega,GitHub,72.9,OpenClaw型,持续观察,stars,243.0
+2026-12-14T15:26:43+00:00,github-0560f3c264aa,51bodila/awesome-chatgpt-trading,GitHub,69.0,OpenClaw型,持续观察,stars,1034.0
+2026-12-14T15:26:43+00:00,github-9eae1c62e3ab,Exploit-Garbage/Plumb,GitHub,66.0,OpenClaw型,持续观察,stars,537.0
+2026-12-14T15:26:43+00:00,github-03ce93c13a60,sai2fast/zword,GitHub,62.5,OpenClaw型,持续观察,stars,2932.0
+2026-12-14T15:26:43+00:00,github-11e074496ac3,warpdotdev/open-factory-spec,GitHub,62.5,OpenClaw型,持续观察,stars,1298.0
+2026-12-14T15:26:43+00:00,github-fe480e6897e2,mikutyan4/P-Accept,GitHub,59.2,OpenClaw型,持续观察,stars,1052.0
+2026-12-14T15:26:43+00:00,hackernews-9357cfcb2b30,Show HN: LaunchMori – a product launch directory you can query over MCP,Hacker News,31.0,Manus型,暂不跟进,points,1.0
+2026-12-14T15:26:43+00:00,product-hunt-29977c0af254,Enio,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-14T15:26:43+00:00,product-hunt-6f1b87baf9cf,Instinct app,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-14T15:26:43+00:00,product-hunt-c7dd658840c5,Arcjet,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
