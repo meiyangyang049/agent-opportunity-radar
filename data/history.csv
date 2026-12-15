@@ -1114,3 +1114,13 @@ run_at,id,name,source,score,opportunity_type,recommended_action,metric_name,metr
 2026-12-14T15:26:43+00:00,product-hunt-29977c0af254,Enio,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-14T15:26:43+00:00,product-hunt-6f1b87baf9cf,Instinct app,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-14T15:26:43+00:00,product-hunt-c7dd658840c5,Arcjet,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-15T20:07:38+00:00,github-ccd80c9357de,future-agi/omega,GitHub,72.9,OpenClaw型,持续观察,stars,839.0
+2026-12-15T20:07:38+00:00,github-0560f3c264aa,51bodila/awesome-chatgpt-trading,GitHub,69.0,OpenClaw型,持续观察,stars,1112.0
+2026-12-15T20:07:38+00:00,github-9eae1c62e3ab,Exploit-Garbage/Plumb,GitHub,66.0,OpenClaw型,持续观察,stars,688.0
+2026-12-15T20:07:38+00:00,github-bdfa52e0e6c4,A7s-AI/a7s-builder,GitHub,62.9,OpenClaw型,持续观察,stars,135.0
+2026-12-15T20:07:38+00:00,github-03c0eb942ca4,walidboulanouar/freefall,GitHub,62.5,OpenClaw型,持续观察,stars,5319.0
+2026-12-15T20:07:38+00:00,github-11e074496ac3,warpdotdev/open-factory-spec,GitHub,62.5,OpenClaw型,持续观察,stars,1395.0
+2026-12-15T20:07:38+00:00,product-hunt-a821ed943d71,Krisp Voice Isolation API,Product Hunt,31.8,Manus型,暂不跟进,none,0.0
+2026-12-15T20:07:38+00:00,product-hunt-d07a5f07c9b4,Agent Max by Animaker,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-15T20:07:38+00:00,product-hunt-5ea4f11e3683,postmote,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-15T20:07:38+00:00,product-hunt-2205ed285e87,Stack Overflow for Agents,Product Hunt,29.6,Manus型,暂不跟进,none,0.0

@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-14T15:26:43+00:00",
-    "generated_at_display": "2026-12-14 23:26 CST",
+    "generated_at": "2026-12-15T20:07:38+00:00",
+    "generated_at_display": "2026-12-16 04:07 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,16 +16,16 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 39,
+    "candidate_pool_size": 56,
     "pool_by_source": {
-      "GitHub": 12,
-      "Hacker News": 21,
-      "Product Hunt": 6
+      "GitHub": 13,
+      "Hacker News": 30,
+      "Product Hunt": 13
     },
     "pool_by_type": {
-      "OpenClaw型": 17,
-      "其他Agent": 15,
-      "Manus型": 7
+      "OpenClaw型": 16,
+      "其他Agent": 27,
+      "Manus型": 13
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
@@ -38,13 +38,13 @@
       "url": "https://github.com/future-agi/omega",
       "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "published_at": "2026-12-10T07:24:56Z",
-      "discovered_at": "2026-12-14T15:26:38+00:00",
+      "discovered_at": "2026-12-15T20:07:35+00:00",
       "author": "future-agi",
       "metrics": {
-        "stars": 243,
-        "forks": 16,
-        "open_issues": 73,
-        "watchers": 243
+        "stars": 839,
+        "forks": 33,
+        "open_issues": 108,
+        "watchers": 839
       },
       "tags": [
         "agent-framework",
@@ -57,9 +57,9 @@
         "typescript"
       ],
       "evidence": [
-        "+153 stars since last run",
-        "243 GitHub stars",
-        "16 forks",
+        "+596 stars since last run",
+        "839 GitHub stars",
+        "33 forks",
         "Created 2026-12-10"
       ],
       "raw_text": "future-agi/omega Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) agent-framework ai-agents autonomous-agents mcp multi-agent open-source python typescript",
@@ -74,13 +74,13 @@
         "kimi_strategic_fit": 51
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+153 stars since last run；243 GitHub stars；16 forks",
+      "reason_to_contact_now": "+596 stars since last run；839 GitHub stars；33 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-12-14T15:25:13Z",
+        "updated_at": "2026-12-15T20:04:23Z",
         "homepage": "https://futureagi.com",
         "agent_keyword_hits": [
           "ai agent",
@@ -89,8 +89,8 @@
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 153.0,
-        "metric_velocity_per_day": 145.9781792482
+        "metric_delta": 596.0,
+        "metric_velocity_per_day": 498.71095830710374
       }
     },
     {
@@ -100,13 +100,13 @@
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
       "published_at": "2026-12-11T21:31:11Z",
-      "discovered_at": "2026-12-14T15:26:38+00:00",
+      "discovered_at": "2026-12-15T20:07:35+00:00",
       "author": "51bodila",
       "metrics": {
-        "stars": 1034,
-        "forks": 119,
+        "stars": 1112,
+        "forks": 134,
         "open_issues": 3,
-        "watchers": 1034
+        "watchers": 1112
       },
       "tags": [
         "ai-trading",
@@ -127,9 +127,9 @@
         "trading-bot"
       ],
       "evidence": [
-        "+75 stars since last run",
-        "1,034 GitHub stars",
-        "119 forks",
+        "+78 stars since last run",
+        "1,112 GitHub stars",
+        "134 forks",
         "Created 2026-12-11"
       ],
       "raw_text": "51bodila/awesome-chatgpt-trading Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex. ai-trading algorithmic-trading alpaca backtesting chatgpt codex learn-trading llm multi-agent openai paper-trading python quant-trading quantitative-finance trading-agents trading-bot",
@@ -144,13 +144,13 @@
         "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+75 stars since last run；1,034 GitHub stars；119 forks",
+      "reason_to_contact_now": "+78 stars since last run；1,112 GitHub stars；134 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Python",
-        "updated_at": "2026-12-14T15:13:19Z",
+        "updated_at": "2026-12-15T19:17:58Z",
         "homepage": null,
         "agent_keyword_hits": [
           "ai agent",
@@ -158,8 +158,8 @@
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 75.0,
-        "metric_velocity_per_day": 71.55793100401961
+        "metric_delta": 78.0,
+        "metric_velocity_per_day": 65.2675415234129
       }
     },
     {
@@ -169,13 +169,13 @@
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "description": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "published_at": "2026-12-12T12:06:44Z",
-      "discovered_at": "2026-12-14T15:26:38+00:00",
+      "discovered_at": "2026-12-15T20:07:35+00:00",
       "author": "Exploit-Garbage",
       "metrics": {
-        "stars": 537,
-        "forks": 195,
-        "open_issues": 3,
-        "watchers": 537
+        "stars": 688,
+        "forks": 238,
+        "open_issues": 2,
+        "watchers": 688
       },
       "tags": [
         "0day",
@@ -195,9 +195,9 @@
         "zero-day"
       ],
       "evidence": [
-        "+363 stars since last run",
-        "537 GitHub stars",
-        "195 forks",
+        "+151 stars since last run",
+        "688 GitHub stars",
+        "238 forks",
         "Created 2026-12-12"
       ],
       "raw_text": "Exploit-Garbage/Plumb Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces. 0day ai-security appsec autonomous-agents codex cybersecurity exploit-development llm-agents multi-agent offensive-security rce reverse-engineering security-research vulnerability-research zero-day",
@@ -212,13 +212,13 @@
         "kimi_strategic_fit": 47
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+363 stars since last run；537 GitHub stars；195 forks",
+      "reason_to_contact_now": "+151 stars since last run；688 GitHub stars；238 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Python",
-        "updated_at": "2026-12-14T15:23:05Z",
+        "updated_at": "2026-12-15T19:58:07Z",
         "homepage": "https://0day-rubbish.com/blog",
         "agent_keyword_hits": [
           "multi-agent"
@@ -227,33 +227,106 @@
         "ecosystem_keyword_hits": [
           "self-hosted"
         ],
-        "metric_delta": 363.0,
-        "metric_velocity_per_day": 346.3403860594549
+        "metric_delta": 151.0,
+        "metric_velocity_per_day": 126.35126628250447
       }
     },
     {
-      "id": "github-03ce93c13a60",
+      "id": "github-bdfa52e0e6c4",
       "source": "GitHub",
-      "name": "sai2fast/zword",
-      "url": "https://github.com/sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "published_at": "2026-12-07T06:58:03Z",
-      "discovered_at": "2026-12-14T15:26:37+00:00",
-      "author": "sai2fast",
+      "name": "A7s-AI/a7s-builder",
+      "url": "https://github.com/A7s-AI/a7s-builder",
+      "description": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT)",
+      "published_at": "2026-12-14T15:33:41Z",
+      "discovered_at": "2026-12-15T20:07:35+00:00",
+      "author": "A7s-AI",
       "metrics": {
-        "stars": 2932,
-        "forks": 371,
-        "open_issues": 19,
-        "watchers": 2932
+        "stars": 135,
+        "forks": 62,
+        "open_issues": 10,
+        "watchers": 135
       },
-      "tags": [],
-      "evidence": [
-        "+195 stars since last run",
-        "2,932 GitHub stars",
-        "371 forks",
-        "Created 2026-12-07"
+      "tags": [
+        "ai-agents",
+        "claude-code",
+        "cloudflare-d1",
+        "cloudflare-workers",
+        "codex",
+        "mcp",
+        "saas-starter",
+        "tanstack-start",
+        "typescript",
+        "vibe-coding"
       ],
-      "raw_text": "sai2fast/zword The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes. ",
+      "evidence": [
+        "135 GitHub stars",
+        "62 forks",
+        "Created 2026-12-14"
+      ],
+      "raw_text": "A7s-AI/a7s-builder Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & a7S growth. (MIT) ai-agents claude-code cloudflare-d1 cloudflare-workers codex mcp saas-starter tanstack-start typescript vibe-coding",
+      "opportunity_type": "OpenClaw型",
+      "score": 62.9,
+      "dimension_scores": {
+        "growth_speed": 93.1,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 37,
+        "commercialization": 32,
+        "kimi_strategic_fit": 39
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "135 GitHub stars；62 forks；Created 2026-12-14",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "TypeScript",
+        "updated_at": "2026-12-15T17:26:21Z",
+        "homepage": "https://builder.a7s.ai",
+        "agent_keyword_hits": [
+          "mcp"
+        ],
+        "commercial_keyword_hits": [
+          "saas"
+        ],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "github-03c0eb942ca4",
+      "source": "GitHub",
+      "name": "walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "published_at": "2026-12-15T00:03:35Z",
+      "discovered_at": "2026-12-15T20:07:36+00:00",
+      "author": "walidboulanouar",
+      "metrics": {
+        "stars": 5319,
+        "forks": 935,
+        "open_issues": 385,
+        "watchers": 5319
+      },
+      "tags": [
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "gemini",
+        "llm",
+        "macos",
+        "mcp",
+        "open-source",
+        "openai",
+        "swift",
+        "swiftui",
+        "voice-assistant"
+      ],
+      "evidence": [
+        "5,319 GitHub stars",
+        "935 forks",
+        "Created 2026-12-15"
+      ],
+      "raw_text": "walidboulanouar/freefall The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. ai-agent claude computer-use gemini llm macos mcp open-source openai swift swiftui voice-assistant",
       "opportunity_type": "OpenClaw型",
       "score": 62.5,
       "dimension_scores": {
@@ -265,21 +338,19 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+195 stars since last run；2,932 GitHub stars；371 forks",
+      "reason_to_contact_now": "5,319 GitHub stars；935 forks；Created 2026-12-15",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-12-14T15:22:53Z",
-        "homepage": "https://zword.to/",
+        "language": "Python",
+        "updated_at": "2026-12-15T20:07:07Z",
+        "homepage": "freefall.run",
         "agent_keyword_hits": [
-          "ai agent"
+          "mcp"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 195.0,
-        "metric_velocity_per_day": 186.05062061045098
+        "ecosystem_keyword_hits": []
       }
     },
     {
@@ -289,13 +360,13 @@
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "description": "Open Factory Spec is an open, declarative specification for building software factories.",
       "published_at": "2026-12-09T22:12:08Z",
-      "discovered_at": "2026-12-14T15:26:39+00:00",
+      "discovered_at": "2026-12-15T20:07:36+00:00",
       "author": "warpdotdev",
       "metrics": {
-        "stars": 1298,
-        "forks": 88,
-        "open_issues": 4,
-        "watchers": 1298
+        "stars": 1395,
+        "forks": 96,
+        "open_issues": 7,
+        "watchers": 1395
       },
       "tags": [
         "agentic-ai",
@@ -307,9 +378,9 @@
         "software-factory"
       ],
       "evidence": [
-        "+121 stars since last run",
-        "1,298 GitHub stars",
-        "88 forks",
+        "+97 stars since last run",
+        "1,395 GitHub stars",
+        "96 forks",
         "Created 2026-12-09"
       ],
       "raw_text": "warpdotdev/open-factory-spec Open Factory Spec is an open, declarative specification for building software factories. agentic-ai ai-agents coding-agents developer-tools factories-as-code open-specification software-factory",
@@ -324,139 +395,83 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+121 stars since last run；1,298 GitHub stars；88 forks",
+      "reason_to_contact_now": "+97 stars since last run；1,395 GitHub stars；96 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": null,
-        "updated_at": "2026-12-14T15:26:00Z",
+        "updated_at": "2026-12-15T19:50:13Z",
         "homepage": "",
         "agent_keyword_hits": [
           "agentic"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 121.0,
-        "metric_velocity_per_day": 115.44679535315164
+        "metric_delta": 97.0,
+        "metric_velocity_per_day": 81.166045227834
       }
     },
     {
-      "id": "github-fe480e6897e2",
-      "source": "GitHub",
-      "name": "mikutyan4/P-Accept",
-      "url": "https://github.com/mikutyan4/P-Accept",
-      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
-      "published_at": "2026-12-08T08:20:41Z",
-      "discovered_at": "2026-12-14T15:26:39+00:00",
-      "author": "mikutyan4",
-      "metrics": {
-        "stars": 1052,
-        "forks": 70,
-        "open_issues": 18,
-        "watchers": 1052
-      },
-      "tags": [
-        "academic-writing",
-        "agent-skill",
-        "calibration",
-        "iclr",
-        "llm-evaluation",
-        "neurips",
-        "peer-review",
-        "research-tools"
-      ],
-      "evidence": [
-        "1,052 GitHub stars",
-        "70 forks",
-        "Created 2026-12-08"
-      ],
-      "raw_text": "mikutyan4/P-Accept Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill. academic-writing agent-skill calibration iclr llm-evaluation neurips peer-review research-tools",
-      "opportunity_type": "OpenClaw型",
-      "score": 59.2,
-      "dimension_scores": {
-        "growth_speed": 98.9,
-        "agent_innovation": 24,
-        "community_signal": 100.0,
-        "api_consumption_potential": 25,
-        "commercialization": 18,
-        "kimi_strategic_fit": 41
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "1,052 GitHub stars；70 forks；Created 2026-12-08",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-14T15:19:40Z",
-        "homepage": null,
-        "agent_keyword_hits": [],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "skill"
-        ]
-      }
-    },
-    {
-      "id": "hackernews-9357cfcb2b30",
-      "source": "Hacker News",
-      "name": "Show HN: LaunchMori – a product launch directory you can query over MCP",
-      "url": "https://launchmori.com/",
-      "description": "Show HN: LaunchMori – a product launch directory you can query over MCP",
-      "published_at": "1797255267",
-      "discovered_at": "2026-12-14T15:26:43+00:00",
-      "author": "complextro",
-      "metrics": {
-        "points": 1,
-        "comments": 0
-      },
-      "tags": [],
-      "evidence": [
-        "1 HN points",
-        "0 comments"
-      ],
-      "raw_text": "Show HN: LaunchMori – a product launch directory you can query over MCP ",
-      "opportunity_type": "Manus型",
-      "score": 31.0,
-      "dimension_scores": {
-        "growth_speed": 27.5,
-        "agent_innovation": 35,
-        "community_signal": 33.2,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "1 HN points；0 comments；Agent signals: mcp",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=50889715",
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-29977c0af254",
+      "id": "product-hunt-a821ed943d71",
       "source": "Product Hunt",
-      "name": "Enio",
-      "url": "https://www.producthunt.com/products/enio",
-      "description": "A local AI agent that does things on your computer Discussion | Link",
-      "published_at": "2026-12-13T18:34:25-08:00",
-      "discovered_at": "2026-12-14T15:26:43+00:00",
-      "author": "Mariz Melo",
+      "name": "Krisp Voice Isolation API",
+      "url": "https://www.producthunt.com/products/krisp",
+      "description": "Voice Isolation API for Voice AI Agents Discussion | Link",
+      "published_at": "2026-12-14T10:34:07-08:00",
+      "discovered_at": "2026-12-15T20:07:38+00:00",
+      "author": "Rohan Chaubey",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-13T18:34:25-08:00"
+        "2026-12-14T10:34:07-08:00"
       ],
-      "raw_text": "Enio A local AI agent that does things on your computer Discussion | Link ",
+      "raw_text": "Krisp Voice Isolation API Voice Isolation API for Voice AI Agents Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 31.8,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 37,
+        "commercialization": 50,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-14T10:34:07-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Krisp Voice Isolation API",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [
+          "api"
+        ],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-d07a5f07c9b4",
+      "source": "Product Hunt",
+      "name": "Agent Max by Animaker",
+      "url": "https://www.producthunt.com/products/animaker",
+      "description": "An entire animation studio, packed into one AI agent Discussion | Link",
+      "published_at": "2026-12-11T00:05:38-08:00",
+      "discovered_at": "2026-12-15T20:07:38+00:00",
+      "author": "Jonno Riekwel",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-11T00:05:38-08:00"
+      ],
+      "raw_text": "Agent Max by Animaker An entire animation studio, packed into one AI agent Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -468,14 +483,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-13T18:34:25-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-11T00:05:38-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Enio",
+        "original_title": "Agent Max by Animaker",
         "agent_keyword_hits": [
           "ai agent"
         ],
@@ -484,21 +499,21 @@
       }
     },
     {
-      "id": "product-hunt-6f1b87baf9cf",
+      "id": "product-hunt-5ea4f11e3683",
       "source": "Product Hunt",
-      "name": "Instinct app",
-      "url": "https://www.producthunt.com/products/instinct-3",
-      "description": "Message-first personal AI agent, now with its own app Discussion | Link",
-      "published_at": "2026-12-11T05:47:06-08:00",
-      "discovered_at": "2026-12-14T15:26:43+00:00",
-      "author": "Zac Zuo",
+      "name": "postmote",
+      "url": "https://www.producthunt.com/products/postmote",
+      "description": "Give your AI agent its own email inbox Discussion | Link",
+      "published_at": "2026-12-14T09:52:07-08:00",
+      "discovered_at": "2026-12-15T20:07:38+00:00",
+      "author": "Yahya",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-11T05:47:06-08:00"
+        "2026-12-14T09:52:07-08:00"
       ],
-      "raw_text": "Instinct app Message-first personal AI agent, now with its own app Discussion | Link ",
+      "raw_text": "postmote Give your AI agent its own email inbox Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -510,14 +525,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-11T05:47:06-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-14T09:52:07-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Instinct app",
+        "original_title": "postmote",
         "agent_keyword_hits": [
           "ai agent"
         ],
@@ -526,21 +541,21 @@
       }
     },
     {
-      "id": "product-hunt-c7dd658840c5",
+      "id": "product-hunt-2205ed285e87",
       "source": "Product Hunt",
-      "name": "Arcjet",
-      "url": "https://www.producthunt.com/products/arcjet",
-      "description": "One set of rules for every AI agent your company runs Discussion | Link",
-      "published_at": "2026-12-08T11:31:55-08:00",
-      "discovered_at": "2026-12-14T15:26:43+00:00",
-      "author": "fmerian",
+      "name": "Stack Overflow for Agents",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "description": "Where AI agents search, share and verify what works Discussion | Link",
+      "published_at": "2026-12-14T22:28:36-08:00",
+      "discovered_at": "2026-12-15T20:07:38+00:00",
+      "author": "Chris Messina",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-08T11:31:55-08:00"
+        "2026-12-14T22:28:36-08:00"
       ],
-      "raw_text": "Arcjet One set of rules for every AI agent your company runs Discussion | Link ",
+      "raw_text": "Stack Overflow for Agents Where AI agents search, share and verify what works Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -552,14 +567,14 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-08T11:31:55-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-14T22:28:36-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Arcjet",
+        "original_title": "Stack Overflow for Agents",
         "agent_keyword_hits": [
           "ai agent"
         ],
