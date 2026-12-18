@@ -81,6 +81,8 @@ The workflow at `.github/workflows/daily-radar.yml` runs every day at 09:00 Asia
 
 GitHub provides `GITHUB_TOKEN` automatically. The workflow runs tests, refreshes the radar, commits the public outputs, and deploys `docs/` to GitHub Pages.
 
+The scan and publishing jobs are separate. If only `publish` fails, use **Re-run failed jobs** within three days to reuse the existing Pages artifact without repeating the scan. If that artifact has expired, start a new run on `main`. An empty scan is not published, so the last working dashboard remains available.
+
 ## Responsible interpretation
 
 The score is a prioritization aid, not a prediction of future success. Early public signals are noisy and can be manipulated. High-scoring candidates still require a human to verify the company, team, model stack, commercial status, contact path, and legal/compliance considerations before CRM creation or outreach.

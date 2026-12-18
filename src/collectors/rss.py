@@ -44,30 +44,37 @@ def _candidate_from_entry(
     )
 
 
-def collect_producthunt(config: dict[str, Any]) -> list[Candidate]:
-    source_config = config["sources"]["producthunt"]
+def collect_feeds(
+    config: dict[str, Any], source_key: str, source_name: str, content_kind: str, limit: int
+) -> tuple[list[Candidate], list[str]]:
+    source_config = config["sources"][source_key]
     if not source_config.get("enabled", True):
-        return []
+        return [], []
+
     candidates: list[Candidate] = []
+    warnings: list[str] = []
     for feed_url in source_config.get("feeds", []):
-        parsed = _read_feed(feed_url)
-        candidates.extend(
-            _candidate_from_entry(entry, "Product Hunt", feed_url, "product_launch")
-            for entry in parsed.entries[:40]
-        )
-    return candidates
+        try:
+            parsed = _read_feed(feed_url)
+            if parsed.bozo and not parsed.entries:
+                raise ValueError("No entries in malformed feed")
+            title = source_name
+            if content_kind == "news":
+                title = clean_text(parsed.feed.get("title")) or "AI News"
+            entries = [
+                _candidate_from_entry(entry, title, feed_url, content_kind)
+                for entry in parsed.entries[:limit]
+            ]
+        except (requests.RequestException, ValueError) as exc:
+            warnings.append(f"{source_name} ({feed_url}): {type(exc).__name__}: {exc}")
+            continue
+        candidates.extend(entries)
+    return candidates, warnings
 
 
-def collect_news(config: dict[str, Any]) -> list[Candidate]:
-    source_config = config["sources"]["news"]
-    if not source_config.get("enabled", True):
-        return []
-    candidates: list[Candidate] = []
-    for feed_url in source_config.get("feeds", []):
-        parsed = _read_feed(feed_url)
-        feed_title = clean_text(parsed.feed.get("title")) or "AI News"
-        candidates.extend(
-            _candidate_from_entry(entry, feed_title, feed_url, "news")
-            for entry in parsed.entries[:50]
-        )
-    return candidates
+def collect_producthunt(config: dict[str, Any]) -> tuple[list[Candidate], list[str]]:
+    return collect_feeds(config, "producthunt", "Product Hunt", "product_launch", 40)
+
+
+def collect_news(config: dict[str, Any]) -> tuple[list[Candidate], list[str]]:
+    return collect_feeds(config, "news", "AI news RSS", "news", 50)

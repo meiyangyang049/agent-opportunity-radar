@@ -6,7 +6,7 @@ import re
 from collections import Counter
 from typing import Any
 
-from openai import OpenAI
+from openai import OpenAI, RateLimitError
 
 from src.models import Candidate
 
@@ -78,6 +78,26 @@ def _apply_result(candidate: Candidate, result: dict[str, Any], model: str) -> N
     candidate.scoring_mode = f"规则预评分 + {model}判断"
 
 
+_SAFE_RATE_LIMIT_TYPES = {
+    "exceeded_current_quota_error",
+    "rate_limit_reached_error",
+    "engine_overloaded_error",
+    "insufficient_quota",
+}
+
+
+def _error_label(exc: Exception) -> str:
+    # Keep only known provider codes; notices are published on the public site.
+    if isinstance(exc, RateLimitError) and isinstance(exc.body, dict):
+        details = exc.body.get("error", exc.body)
+        if isinstance(details, dict):
+            for key in ("type", "code"):
+                value = details.get(key)
+                if isinstance(value, str) and value in _SAFE_RATE_LIMIT_TYPES:
+                    return f"RateLimitError ({value})"
+    return type(exc).__name__
+
+
 def apply_kimi_scores(
     candidates: list[Candidate], config: dict[str, Any]
 ) -> tuple[list[Candidate], str | None]:
@@ -142,7 +162,8 @@ def apply_kimi_scores(
                 except (TypeError, ValueError):
                     errors.append(f"{candidate.name}: InvalidResultError")
         except Exception as exc:
-            errors.extend(f"{candidate.name}: {type(exc).__name__}" for candidate in batch)
+            label = _error_label(exc)
+            errors.extend(f"{candidate.name}: {label}" for candidate in batch)
 
     candidates.sort(key=lambda candidate: candidate.score, reverse=True)
     if errors:

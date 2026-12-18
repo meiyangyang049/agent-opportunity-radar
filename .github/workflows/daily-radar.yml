@@ -12,21 +12,18 @@ on:
     # 09:00 Asia/Shanghai. GitHub cron uses UTC.
     - cron: "0 1 * * *"
 
-permissions:
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: agent-radar
   cancel-in-progress: false
 
 jobs:
-  scan-and-publish:
+  scan:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    timeout-minutes: 15
+    permissions:
+      contents: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -54,7 +51,21 @@ jobs:
             python -m src.main
           fi
 
+      - name: Verify dashboard output
+        run: |
+          python - <<'PYTHON'
+          import json
+          from pathlib import Path
+
+          payload = json.loads(Path("data/candidates.json").read_text())
+          if not payload.get("candidates"):
+              raise SystemExit("Empty shortlist; keeping the last published dashboard.")
+          if 'id="radar-data"' not in Path("docs/index.html").read_text():
+              raise SystemExit("Missing dashboard data; keeping the last published dashboard.")
+          PYTHON
+
       - name: Save updated radar history
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "agent-radar-bot"
           git config user.email "agent-radar-bot@users.noreply.github.com"
@@ -66,15 +77,48 @@ jobs:
             git push
           fi
 
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-
       - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: docs
+          retention-days: 3
+
+  publish:
+    needs: scan
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Wait for uploaded Pages artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in {1..8}; do
+            if artifact_id=$(gh api "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts?name=github-pages" \
+                --jq '.artifacts[] | select(.name == "github-pages" and .expired == false) | .id') \
+                && [ -n "$artifact_id" ]; then
+              echo "Pages artifact is available."
+              exit 0
+            fi
+            if [ "$attempt" -lt 8 ]; then
+              echo "Pages artifact not visible yet (${attempt}/8); retrying in 10s."
+              sleep 10
+            fi
+          done
+          echo "::error::Pages artifact is unavailable. Re-run the publish job; if the artifact has expired, re-run the workflow."
+          exit 1
 
       - name: Deploy Pages
         id: deployment
         uses: actions/deploy-pages@v4
-
