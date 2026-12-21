@@ -1174,3 +1174,13 @@ run_at,id,name,source,score,opportunity_type,recommended_action,metric_name,metr
 2026-12-20T05:59:28+00:00,product-hunt-6d572a2d1161,Agentrail,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-20T05:59:28+00:00,product-hunt-18fa12f987a8,Sprocket,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2026-12-20T05:59:28+00:00,product-hunt-ed09f0d86108,Perplexity for Engineering,Product Hunt,25.8,Manus型,暂不跟进,none,0.0
+2026-12-21T07:01:35+00:00,github-4c3a4f97ef0c,huizhi-ai/AI-IAM,GitHub,70.7,OpenClaw型,持续观察,stars,896.0
+2026-12-21T07:01:35+00:00,github-72ea24bc359a,rustyardorg/rustyard,GitHub,67.5,OpenClaw型,持续观察,stars,926.0
+2026-12-21T07:01:35+00:00,github-983c9c642d8a,Bndrwe/bob,GitHub,66.3,OpenClaw型,持续观察,stars,2538.0
+2026-12-21T07:01:35+00:00,github-2dd9b85e2bdd,Sudhendra/pretrain-index,GitHub,64.7,OpenClaw型,持续观察,stars,1247.0
+2026-12-21T07:01:35+00:00,github-cda288ecc8a7,nexu-io/opentv,GitHub,64.1,OpenClaw型,持续观察,stars,1866.0
+2026-12-21T07:01:35+00:00,github-bdfa52e0e6c4,A7s-AI/a7s-builder,GitHub,64.0,OpenClaw型,持续观察,stars,720.0
+2026-12-21T07:01:35+00:00,hackernews-46d863bbbf91,Show HN: Allowance – Claude Code and Codex limits without touching credentials,Hacker News,30.1,Manus型,暂不跟进,points,1.0
+2026-12-21T07:01:35+00:00,product-hunt-d32689ea2196,Hue,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-21T07:01:35+00:00,product-hunt-de8dc75dd9e9,Tarry,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2026-12-21T07:01:35+00:00,product-hunt-6d572a2d1161,Agentrail,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
