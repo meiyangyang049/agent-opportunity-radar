@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-22T07:26:39+00:00",
-    "generated_at_display": "2026-12-22 15:26 CST",
+    "generated_at": "2026-12-23T06:58:45+00:00",
+    "generated_at_display": "2026-12-23 14:58 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,17 +16,17 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError (exceeded_current_quota_error)×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 52,
+    "candidate_pool_size": 54,
     "pool_by_source": {
-      "GitHub": 16,
-      "Hacker News": 21,
-      "AI News & Artificial Intelligence | TechCrunch": 3,
-      "Product Hunt": 12
+      "GitHub": 13,
+      "Hacker News": 24,
+      "AI News & Artificial Intelligence | TechCrunch": 7,
+      "Product Hunt": 10
     },
     "pool_by_type": {
-      "OpenClaw型": 18,
-      "其他Agent": 21,
-      "Manus型": 13
+      "OpenClaw型": 16,
+      "其他Agent": 28,
+      "Manus型": 10
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
@@ -39,13 +39,13 @@
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "published_at": "2026-12-16T08:59:17Z",
-      "discovered_at": "2026-12-22T07:26:37+00:00",
+      "discovered_at": "2026-12-23T06:58:42+00:00",
       "author": "huizhi-ai",
       "metrics": {
-        "stars": 860,
-        "forks": 40,
-        "open_issues": 13,
-        "watchers": 860
+        "stars": 818,
+        "forks": 37,
+        "open_issues": 14,
+        "watchers": 818
       },
       "tags": [
         "ai-agent",
@@ -60,15 +60,15 @@
         "vue3"
       ],
       "evidence": [
-        "860 GitHub stars",
-        "40 forks",
+        "818 GitHub stars",
+        "37 forks",
         "Created 2026-12-16"
       ],
       "raw_text": "huizhi-ai/AI-IAM Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway) ai-agent apisix iam litellm mcp oauth2 oidc rbac spring-boot vue3",
       "opportunity_type": "OpenClaw型",
-      "score": 69.8,
+      "score": 69.1,
       "dimension_scores": {
-        "growth_speed": 96.7,
+        "growth_speed": 93.7,
         "agent_innovation": 46,
         "community_signal": 100.0,
         "api_consumption_potential": 49,
@@ -76,13 +76,13 @@
         "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "860 GitHub stars；40 forks；Created 2026-12-16",
+      "reason_to_contact_now": "818 GitHub stars；37 forks；Created 2026-12-16",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Java",
-        "updated_at": "2026-12-22T07:26:19Z",
+        "updated_at": "2026-12-23T06:34:52Z",
         "homepage": "https://github.com/huizhi-ai",
         "agent_keyword_hits": [
           "ai agent",
@@ -93,7 +93,7 @@
           "enterprise"
         ],
         "ecosystem_keyword_hits": [],
-        "metric_delta": -36.0,
+        "metric_delta": -42.0,
         "metric_velocity_per_day": 0.0
       }
     },
@@ -102,15 +102,15 @@
       "source": "GitHub",
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
-      "discovered_at": "2026-12-22T07:26:36+00:00",
+      "discovered_at": "2026-12-23T06:58:41+00:00",
       "author": "Bndrwe",
       "metrics": {
-        "stars": 2901,
-        "forks": 256,
-        "open_issues": 62,
-        "watchers": 2901
+        "stars": 3202,
+        "forks": 282,
+        "open_issues": 47,
+        "watchers": 3202
       },
       "tags": [
         "3d",
@@ -125,12 +125,12 @@
         "rendering"
       ],
       "evidence": [
-        "+363 stars since last run",
-        "2,901 GitHub stars",
-        "256 forks",
+        "+301 stars since last run",
+        "3,202 GitHub stars",
+        "282 forks",
         "Created 2026-12-18"
       ],
-      "raw_text": "Bndrwe/bob 3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies. 3d agents ai-agents cad llm-tools mcp path-tracing rattle render rendering",
+      "raw_text": "Bndrwe/bob A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. 3d agents ai-agents cad llm-tools mcp path-tracing rattle render rendering",
       "opportunity_type": "OpenClaw型",
       "score": 66.3,
       "dimension_scores": {
@@ -142,13 +142,13 @@
         "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+363 stars since last run；2,901 GitHub stars；256 forks",
+      "reason_to_contact_now": "+301 stars since last run；3,202 GitHub stars；282 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Python",
-        "updated_at": "2026-12-22T07:19:02Z",
+        "updated_at": "2026-12-23T06:57:46Z",
         "homepage": "https://github.com/bndrwe/bob/releases/latest",
         "agent_keyword_hits": [
           "ai agent",
@@ -156,8 +156,8 @@
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 363.0,
-        "metric_velocity_per_day": 356.78922460866403
+        "metric_delta": 301.0,
+        "metric_velocity_per_day": 306.94710006373487
       }
     },
     {
@@ -167,13 +167,13 @@
       "url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "published_at": "2026-12-19T21:14:14Z",
-      "discovered_at": "2026-12-22T07:26:36+00:00",
+      "discovered_at": "2026-12-23T06:58:41+00:00",
       "author": "Sudhendra",
       "metrics": {
-        "stars": 1692,
-        "forks": 452,
-        "open_issues": 1,
-        "watchers": 1692
+        "stars": 1743,
+        "forks": 461,
+        "open_issues": 2,
+        "watchers": 1743
       },
       "tags": [
         "ai-agents",
@@ -188,9 +188,9 @@
         "pretraining"
       ],
       "evidence": [
-        "+445 stars since last run",
-        "1,692 GitHub stars",
-        "452 forks",
+        "+51 stars since last run",
+        "1,743 GitHub stars",
+        "461 forks",
         "Created 2026-12-19"
       ],
       "raw_text": "Sudhendra/pretrain-index Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP ai-agents cloudflare-pages foundation-models knowledge-base llm machine-learning mcp mcp-server multimodal pretraining",
@@ -205,13 +205,13 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+445 stars since last run；1,692 GitHub stars；452 forks",
+      "reason_to_contact_now": "+51 stars since last run；1,743 GitHub stars；461 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-12-22T07:13:14Z",
+        "updated_at": "2026-12-23T06:57:56Z",
         "homepage": "https://pretrainindex.org",
         "agent_keyword_hits": [
           "mcp"
@@ -220,148 +220,8 @@
           "api"
         ],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 445.0,
-        "metric_velocity_per_day": 437.38623953403714
-      }
-    },
-    {
-      "id": "github-03c0eb942ca4",
-      "source": "GitHub",
-      "name": "walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "published_at": "2026-12-15T00:03:35Z",
-      "discovered_at": "2026-12-22T07:26:36+00:00",
-      "author": "walidboulanouar",
-      "metrics": {
-        "stars": 39042,
-        "forks": 6561,
-        "open_issues": 2374,
-        "watchers": 39042
-      },
-      "tags": [
-        "ai-agent",
-        "claude",
-        "computer-use",
-        "desktop-agent",
-        "gemini",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "open-source",
-        "openai",
-        "screen-agent",
-        "skydive-alternative",
-        "swift",
-        "swiftui",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "evidence": [
-        "+4,711 stars since last run",
-        "39,042 GitHub stars",
-        "6,561 forks",
-        "Created 2026-12-15"
-      ],
-      "raw_text": "walidboulanouar/freefall The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model. ai-agent claude computer-use desktop-agent gemini linux llm macos mcp open-source openai screen-agent skydive-alternative swift swiftui voice-assistant voice-control windows",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+4,711 stars since last run；39,042 GitHub stars；6,561 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-22T07:26:17Z",
-        "homepage": "freefall.run",
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 4711.0,
-        "metric_velocity_per_day": 2286.289466441238
-      }
-    },
-    {
-      "id": "github-dcbd115f6227",
-      "source": "GitHub",
-      "name": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "published_at": "2026-12-15T09:45:49Z",
-      "discovered_at": "2026-12-22T07:26:36+00:00",
-      "author": "lymvista",
-      "metrics": {
-        "stars": 5055,
-        "forks": 562,
-        "open_issues": 50,
-        "watchers": 5055
-      },
-      "tags": [
-        "codex",
-        "computer-use",
-        "computer-use-agent",
-        "deepseek",
-        "desktop-agent",
-        "desktop-automation",
-        "gemini-live",
-        "gui-agent",
-        "linux",
-        "macos",
-        "mcp",
-        "ollama",
-        "openai-skydive",
-        "rust",
-        "skydive",
-        "skydive-alternative",
-        "voice-control",
-        "windows"
-      ],
-      "evidence": [
-        "+950 stars since last run",
-        "5,055 GitHub stars",
-        "562 forks",
-        "Created 2026-12-15"
-      ],
-      "raw_text": "lymvista/DeskDive Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP. codex computer-use computer-use-agent deepseek desktop-agent desktop-automation gemini-live gui-agent linux macos mcp ollama openai-skydive rust skydive skydive-alternative voice-control windows",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+950 stars since last run；5,055 GitHub stars；562 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-12-22T07:23:31Z",
-        "homepage": "https://lymvista.github.io/DeskDive/",
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 950.0,
-        "metric_velocity_per_day": 461.0433014475007
+        "metric_delta": 51.0,
+        "metric_velocity_per_day": 52.007648183556405
       }
     },
     {
@@ -371,13 +231,13 @@
       "url": "https://github.com/qybaihe/skyphone",
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "published_at": "2026-12-20T16:38:28Z",
-      "discovered_at": "2026-12-22T07:26:37+00:00",
+      "discovered_at": "2026-12-23T06:58:42+00:00",
       "author": "qybaihe",
       "metrics": {
-        "stars": 540,
-        "forks": 88,
-        "open_issues": 2,
-        "watchers": 540
+        "stars": 862,
+        "forks": 135,
+        "open_issues": 8,
+        "watchers": 862
       },
       "tags": [
         "adb",
@@ -397,8 +257,9 @@
         "webrtc"
       ],
       "evidence": [
-        "540 GitHub stars",
-        "88 forks",
+        "+322 stars since last run",
+        "862 GitHub stars",
+        "135 forks",
         "Created 2026-12-20"
       ],
       "raw_text": "qybaihe/skyphone Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. adb ai-agent android chatgpt cli computer-use desktop-app ios mcp rust scrcpy skydive tauri voice-control webrtc",
@@ -413,187 +274,315 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "540 GitHub stars；88 forks；Created 2026-12-20",
+      "reason_to_contact_now": "+322 stars since last run；862 GitHub stars；135 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-22T07:26:26Z",
+        "updated_at": "2026-12-23T06:57:13Z",
         "homepage": "https://skyphone.dev",
         "agent_keyword_hits": [
           "mcp"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 322.0,
+        "metric_velocity_per_day": 328.36201402166984
       }
     },
     {
-      "id": "hackernews-dd90dd1773f2",
-      "source": "Hacker News",
-      "name": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "description": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!",
-      "published_at": "1797924088",
-      "discovered_at": "2026-12-22T07:26:39+00:00",
-      "author": "fnoef",
+      "id": "github-ffe6822a56da",
+      "source": "GitHub",
+      "name": "web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "published_at": "2026-12-17T04:27:51Z",
+      "discovered_at": "2026-12-23T06:58:43+00:00",
+      "author": "web-casa",
       "metrics": {
-        "points": 2,
-        "comments": 0
+        "stars": 1360,
+        "forks": 97,
+        "open_issues": 4,
+        "watchers": 1360
       },
-      "tags": [],
-      "evidence": [
-        "2 HN points",
-        "0 comments"
+      "tags": [
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "linux",
+        "macos",
+        "mcp",
+        "mcp-server",
+        "mygo",
+        "ollama",
+        "openai-skydive",
+        "realtime-ai",
+        "skydive",
+        "skydive-alternative",
+        "voice-assistant",
+        "voice-control",
+        "windows"
       ],
-      "raw_text": "Ask HN: Where did you move to from Claude Code For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks!",
-      "opportunity_type": "Manus型",
-      "score": 35.2,
+      "evidence": [
+        "1,360 GitHub stars",
+        "97 forks",
+        "Created 2026-12-17"
+      ],
+      "raw_text": "web-casa/divemakeup Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP. ai-agent byok computer-use computer-use-agent desktop-agent desktop-automation gemini-live linux macos mcp mcp-server mygo ollama openai-skydive realtime-ai skydive skydive-alternative voice-assistant voice-control windows",
+      "opportunity_type": "OpenClaw型",
+      "score": 62.5,
       "dimension_scores": {
-        "growth_speed": 30.8,
+        "growth_speed": 100.0,
         "agent_innovation": 35,
-        "community_signal": 39.4,
-        "api_consumption_potential": 37,
-        "commercialization": 32,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
         "kimi_strategic_fit": 39
       },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "2 HN points；0 comments；Agent signals: agentic",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "1,360 GitHub stars；97 forks；Created 2026-12-17",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51002896",
-        "agent_keyword_hits": [
-          "agentic"
-        ],
-        "commercial_keyword_hits": [
-          "subscription"
-        ],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-e0870ebf7f7a",
-      "source": "Product Hunt",
-      "name": "WhatsUp",
-      "url": "https://www.producthunt.com/products/whatsup",
-      "description": "Find the AI agent making your Mac run hot Discussion | Link",
-      "published_at": "2026-12-20T12:03:32-08:00",
-      "discovered_at": "2026-12-22T07:26:39+00:00",
-      "author": "Satyam Mishra",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-12-20T12:03:32-08:00"
-      ],
-      "raw_text": "WhatsUp Find the AI agent making your Mac run hot Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 29.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-20T12:03:32-08:00；Agent signals: ai agent",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "WhatsUp",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-a7343f4e1f12",
-      "source": "Product Hunt",
-      "name": "Elyx",
-      "url": "https://www.producthunt.com/products/elyx-2",
-      "description": "Design in your repo, by hand or with any AI agent Discussion | Link",
-      "published_at": "2026-12-17T11:05:13-08:00",
-      "discovered_at": "2026-12-22T07:26:39+00:00",
-      "author": "Chris Messina",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-12-17T11:05:13-08:00"
-      ],
-      "raw_text": "Elyx Design in your repo, by hand or with any AI agent Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 29.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-17T11:05:13-08:00；Agent signals: ai agent",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Elyx",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-4bc650b78f4c",
-      "source": "Product Hunt",
-      "name": "SEO MCP by Screpy",
-      "url": "https://www.producthunt.com/products/screpy",
-      "description": "Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex Discussion | Link",
-      "published_at": "2026-12-20T06:19:48-08:00",
-      "discovered_at": "2026-12-22T07:26:39+00:00",
-      "author": "Mustafa Aydemir 🌕",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-12-20T06:19:48-08:00"
-      ],
-      "raw_text": "SEO MCP by Screpy Talk to your SEO data in ChatGPT, Claude, Cursor, and Codex Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 29.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-20T06:19:48-08:00；Agent signals: mcp",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "SEO MCP by Screpy",
+        "language": "Go",
+        "updated_at": "2026-12-23T06:46:48Z",
+        "homepage": "https://dive.makeup",
         "agent_keyword_hits": [
           "mcp"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "github-0553a6abd001",
+      "source": "GitHub",
+      "name": "JoasASantos/artex-arsenal-kit",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "published_at": "2026-12-18T00:46:49Z",
+      "discovered_at": "2026-12-23T06:58:42+00:00",
+      "author": "JoasASantos",
+      "metrics": {
+        "stars": 660,
+        "forks": 266,
+        "open_issues": 1,
+        "watchers": 660
+      },
+      "tags": [
+        "ai-redteam",
+        "artex",
+        "bugbounty",
+        "mcp",
+        "offensive-security",
+        "pentest",
+        "red-team",
+        "reverse-engineering",
+        "security-tools"
+      ],
+      "evidence": [
+        "660 GitHub stars",
+        "266 forks",
+        "Created 2026-12-18"
+      ],
+      "raw_text": "JoasASantos/artex-arsenal-kit Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux. ai-redteam artex bugbounty mcp offensive-security pentest red-team reverse-engineering security-tools",
+      "opportunity_type": "OpenClaw型",
+      "score": 61.9,
+      "dimension_scores": {
+        "growth_speed": 94.6,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 47
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "660 GitHub stars；266 forks；Created 2026-12-18",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-12-23T06:50:41Z",
+        "homepage": null,
+        "agent_keyword_hits": [
+          "mcp"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "skill"
+        ]
+      }
+    },
+    {
+      "id": "product-hunt-cc63f714e0dc",
+      "source": "Product Hunt",
+      "name": "MotionUIKit",
+      "url": "https://www.producthunt.com/products/motionuikit",
+      "description": "The design engineer’s eye your AI agent never had Discussion | Link",
+      "published_at": "2026-12-17T02:20:25-08:00",
+      "discovered_at": "2026-12-23T06:58:45+00:00",
+      "author": "fmerian",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-17T02:20:25-08:00"
+      ],
+      "raw_text": "MotionUIKit The design engineer’s eye your AI agent never had Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-17T02:20:25-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "MotionUIKit",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-aaa1a6a332ce",
+      "source": "Product Hunt",
+      "name": "Muse Network by Meta",
+      "url": "https://www.producthunt.com/products/muse-by-meta",
+      "description": "Let your AI agent make plans with your friends' agents Discussion | Link",
+      "published_at": "2026-12-21T13:04:54-08:00",
+      "discovered_at": "2026-12-23T06:58:45+00:00",
+      "author": "Kshitij Mishra",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-21T13:04:54-08:00"
+      ],
+      "raw_text": "Muse Network by Meta Let your AI agent make plans with your friends' agents Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-21T13:04:54-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Muse Network by Meta",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-00c1d01a53b3",
+      "source": "Product Hunt",
+      "name": "SoterAI",
+      "url": "https://www.producthunt.com/products/soterai",
+      "description": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI Discussion | Link",
+      "published_at": "2026-12-15T22:42:48-08:00",
+      "discovered_at": "2026-12-23T06:58:45+00:00",
+      "author": "Yash Chauhan",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-15T22:42:48-08:00"
+      ],
+      "raw_text": "SoterAI Secure RAG, AI agents & workflows. Keep IDE secrets from AI Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-15T22:42:48-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "SoterAI",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-1fac5cab406a",
+      "source": "Product Hunt",
+      "name": "Abralo",
+      "url": "https://www.producthunt.com/products/abralo",
+      "description": "Build a collaborative organization of AI agents Discussion | Link",
+      "published_at": "2026-12-15T07:46:25-08:00",
+      "discovered_at": "2026-12-23T06:58:45+00:00",
+      "author": "Chris Whitehead",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-15T07:46:25-08:00"
+      ],
+      "raw_text": "Abralo Build a collaborative organization of AI agents Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-15T07:46:25-08:00；Agent signals: ai agent",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Abralo",
+        "agent_keyword_hits": [
+          "ai agent"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
