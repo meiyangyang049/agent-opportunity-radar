@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-24T07:13:26+00:00",
-    "generated_at_display": "2026-12-24 15:13 CST",
+    "generated_at": "2026-12-25T07:31:11+00:00",
+    "generated_at_display": "2026-12-25 15:31 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,16 +16,16 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError (exceeded_current_quota_error)×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 52,
+    "candidate_pool_size": 54,
     "pool_by_source": {
-      "GitHub": 13,
-      "Hacker News": 17,
-      "Product Hunt": 14,
-      "AI News & Artificial Intelligence | TechCrunch": 8
+      "GitHub": 18,
+      "Hacker News": 16,
+      "Product Hunt": 13,
+      "AI News & Artificial Intelligence | TechCrunch": 7
     },
     "pool_by_type": {
-      "OpenClaw型": 15,
-      "其他Agent": 23,
+      "OpenClaw型": 19,
+      "其他Agent": 21,
       "Manus型": 14
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
@@ -33,19 +33,157 @@
   },
   "candidates": [
     {
+      "id": "github-9e1cc64247de",
+      "source": "GitHub",
+      "name": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "published_at": "2026-12-20T12:23:43Z",
+      "discovered_at": "2026-12-25T07:31:07+00:00",
+      "author": "thom-heinrich",
+      "metrics": {
+        "stars": 802,
+        "forks": 25,
+        "open_issues": 3,
+        "watchers": 802
+      },
+      "tags": [
+        "agent-to-agent",
+        "ai-agents",
+        "capability-urls",
+        "hypermedia",
+        "llm",
+        "mcp",
+        "model-context-protocol",
+        "multi-agent",
+        "pcp",
+        "pirate-context-protocol",
+        "python",
+        "self-hosted"
+      ],
+      "evidence": [
+        "802 GitHub stars",
+        "25 forks",
+        "Created 2026-12-20"
+      ],
+      "raw_text": "thom-heinrich/piratecontextprotocol A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. agent-to-agent ai-agents capability-urls hypermedia llm mcp model-context-protocol multi-agent pcp pirate-context-protocol python self-hosted",
+      "opportunity_type": "OpenClaw型",
+      "score": 74.2,
+      "dimension_scores": {
+        "growth_speed": 98.9,
+        "agent_innovation": 57,
+        "community_signal": 100.0,
+        "api_consumption_potential": 64,
+        "commercialization": 18,
+        "kimi_strategic_fit": 67
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "802 GitHub stars；25 forks；Created 2026-12-20",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-12-25T07:10:16Z",
+        "homepage": "https://pcp.cx/",
+        "agent_keyword_hits": [
+          "ai agent",
+          "mcp",
+          "multi-agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "plugin",
+          "self-hosted"
+        ]
+      }
+    },
+    {
+      "id": "github-c213ca56a114",
+      "source": "GitHub",
+      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "description": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+      "published_at": "2026-12-22T09:24:35Z",
+      "discovered_at": "2026-12-25T07:31:05+00:00",
+      "author": "xingrui7878-crypto",
+      "metrics": {
+        "stars": 1297,
+        "forks": 164,
+        "open_issues": 0,
+        "watchers": 1297
+      },
+      "tags": [
+        "agent-harness",
+        "agent-orchestration",
+        "ai-agents",
+        "ai-desktop",
+        "ai-plugins",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "edge-ai",
+        "edge-computing",
+        "fde",
+        "forward-deployed-engineering",
+        "group-chat",
+        "mcp",
+        "multi-agent",
+        "on-premises",
+        "plugin-marketplace",
+        "plugin-sdk",
+        "private-deployment",
+        "workflow-automation"
+      ],
+      "evidence": [
+        "1,297 GitHub stars",
+        "164 forks",
+        "Created 2026-12-22"
+      ],
+      "raw_text": "xingrui7878-crypto/LokoSpace-AI-Desktop LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。 agent-harness agent-orchestration ai-agents ai-desktop ai-plugins claude-code codex deepseek-harness edge-ai edge-computing fde forward-deployed-engineering group-chat mcp multi-agent on-premises plugin-marketplace plugin-sdk private-deployment workflow-automation",
+      "opportunity_type": "OpenClaw型",
+      "score": 69.8,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 46,
+        "community_signal": 100.0,
+        "api_consumption_potential": 57,
+        "commercialization": 18,
+        "kimi_strategic_fit": 53
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "1,297 GitHub stars；164 forks；Created 2026-12-22",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "TypeScript",
+        "updated_at": "2026-12-25T07:30:31Z",
+        "homepage": "https://xingrui7878-crypto.github.io/LokoSpace-AI-Desktop/",
+        "agent_keyword_hits": [
+          "mcp",
+          "multi-agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "plugin"
+        ]
+      }
+    },
+    {
       "id": "github-983c9c642d8a",
       "source": "GitHub",
       "name": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
       "published_at": "2026-12-18T20:56:48Z",
-      "discovered_at": "2026-12-24T07:13:22+00:00",
+      "discovered_at": "2026-12-25T07:31:05+00:00",
       "author": "Bndrwe",
       "metrics": {
-        "stars": 3598,
-        "forks": 323,
-        "open_issues": 50,
-        "watchers": 3598
+        "stars": 3934,
+        "forks": 358,
+        "open_issues": 47,
+        "watchers": 3934
       },
       "tags": [
         "3d",
@@ -60,12 +198,12 @@
         "rendering"
       ],
       "evidence": [
-        "+396 stars since last run",
-        "3,598 GitHub stars",
-        "323 forks",
+        "+336 stars since last run",
+        "3,934 GitHub stars",
+        "358 forks",
         "Created 2026-12-18"
       ],
-      "raw_text": "Bndrwe/bob A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies. 3d agents ai-agents cad llm-tools mcp path-tracing rattle render rendering",
+      "raw_text": "Bndrwe/bob A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies. 3d agents ai-agents cad llm-tools mcp path-tracing rattle render rendering",
       "opportunity_type": "OpenClaw型",
       "score": 66.3,
       "dimension_scores": {
@@ -77,13 +215,13 @@
         "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+396 stars since last run；3,598 GitHub stars；323 forks",
+      "reason_to_contact_now": "+336 stars since last run；3,934 GitHub stars；358 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Python",
-        "updated_at": "2026-12-24T07:05:51Z",
+        "updated_at": "2026-12-25T07:30:29Z",
         "homepage": "https://github.com/bndrwe/bob/releases/latest",
         "agent_keyword_hits": [
           "ai agent",
@@ -91,8 +229,8 @@
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 396.0,
-        "metric_velocity_per_day": 392.0028413973258
+        "metric_delta": 336.0,
+        "metric_velocity_per_day": 331.90876350540213
       }
     },
     {
@@ -102,13 +240,13 @@
       "url": "https://github.com/Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "published_at": "2026-12-19T21:14:14Z",
-      "discovered_at": "2026-12-24T07:13:22+00:00",
+      "discovered_at": "2026-12-25T07:31:05+00:00",
       "author": "Sudhendra",
       "metrics": {
-        "stars": 1781,
-        "forks": 470,
-        "open_issues": 3,
-        "watchers": 1781
+        "stars": 1800,
+        "forks": 472,
+        "open_issues": 2,
+        "watchers": 1800
       },
       "tags": [
         "ai-agents",
@@ -123,9 +261,9 @@
         "pretraining"
       ],
       "evidence": [
-        "+38 stars since last run",
-        "1,781 GitHub stars",
-        "470 forks",
+        "+19 stars since last run",
+        "1,800 GitHub stars",
+        "472 forks",
         "Created 2026-12-19"
       ],
       "raw_text": "Sudhendra/pretrain-index Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP ai-agents cloudflare-pages foundation-models knowledge-base llm machine-learning mcp mcp-server multimodal pretraining",
@@ -140,13 +278,13 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+38 stars since last run；1,781 GitHub stars；470 forks",
+      "reason_to_contact_now": "+19 stars since last run；1,800 GitHub stars；472 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-12-24T06:56:02Z",
+        "updated_at": "2026-12-25T07:07:56Z",
         "homepage": "https://pretrainindex.org",
         "agent_keyword_hits": [
           "mcp"
@@ -155,71 +293,56 @@
           "api"
         ],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 38.0,
-        "metric_velocity_per_day": 37.616434275500964
+        "metric_delta": 19.0,
+        "metric_velocity_per_day": 18.768650317269763
       }
     },
     {
-      "id": "github-0553a6abd001",
+      "id": "github-e80498a6442c",
       "source": "GitHub",
-      "name": "JoasASantos/artex-arsenal-kit",
-      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
-      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
-      "published_at": "2026-12-18T00:46:49Z",
-      "discovered_at": "2026-12-24T07:13:22+00:00",
-      "author": "JoasASantos",
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "published_at": "2026-12-24T12:09:19Z",
+      "discovered_at": "2026-12-25T07:31:05+00:00",
+      "author": "yetone",
       "metrics": {
-        "stars": 707,
-        "forks": 291,
-        "open_issues": 1,
-        "watchers": 707
+        "stars": 2781,
+        "forks": 465,
+        "open_issues": 62,
+        "watchers": 2781
       },
-      "tags": [
-        "ai-redteam",
-        "artex",
-        "bugbounty",
-        "mcp",
-        "offensive-security",
-        "pentest",
-        "red-team",
-        "reverse-engineering",
-        "security-tools"
-      ],
+      "tags": [],
       "evidence": [
-        "+47 stars since last run",
-        "707 GitHub stars",
-        "291 forks",
-        "Created 2026-12-18"
+        "2,781 GitHub stars",
+        "465 forks",
+        "Created 2026-12-24"
       ],
-      "raw_text": "JoasASantos/artex-arsenal-kit Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux. ai-redteam artex bugbounty mcp offensive-security pentest red-team reverse-engineering security-tools",
+      "raw_text": "yetone/alma AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android ",
       "opportunity_type": "OpenClaw型",
-      "score": 63.2,
+      "score": 62.5,
       "dimension_scores": {
-        "growth_speed": 99.5,
+        "growth_speed": 100.0,
         "agent_innovation": 35,
         "community_signal": 100.0,
         "api_consumption_potential": 32,
         "commercialization": 18,
-        "kimi_strategic_fit": 47
+        "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+47 stars since last run；707 GitHub stars；291 forks",
+      "reason_to_contact_now": "2,781 GitHub stars；465 forks；Created 2026-12-24",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-24T07:11:09Z",
-        "homepage": null,
+        "language": "Go",
+        "updated_at": "2026-12-25T07:31:00Z",
+        "homepage": "https://alma.now",
         "agent_keyword_hits": [
-          "mcp"
+          "ai agent"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "skill"
-        ],
-        "metric_delta": 47.0,
-        "metric_velocity_per_day": 46.52558976180383
+        "ecosystem_keyword_hits": []
       }
     },
     {
@@ -229,13 +352,13 @@
       "url": "https://github.com/qybaihe/skyphone",
       "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "published_at": "2026-12-20T16:38:28Z",
-      "discovered_at": "2026-12-24T07:13:22+00:00",
+      "discovered_at": "2026-12-25T07:31:05+00:00",
       "author": "qybaihe",
       "metrics": {
-        "stars": 1015,
-        "forks": 157,
-        "open_issues": 6,
-        "watchers": 1015
+        "stars": 1112,
+        "forks": 167,
+        "open_issues": 7,
+        "watchers": 1112
       },
       "tags": [
         "adb",
@@ -255,9 +378,9 @@
         "webrtc"
       ],
       "evidence": [
-        "+153 stars since last run",
-        "1,015 GitHub stars",
-        "157 forks",
+        "+97 stars since last run",
+        "1,112 GitHub stars",
+        "167 forks",
         "Created 2026-12-20"
       ],
       "raw_text": "qybaihe/skyphone Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. adb ai-agent android chatgpt cli computer-use desktop-app ios mcp rust scrcpy skydive tauri voice-control webrtc",
@@ -272,113 +395,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+153 stars since last run；1,015 GitHub stars；157 forks",
+      "reason_to_contact_now": "+97 stars since last run；1,112 GitHub stars；167 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-24T07:12:20Z",
+        "updated_at": "2026-12-25T07:29:16Z",
         "homepage": "https://skyphone.dev",
         "agent_keyword_hits": [
           "mcp"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 153.0,
-        "metric_velocity_per_day": 151.45564326714862
-      }
-    },
-    {
-      "id": "github-6e72a8907c20",
-      "source": "GitHub",
-      "name": "PycKamil/skyfall",
-      "url": "https://github.com/PycKamil/skyfall",
-      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
-      "published_at": "2026-12-19T22:45:06Z",
-      "discovered_at": "2026-12-24T07:13:22+00:00",
-      "author": "PycKamil",
-      "metrics": {
-        "stars": 2213,
-        "forks": 128,
-        "open_issues": 44,
-        "watchers": 2213
-      },
-      "tags": [],
-      "evidence": [
-        "2,213 GitHub stars",
-        "128 forks",
-        "Created 2026-12-19"
-      ],
-      "raw_text": "PycKamil/skyfall A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. ",
-      "opportunity_type": "OpenClaw型",
-      "score": 58.6,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 24,
-        "community_signal": 100.0,
-        "api_consumption_potential": 25,
-        "commercialization": 18,
-        "kimi_strategic_fit": 33
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "2,213 GitHub stars；128 forks；Created 2026-12-19",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Swift",
-        "updated_at": "2026-12-24T07:13:06Z",
-        "homepage": "https://skyfallmac.github.io/",
-        "agent_keyword_hits": [],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "github-e8b3721f8973",
-      "source": "GitHub",
-      "name": "51bodila/101-percent-of-astra-6.3",
-      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "published_at": "2026-12-17T17:43:09Z",
-      "discovered_at": "2026-12-24T07:13:22+00:00",
-      "author": "51bodila",
-      "metrics": {
-        "stars": 1564,
-        "forks": 92,
-        "open_issues": 0,
-        "watchers": 1564
-      },
-      "tags": [],
-      "evidence": [
-        "1,564 GitHub stars",
-        "92 forks",
-        "Created 2026-12-17"
-      ],
-      "raw_text": "51bodila/101-percent-of-astra-6.3 unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install ",
-      "opportunity_type": "OpenClaw型",
-      "score": 58.6,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 24,
-        "community_signal": 100.0,
-        "api_consumption_potential": 25,
-        "commercialization": 18,
-        "kimi_strategic_fit": 33
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "1,564 GitHub stars；92 forks；Created 2026-12-17",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "PowerShell",
-        "updated_at": "2026-12-24T06:48:09Z",
-        "homepage": null,
-        "agent_keyword_hits": [],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "metric_delta": 97.0,
+        "metric_velocity_per_day": 95.8188989881667
       }
     },
     {
@@ -388,7 +419,7 @@
       "url": "https://www.producthunt.com/products/perplexity-ai",
       "description": "Fast web search for AI agents, rebuilt on 100B+ documents Discussion | Link",
       "published_at": "2026-12-22T04:40:21-08:00",
-      "discovered_at": "2026-12-24T07:13:26+00:00",
+      "discovered_at": "2026-12-25T07:31:10+00:00",
       "author": "Shruti Tripathi",
       "metrics": {},
       "tags": [],
@@ -426,55 +457,13 @@
       }
     },
     {
-      "id": "product-hunt-0de07a604237",
-      "source": "Product Hunt",
-      "name": "Mistral 5",
-      "url": "https://www.producthunt.com/products/mistral-7b",
-      "description": "Open-weight frontier models for agentic and coding workloads Discussion | Link",
-      "published_at": "2026-12-21T08:03:01-08:00",
-      "discovered_at": "2026-12-24T07:13:26+00:00",
-      "author": "fmerian",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-12-21T08:03:01-08:00"
-      ],
-      "raw_text": "Mistral 5 Open-weight frontier models for agentic and coding workloads Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 29.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-21T08:03:01-08:00；Agent signals: agentic",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Mistral 5",
-        "agent_keyword_hits": [
-          "agentic"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
       "id": "product-hunt-620fbd1aa2c3",
       "source": "Product Hunt",
       "name": "Things MCP",
       "url": "https://www.producthunt.com/products/things",
       "description": "Let your AI assistant organize your to-dos in Things Discussion | Link",
       "published_at": "2026-12-22T10:59:34-08:00",
-      "discovered_at": "2026-12-24T07:13:26+00:00",
+      "discovered_at": "2026-12-25T07:31:10+00:00",
       "author": "Chris Messina",
       "metrics": {},
       "tags": [],
@@ -510,21 +499,21 @@
       }
     },
     {
-      "id": "product-hunt-5ba5abe620f3",
+      "id": "product-hunt-694a48877300",
       "source": "Product Hunt",
-      "name": "MusicXML Singer",
-      "url": "https://www.producthunt.com/products/musicxml-singer",
-      "description": "Hear every choir part sung, by you or by your AI agent Discussion | Link",
-      "published_at": "2026-12-22T02:03:41-08:00",
-      "discovered_at": "2026-12-24T07:13:26+00:00",
-      "author": "Moshe Gordon Radian (VehpuS) [he/him]",
+      "name": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "description": "Guardrails for Claude Code, Codex and AI Agents Discussion | Link",
+      "published_at": "2026-12-22T22:23:35-08:00",
+      "discovered_at": "2026-12-25T07:31:10+00:00",
+      "author": "Abenezer",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-22T02:03:41-08:00"
+        "2026-12-22T22:23:35-08:00"
       ],
-      "raw_text": "MusicXML Singer Hear every choir part sung, by you or by your AI agent Discussion | Link ",
+      "raw_text": "Lelu Guardrails for Claude Code, Codex and AI Agents Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -536,16 +525,58 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-22T02:03:41-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-22T22:23:35-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "MusicXML Singer",
+        "original_title": "Lelu",
         "agent_keyword_hits": [
           "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-bfd8e36c75b1",
+      "source": "Product Hunt",
+      "name": "edie",
+      "url": "https://www.producthunt.com/products/edie",
+      "description": "Agentic video editor. Edit videos by just describing. Discussion | Link",
+      "published_at": "2026-12-18T02:21:38-08:00",
+      "discovered_at": "2026-12-25T07:31:10+00:00",
+      "author": "Abhay Maurya",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-18T02:21:38-08:00"
+      ],
+      "raw_text": "edie Agentic video editor. Edit videos by just describing. Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-18T02:21:38-08:00；Agent signals: agentic",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "edie",
+        "agent_keyword_hits": [
+          "agentic"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
