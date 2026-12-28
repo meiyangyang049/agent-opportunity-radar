@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-27T06:57:11+00:00",
-    "generated_at_display": "2026-12-27 14:57 CST",
+    "generated_at": "2026-12-28T07:54:08+00:00",
+    "generated_at_display": "2026-12-28 15:54 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,91 +16,22 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError (exceeded_current_quota_error)×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 57,
+    "candidate_pool_size": 49,
     "pool_by_source": {
       "GitHub": 17,
-      "Hacker News": 20,
-      "Product Hunt": 13,
+      "Hacker News": 17,
+      "Product Hunt": 8,
       "AI News & Artificial Intelligence | TechCrunch": 7
     },
     "pool_by_type": {
-      "OpenClaw型": 19,
-      "其他Agent": 24,
-      "Manus型": 14
+      "OpenClaw型": 20,
+      "其他Agent": 23,
+      "Manus型": 6
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
   },
   "candidates": [
-    {
-      "id": "github-9e1cc64247de",
-      "source": "GitHub",
-      "name": "thom-heinrich/piratecontextprotocol",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
-      "published_at": "2026-12-20T12:23:43Z",
-      "discovered_at": "2026-12-27T06:57:08+00:00",
-      "author": "thom-heinrich",
-      "metrics": {
-        "stars": 1104,
-        "forks": 72,
-        "open_issues": 4,
-        "watchers": 1104
-      },
-      "tags": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "pcp",
-        "pirate-context-protocol",
-        "python",
-        "self-hosted"
-      ],
-      "evidence": [
-        "+134 stars since last run",
-        "1,104 GitHub stars",
-        "72 forks",
-        "Created 2026-12-20"
-      ],
-      "raw_text": "thom-heinrich/piratecontextprotocol A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. agent-to-agent ai-agents capability-urls hypermedia llm mcp model-context-protocol multi-agent pcp pirate-context-protocol python self-hosted",
-      "opportunity_type": "OpenClaw型",
-      "score": 74.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 57,
-        "community_signal": 100.0,
-        "api_consumption_potential": 64,
-        "commercialization": 18,
-        "kimi_strategic_fit": 67
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+134 stars since last run；1,104 GitHub stars；72 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-27T06:46:48Z",
-        "homepage": "https://pcp.cx/",
-        "agent_keyword_hits": [
-          "ai agent",
-          "mcp",
-          "multi-agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "plugin",
-          "self-hosted"
-        ],
-        "metric_delta": 134.0,
-        "metric_velocity_per_day": 134.72978634268955
-      }
-    },
     {
       "id": "github-b7d30bbc2318",
       "source": "GitHub",
@@ -108,13 +39,13 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "published_at": "2026-12-25T22:36:33Z",
-      "discovered_at": "2026-12-27T06:57:08+00:00",
+      "discovered_at": "2026-12-28T07:54:04+00:00",
       "author": "context-dot-dev",
       "metrics": {
-        "stars": 2393,
-        "forks": 156,
-        "open_issues": 62,
-        "watchers": 2393
+        "stars": 3597,
+        "forks": 251,
+        "open_issues": 178,
+        "watchers": 3597
       },
       "tags": [
         "automation",
@@ -129,8 +60,9 @@
         "web-scraping"
       ],
       "evidence": [
-        "2,393 GitHub stars",
-        "156 forks",
+        "+1,204 stars since last run",
+        "3,597 GitHub stars",
+        "251 forks",
         "Created 2026-12-25"
       ],
       "raw_text": "context-dot-dev/blood-browser A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file automation blood browser cdp headless-browser mcp playwright puppeteer selenium web-scraping",
@@ -145,13 +77,13 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "2,393 GitHub stars；156 forks；Created 2026-12-25",
+      "reason_to_contact_now": "+1,204 stars since last run；3,597 GitHub stars；251 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "JavaScript",
-        "updated_at": "2026-12-27T06:56:52Z",
+        "updated_at": "2026-12-28T07:53:31Z",
         "homepage": "https://bloodbrowser.context.dev",
         "agent_keyword_hits": [
           "mcp"
@@ -159,7 +91,60 @@
         "commercial_keyword_hits": [
           "api"
         ],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 1204.0,
+        "metric_velocity_per_day": 1158.1949964928688
+      }
+    },
+    {
+      "id": "github-e80498a6442c",
+      "source": "GitHub",
+      "name": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "published_at": "2026-12-24T12:09:19Z",
+      "discovered_at": "2026-12-28T07:54:04+00:00",
+      "author": "yetone",
+      "metrics": {
+        "stars": 7338,
+        "forks": 1131,
+        "open_issues": 662,
+        "watchers": 7338
+      },
+      "tags": [],
+      "evidence": [
+        "+1,015 stars since last run",
+        "7,338 GitHub stars",
+        "1,131 forks",
+        "Created 2026-12-24"
+      ],
+      "raw_text": "yetone/alma AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android ",
+      "opportunity_type": "OpenClaw型",
+      "score": 62.5,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 39
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "+1,015 stars since last run；7,338 GitHub stars；1,131 forks",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Go",
+        "updated_at": "2026-12-28T07:52:29Z",
+        "homepage": "https://alma.now",
+        "agent_keyword_hits": [
+          "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 1015.0,
+        "metric_velocity_per_day": 976.3853168108486
       }
     },
     {
@@ -169,13 +154,13 @@
       "url": "https://github.com/free-short74/claude-agent-sdk",
       "description": "Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orchestration, session management and streaming responses. Developers building AI agents.",
       "published_at": "2026-12-22T22:52:06Z",
-      "discovered_at": "2026-12-27T06:57:08+00:00",
+      "discovered_at": "2026-12-28T07:54:04+00:00",
       "author": "free-short74",
       "metrics": {
-        "stars": 425,
+        "stars": 440,
         "forks": 0,
         "open_issues": 0,
-        "watchers": 425
+        "watchers": 440
       },
       "tags": [
         "agent-sdk",
@@ -200,30 +185,30 @@
         "tutorial"
       ],
       "evidence": [
-        "+135 stars since last run",
-        "425 GitHub stars",
+        "+15 stars since last run",
+        "440 GitHub stars",
         "0 forks",
         "Created 2026-12-22"
       ],
       "raw_text": "free-short74/claude-agent-sdk Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orchestration, session management and streaming responses. Developers building AI agents. agent-sdk agent-sdk-basics agent-sdk-course agent-sdk-guide beginner-agent-sdk beginner-claude-agent claude claude-agent claude-agent-sdk claude-agent-sdk-desktop claude-agent-sdk-for-pc claude-agent-sdk-review claude-agent-sdk-tutorial claude-code-plugin cursor developer-tools open-agent-sdk python-sdk sdk tutorial",
       "opportunity_type": "OpenClaw型",
-      "score": 64.1,
+      "score": 61.2,
       "dimension_scores": {
-        "growth_speed": 100.0,
+        "growth_speed": 88.3,
         "agent_innovation": 46,
-        "community_signal": 84.6,
+        "community_signal": 85.0,
         "api_consumption_potential": 39,
         "commercialization": 18,
         "kimi_strategic_fit": 53
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+135 stars since last run；425 GitHub stars；0 forks",
+      "reason_to_contact_now": "+15 stars since last run；440 GitHub stars；0 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-27T06:41:34Z",
+        "updated_at": "2026-12-28T07:08:51Z",
         "homepage": "https://free-short74.github.io/claude-agent-sdk/",
         "agent_keyword_hits": [
           "agentic",
@@ -233,126 +218,8 @@
         "ecosystem_keyword_hits": [
           "plugin"
         ],
-        "metric_delta": 135.0,
-        "metric_velocity_per_day": 135.73523250942606
-      }
-    },
-    {
-      "id": "github-e80498a6442c",
-      "source": "GitHub",
-      "name": "yetone/alma",
-      "url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "published_at": "2026-12-24T12:09:19Z",
-      "discovered_at": "2026-12-27T06:57:08+00:00",
-      "author": "yetone",
-      "metrics": {
-        "stars": 6323,
-        "forks": 1007,
-        "open_issues": 349,
-        "watchers": 6323
-      },
-      "tags": [],
-      "evidence": [
-        "+903 stars since last run",
-        "6,323 GitHub stars",
-        "1,007 forks",
-        "Created 2026-12-24"
-      ],
-      "raw_text": "yetone/alma AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android ",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+903 stars since last run；6,323 GitHub stars；1,007 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Go",
-        "updated_at": "2026-12-27T06:53:00Z",
-        "homepage": "https://alma.now",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 903.0,
-        "metric_velocity_per_day": 907.9178885630498
-      }
-    },
-    {
-      "id": "github-4efc6dd91d77",
-      "source": "GitHub",
-      "name": "qybaihe/skyphone",
-      "url": "https://github.com/qybaihe/skyphone",
-      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "published_at": "2026-12-20T16:38:28Z",
-      "discovered_at": "2026-12-27T06:57:08+00:00",
-      "author": "qybaihe",
-      "metrics": {
-        "stars": 1244,
-        "forks": 188,
-        "open_issues": 14,
-        "watchers": 1244
-      },
-      "tags": [
-        "adb",
-        "ai-agent",
-        "android",
-        "chatgpt",
-        "cli",
-        "computer-use",
-        "desktop-app",
-        "ios",
-        "mcp",
-        "rust",
-        "scrcpy",
-        "skydive",
-        "tauri",
-        "voice-control",
-        "webrtc"
-      ],
-      "evidence": [
-        "+78 stars since last run",
-        "1,244 GitHub stars",
-        "188 forks",
-        "Created 2026-12-20"
-      ],
-      "raw_text": "qybaihe/skyphone Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time. adb ai-agent android chatgpt cli computer-use desktop-app ios mcp rust scrcpy skydive tauri voice-control webrtc",
-      "opportunity_type": "OpenClaw型",
-      "score": 62.5,
-      "dimension_scores": {
-        "growth_speed": 100.0,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+78 stars since last run；1,244 GitHub stars；188 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-12-27T06:43:26Z",
-        "homepage": "https://skyphone.dev",
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 78.0,
-        "metric_velocity_per_day": 78.42480100544617
+        "metric_delta": 15.0,
+        "metric_velocity_per_day": 14.429339657303181
       }
     },
     {
@@ -362,13 +229,13 @@
       "url": "https://github.com/danielwh2/dormer",
       "description": "A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS.",
       "published_at": "2026-12-23T23:44:10Z",
-      "discovered_at": "2026-12-27T06:57:09+00:00",
+      "discovered_at": "2026-12-28T07:54:05+00:00",
       "author": "danielwh2",
       "metrics": {
-        "stars": 453,
-        "forks": 23,
-        "open_issues": 0,
-        "watchers": 453
+        "stars": 474,
+        "forks": 24,
+        "open_issues": 2,
+        "watchers": 474
       },
       "tags": [
         "ai-agents",
@@ -383,15 +250,16 @@
         "webkit"
       ],
       "evidence": [
-        "453 GitHub stars",
-        "23 forks",
+        "+21 stars since last run",
+        "474 GitHub stars",
+        "24 forks",
         "Created 2026-12-23"
       ],
       "raw_text": "danielwh2/dormer A deterministic rendering engine in Rust, with WebKit views and hardware media for macOS. ai-agents apple-silicon avfoundation blood-lang browser-automation macos mcp sdk videotoolbox webkit",
       "opportunity_type": "OpenClaw型",
-      "score": 61.5,
+      "score": 60.6,
       "dimension_scores": {
-        "growth_speed": 95.9,
+        "growth_speed": 92.5,
         "agent_innovation": 35,
         "community_signal": 100.0,
         "api_consumption_potential": 32,
@@ -399,109 +267,131 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "453 GitHub stars；23 forks；Created 2026-12-23",
+      "reason_to_contact_now": "+21 stars since last run；474 GitHub stars；24 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-27T05:44:07Z",
+        "updated_at": "2026-12-28T06:46:07Z",
         "homepage": "https://dormer.dev",
         "agent_keyword_hits": [
           "mcp"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 21.0,
+        "metric_velocity_per_day": 20.201075520224453
       }
     },
     {
-      "id": "hackernews-2161fe6b5053",
-      "source": "Hacker News",
-      "name": "Show HN: UnitySvc – A marketplace for services too small for a subscription",
-      "url": "https://unitysvc.com/",
-      "description": "I have been building software for 20+ years, and lately I have found myself competing with a lot of \"vibe-coded\" projects and seemingly omniscient (and free) personal AI agents like Muse. Fortunately, there's still something AI agents can't do: individuals and businesses have access to information that isn't readily available to them, and can provide in-depth analysis and take actions in the real world, like a plumber squeezing you in tomorrow. For example, an AI agent can remind you to take out the trash every Monday, but it would not know that a garbage truck broke down and your pickup has been postponed. It wouldn't have access to embargoed publications or know that a neighbor is giving away a piece of furniture that you've been looking for. The question is, how can we make it economically practical for individuals and businesses to offer such small, personalized services? That question motivated me to develop https://unitysvc.com , an app platform and marketplace that makes it easier for anyone to publish, deliver, and charge for personalized services. It provides http, smtp, and s3 gateways, a compute cloud, built-in chat rooms and related billing services. One particular feature is that customers can grant apps access to their profile (location, ORCID ID, etc.), AI agent, and notification and email services so that apps can use their existing LLM resources and receive personalized notifications through Discord, ntfy.sh, etc. Customers can use multiple services with a single API key and receive a single statement, while service providers receive aggregated payouts. I wrote a tutorial that builds a trash pickup alert service https://unitysvc.com/blog/seven-ways-trash-pickup-days . It shows how a waste management company can deliver personalized alerts to HOAs, cities, or individual customers. With fewer than 10 lines of application code, a service can send alerts through each customer's preferred notification channel. At $0.01 per alert, customers pay $0.52 per year for weekly alerts, and the provider keeps 80%, about $4,160 per year at 10k customers. I'm curious whether any of you have built, or considered building, something that people would find useful but that you couldn't justify charging a subscription for. Would a platform like this make a difference?",
-      "published_at": "1798344776",
-      "discovered_at": "2026-12-27T06:57:11+00:00",
-      "author": "bpeng2000",
+      "id": "github-114f10b6c029",
+      "source": "GitHub",
+      "name": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "published_at": "2026-12-21T09:14:37Z",
+      "discovered_at": "2026-12-28T07:54:05+00:00",
+      "author": "pingdotgg",
       "metrics": {
-        "points": 2,
-        "comments": 1
+        "stars": 1673,
+        "forks": 127,
+        "open_issues": 88,
+        "watchers": 1673
       },
-      "tags": [],
-      "evidence": [
-        "2 HN points",
-        "1 comments"
+      "tags": [
+        "ai-agents",
+        "autoinstall",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "homelab",
+        "mini-pc",
+        "self-hosted",
+        "t3-code",
+        "ubuntu"
       ],
-      "raw_text": "Show HN: UnitySvc – A marketplace for services too small for a subscription I have been building software for 20+ years, and lately I have found myself competing with a lot of \"vibe-coded\" projects and seemingly omniscient (and free) personal AI agents like Muse. Fortunately, there's still something AI agents can't do: individuals and businesses have access to information that isn't readily available to them, and can provide in-depth analysis and take actions in the real world, like a plumber squeezing you in tomorrow. For example, an AI agent can remind you to take out the trash every Monday, but it would not know that a garbage truck broke down and your pickup has been postponed. It wouldn't have access to embargoed publications or know that a neighbor is giving away a piece of furniture that you've been looking for. The question is, how can we make it economically practical for individuals and businesses to offer such small, personalized services? That question motivated me to develop https://unitysvc.com , an app platform and marketplace that makes it easier for anyone to publish, deliver, and charge for personalized services. It provides http, smtp, and s3 gateways, a compute cloud, built-in chat rooms and related billing services. One particular feature is that customers can grant apps access to their profile (location, ORCID ID, etc.), AI agent, and notification and email services so that apps can use their existing LLM resources and receive personalized notifications through Discord, ntfy.sh, etc. Customers can use multiple services with a single API key and receive a single statement, while service providers receive aggregated payouts. I wrote a tutorial that builds a trash pickup alert service https://unitysvc.com/blog/seven-ways-trash-pickup-days . It shows how a waste management company can deliver personalized alerts to HOAs, cities, or individual customers. With fewer than 10 lines of application code, a service can send alerts through each customer's preferred notification channel. At $0.01 per alert, customers pay $0.52 per year for weekly alerts, and the provider keeps 80%, about $4,160 per year at 10k customers. I'm curious whether any of you have built, or considered building, something that people would find useful but that you couldn't justify charging a subscription for. Would a platform like this make a difference?",
-      "opportunity_type": "Manus型",
-      "score": 40.6,
-      "dimension_scores": {
-        "growth_speed": 30.8,
-        "agent_innovation": 35,
-        "community_signal": 45.0,
-        "api_consumption_potential": 47,
-        "commercialization": 60,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "2 HN points；1 comments；Agent signals: ai agent",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51070240",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [
-          "api",
-          "customer",
-          "subscription"
-        ],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "hackernews-8d7199f2830a",
-      "source": "Hacker News",
-      "name": "Show HN: StartScreen – share your vibe coded games",
-      "url": "https://startscreen.gg/",
-      "description": "My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6) However, none of us are playing each other's games because publishing a game is still too much of a hassle. No more: point your coding agent to StartScreen's llms.txt and it will publish your game for you WITHOUT YOU HAVING TO DO ANYTHING! (client and client + server games! Rust/Golang/Node.js server? With DB? No problem at all!) Creators: earn money with your vibe coded games, get a fair rev share of the player's subscription and use it to fund more coding and asset subs to keep developing your games! Players: explore an infinite collection (soon TM) of awesome games on a fixed subscription (4.99 or 9.99/month) or play any of the free games without a sub! Note: this is a labor of love side project next to my day job, the subs are a way to give creatives a way to build out their games without having to subsidize it themselves and the costs cover server costs of hosting the free games. For players it is a way to discover the universe of awesome creativity unlocked through AI game development.",
-      "published_at": "1798330068",
-      "discovered_at": "2026-12-27T06:57:11+00:00",
-      "author": "ricklamers",
-      "metrics": {
-        "points": 3,
-        "comments": 0
-      },
-      "tags": [],
       "evidence": [
-        "3 HN points",
-        "0 comments"
+        "+771 stars since last run",
+        "1,673 GitHub stars",
+        "127 forks",
+        "Created 2026-12-21"
       ],
-      "raw_text": "Show HN: StartScreen – share your vibe coded games My friends and I are having a blast building games on the side with the incredible new models (6.3 Astra, Neon, Opus 5.6) However, none of us are playing each other's games because publishing a game is still too much of a hassle. No more: point your coding agent to StartScreen's llms.txt and it will publish your game for you WITHOUT YOU HAVING TO DO ANYTHING! (client and client + server games! Rust/Golang/Node.js server? With DB? No problem at all!) Creators: earn money with your vibe coded games, get a fair rev share of the player's subscription and use it to fund more coding and asset subs to keep developing your games! Players: explore an infinite collection (soon TM) of awesome games on a fixed subscription (4.99 or 9.99/month) or play any of the free games without a sub! Note: this is a labor of love side project next to my day job, the subs are a way to give creatives a way to build out their games without having to subsidize it themselves and the costs cover server costs of hosting the free games. For players it is a way to discover the universe of awesome creativity unlocked through AI game development.",
-      "opportunity_type": "Manus型",
-      "score": 32.7,
+      "raw_text": "pingdotgg/t3os An OS for your agents. Pretty sloppy. Early alpha. Be careful. ai-agents autoinstall claude-code codex computer-use homelab mini-pc self-hosted t3-code ubuntu",
+      "opportunity_type": "OpenClaw型",
+      "score": 59.4,
       "dimension_scores": {
-        "growth_speed": 33.1,
+        "growth_speed": 100.0,
         "agent_innovation": 24,
-        "community_signal": 43.3,
-        "api_consumption_potential": 30,
-        "commercialization": 32,
-        "kimi_strategic_fit": 33
+        "community_signal": 100.0,
+        "api_consumption_potential": 25,
+        "commercialization": 18,
+        "kimi_strategic_fit": 41
       },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "3 HN points；0 comments",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "+771 stars since last run；1,673 GitHub stars；127 forks",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51068497",
+        "language": "Python",
+        "updated_at": "2026-12-28T07:38:34Z",
+        "homepage": "https://t3os.dev",
         "agent_keyword_hits": [],
-        "commercial_keyword_hits": [
-          "subscription"
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "self-hosted"
         ],
-        "ecosystem_keyword_hits": []
+        "metric_delta": 771.0,
+        "metric_velocity_per_day": 379.0314596384617
+      }
+    },
+    {
+      "id": "github-2fd3aafa14c4",
+      "source": "GitHub",
+      "name": "gwevans/skills",
+      "url": "https://github.com/gwevans/skills",
+      "description": "Skills for coding agents",
+      "published_at": "2026-12-22T23:08:52Z",
+      "discovered_at": "2026-12-28T07:54:04+00:00",
+      "author": "gwevans",
+      "metrics": {
+        "stars": 806,
+        "forks": 31,
+        "open_issues": 3,
+        "watchers": 806
+      },
+      "tags": [],
+      "evidence": [
+        "806 GitHub stars",
+        "31 forks",
+        "Created 2026-12-22"
+      ],
+      "raw_text": "gwevans/skills Skills for coding agents ",
+      "opportunity_type": "OpenClaw型",
+      "score": 58.8,
+      "dimension_scores": {
+        "growth_speed": 97.3,
+        "agent_innovation": 24,
+        "community_signal": 100.0,
+        "api_consumption_potential": 25,
+        "commercialization": 18,
+        "kimi_strategic_fit": 41
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "806 GitHub stars；31 forks；Created 2026-12-22",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": null,
+        "updated_at": "2026-12-28T07:44:08Z",
+        "homepage": null,
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "skill"
+        ]
       }
     },
     {
@@ -511,7 +401,7 @@
       "url": "https://www.producthunt.com/products/vercel",
       "description": "Persistent file storage for AI agents without a sandbox Discussion | Link",
       "published_at": "2026-12-24T08:22:47-08:00",
-      "discovered_at": "2026-12-27T06:57:11+00:00",
+      "discovered_at": "2026-12-28T07:54:08+00:00",
       "author": "Shivam👾",
       "metrics": {},
       "tags": [],
@@ -553,7 +443,7 @@
       "url": "https://www.producthunt.com/products/airgen",
       "description": "Self-improving AI agent teams in your own cloud Discussion | Link",
       "published_at": "2026-12-23T02:49:38-08:00",
-      "discovered_at": "2026-12-27T06:57:11+00:00",
+      "discovered_at": "2026-12-28T07:54:08+00:00",
       "author": "Aakash Bhadana",
       "metrics": {},
       "tags": [],
@@ -584,6 +474,88 @@
         "agent_keyword_hits": [
           "ai agent"
         ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-4a528c2985a1",
+      "source": "Product Hunt",
+      "name": "Google Stitch Skills",
+      "url": "https://www.producthunt.com/products/stitch-by-google",
+      "description": "Give AI coding agents the power of Google Stitch Discussion | Link",
+      "published_at": "2026-12-25T11:48:52-08:00",
+      "discovered_at": "2026-12-28T07:54:08+00:00",
+      "author": "Shivam👾",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-25T11:48:52-08:00"
+      ],
+      "raw_text": "Google Stitch Skills Give AI coding agents the power of Google Stitch Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 26.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 24,
+        "community_signal": 18.0,
+        "api_consumption_potential": 25,
+        "commercialization": 36,
+        "kimi_strategic_fit": 33
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-25T11:48:52-08:00",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Google Stitch Skills",
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "skill"
+        ]
+      }
+    },
+    {
+      "id": "product-hunt-f4f284add59a",
+      "source": "Product Hunt",
+      "name": "SolidCraft",
+      "url": "https://www.producthunt.com/products/solidcraft",
+      "description": "Open-source 3D CAD for you and your coding agent Discussion | Link",
+      "published_at": "2026-12-24T20:18:39-08:00",
+      "discovered_at": "2026-12-28T07:54:08+00:00",
+      "author": "Zac Zuo",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-24T20:18:39-08:00"
+      ],
+      "raw_text": "SolidCraft Open-source 3D CAD for you and your coding agent Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 25.8,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 24,
+        "community_signal": 18.0,
+        "api_consumption_potential": 25,
+        "commercialization": 36,
+        "kimi_strategic_fit": 25
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-24T20:18:39-08:00",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "SolidCraft",
+        "agent_keyword_hits": [],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
       }
