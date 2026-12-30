@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2026-12-29T07:59:02+00:00",
-    "generated_at_display": "2026-12-29 15:59 CST",
+    "generated_at": "2026-12-30T07:45:42+00:00",
+    "generated_at_display": "2026-12-30 15:45 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,22 +16,89 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError (exceeded_current_quota_error)×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 47,
+    "candidate_pool_size": 41,
     "pool_by_source": {
-      "GitHub": 18,
+      "GitHub": 16,
       "Hacker News": 16,
-      "Product Hunt": 7,
-      "AI News & Artificial Intelligence | TechCrunch": 6
+      "Product Hunt": 6,
+      "AI News & Artificial Intelligence | TechCrunch": 3
     },
     "pool_by_type": {
-      "OpenClaw型": 26,
-      "其他Agent": 15,
-      "Manus型": 6
+      "OpenClaw型": 18,
+      "其他Agent": 18,
+      "Manus型": 5
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
   },
   "candidates": [
+    {
+      "id": "github-160e4526dea5",
+      "source": "GitHub",
+      "name": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "published_at": "2026-12-29T09:47:29Z",
+      "discovered_at": "2026-12-30T07:45:38+00:00",
+      "author": "andrew-babo",
+      "metrics": {
+        "stars": 2097,
+        "forks": 53,
+        "open_issues": 0,
+        "watchers": 2097
+      },
+      "tags": [
+        "ai-agents",
+        "chatgpt",
+        "claude",
+        "cursor",
+        "desktop-app",
+        "electron",
+        "google-flow",
+        "image-generation",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "rest-api",
+        "veo",
+        "video-generation",
+        "windows"
+      ],
+      "evidence": [
+        "2,097 GitHub stars",
+        "53 forks",
+        "Created 2026-12-29"
+      ],
+      "raw_text": "andrew-babo/gflow4ai GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. ai-agents chatgpt claude cursor desktop-app electron google-flow image-generation mcp mcp-server open-source rest-api veo video-generation windows",
+      "opportunity_type": "OpenClaw型",
+      "score": 68.5,
+      "dimension_scores": {
+        "growth_speed": 100.0,
+        "agent_innovation": 46,
+        "community_signal": 100.0,
+        "api_consumption_potential": 44,
+        "commercialization": 32,
+        "kimi_strategic_fit": 45
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "2,097 GitHub stars；53 forks；Created 2026-12-29",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "TypeScript",
+        "updated_at": "2026-12-30T07:45:08Z",
+        "homepage": "https://gflow4ai.andrewbabo.com",
+        "agent_keyword_hits": [
+          "ai agent",
+          "mcp"
+        ],
+        "commercial_keyword_hits": [
+          "api"
+        ],
+        "ecosystem_keyword_hits": []
+      }
+    },
     {
       "id": "github-d76d6eebd15b",
       "source": "GitHub",
@@ -39,13 +106,13 @@
       "url": "https://github.com/AliSharjeell/BUADive",
       "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "published_at": "2026-12-25T15:26:17Z",
-      "discovered_at": "2026-12-29T07:58:59+00:00",
+      "discovered_at": "2026-12-30T07:45:38+00:00",
       "author": "AliSharjeell",
       "metrics": {
-        "stars": 722,
-        "forks": 113,
-        "open_issues": 12,
-        "watchers": 722
+        "stars": 1094,
+        "forks": 173,
+        "open_issues": 26,
+        "watchers": 1094
       },
       "tags": [
         "ai-agent",
@@ -60,8 +127,9 @@
         "windows"
       ],
       "evidence": [
-        "722 GitHub stars",
-        "113 forks",
+        "+372 stars since last run",
+        "1,094 GitHub stars",
+        "173 forks",
         "Created 2026-12-25"
       ],
       "raw_text": "AliSharjeell/BUADive Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task ai-agent computer-use computer-vision desktop-automation local-first rust speech-recognition ui-automation voice-control windows",
@@ -76,19 +144,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "722 GitHub stars；113 forks；Created 2026-12-25",
+      "reason_to_contact_now": "+372 stars since last run；1,094 GitHub stars；173 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Rust",
-        "updated_at": "2026-12-29T07:57:34Z",
+        "updated_at": "2026-12-30T07:45:33Z",
         "homepage": "",
         "agent_keyword_hits": [
           "computer use"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 372.0,
+        "metric_velocity_per_day": 375.4766355140187
       }
     },
     {
@@ -98,13 +168,13 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "published_at": "2026-12-25T22:36:33Z",
-      "discovered_at": "2026-12-29T07:58:57+00:00",
+      "discovered_at": "2026-12-30T07:45:38+00:00",
       "author": "context-dot-dev",
       "metrics": {
-        "stars": 4482,
-        "forks": 317,
-        "open_issues": 312,
-        "watchers": 4482
+        "stars": 5121,
+        "forks": 385,
+        "open_issues": 405,
+        "watchers": 5121
       },
       "tags": [
         "automation",
@@ -119,9 +189,9 @@
         "web-scraping"
       ],
       "evidence": [
-        "+885 stars since last run",
-        "4,482 GitHub stars",
-        "317 forks",
+        "+639 stars since last run",
+        "5,121 GitHub stars",
+        "385 forks",
         "Created 2026-12-25"
       ],
       "raw_text": "context-dot-dev/blood-browser A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file automation blood browser cdp headless-browser mcp playwright puppeteer selenium web-scraping",
@@ -136,13 +206,13 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+885 stars since last run；4,482 GitHub stars；317 forks",
+      "reason_to_contact_now": "+639 stars since last run；5,121 GitHub stars；385 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "JavaScript",
-        "updated_at": "2026-12-29T07:56:58Z",
+        "updated_at": "2026-12-30T07:44:45Z",
         "homepage": "https://bloodbrowser.context.dev",
         "agent_keyword_hits": [
           "mcp"
@@ -151,83 +221,8 @@
           "api"
         ],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 885.0,
-        "metric_velocity_per_day": 881.9987542390476
-      }
-    },
-    {
-      "id": "github-282a4cd88535",
-      "source": "GitHub",
-      "name": "free-short74/claude-agent-sdk",
-      "url": "https://github.com/free-short74/claude-agent-sdk",
-      "description": "Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orchestration, session management and streaming responses. Developers building AI agents.",
-      "published_at": "2026-12-22T22:52:06Z",
-      "discovered_at": "2026-12-29T07:58:58+00:00",
-      "author": "free-short74",
-      "metrics": {
-        "stars": 479,
-        "forks": 0,
-        "open_issues": 0,
-        "watchers": 479
-      },
-      "tags": [
-        "agent-sdk",
-        "agent-sdk-basics",
-        "agent-sdk-course",
-        "agent-sdk-guide",
-        "beginner-agent-sdk",
-        "beginner-claude-agent",
-        "claude",
-        "claude-agent",
-        "claude-agent-sdk",
-        "claude-agent-sdk-desktop",
-        "claude-agent-sdk-for-pc",
-        "claude-agent-sdk-review",
-        "claude-agent-sdk-tutorial",
-        "claude-code-plugin",
-        "cursor",
-        "developer-tools",
-        "open-agent-sdk",
-        "python-sdk",
-        "sdk",
-        "tutorial"
-      ],
-      "evidence": [
-        "+39 stars since last run",
-        "479 GitHub stars",
-        "0 forks",
-        "Created 2026-12-22"
-      ],
-      "raw_text": "free-short74/claude-agent-sdk Claude Agent SDK; agentic AI development framework for building autonomous coding assistants; tool orchestration, session management and streaming responses. Developers building AI agents. agent-sdk agent-sdk-basics agent-sdk-course agent-sdk-guide beginner-agent-sdk beginner-claude-agent claude claude-agent claude-agent-sdk claude-agent-sdk-desktop claude-agent-sdk-for-pc claude-agent-sdk-review claude-agent-sdk-tutorial claude-code-plugin cursor developer-tools open-agent-sdk python-sdk sdk tutorial",
-      "opportunity_type": "OpenClaw型",
-      "score": 63.4,
-      "dimension_scores": {
-        "growth_speed": 96.3,
-        "agent_innovation": 46,
-        "community_signal": 85.9,
-        "api_consumption_potential": 39,
-        "commercialization": 18,
-        "kimi_strategic_fit": 53
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "+39 stars since last run；479 GitHub stars；0 forks",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Rust",
-        "updated_at": "2026-12-29T07:57:03Z",
-        "homepage": "https://free-short74.github.io/claude-agent-sdk/",
-        "agent_keyword_hits": [
-          "agentic",
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "plugin"
-        ],
-        "metric_delta": 39.0,
-        "metric_velocity_per_day": 38.86774171222922
+        "metric_delta": 639.0,
+        "metric_velocity_per_day": 644.9719626168225
       }
     },
     {
@@ -237,19 +232,19 @@
       "url": "https://github.com/yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "published_at": "2026-12-24T12:09:19Z",
-      "discovered_at": "2026-12-29T07:58:57+00:00",
+      "discovered_at": "2026-12-30T07:45:38+00:00",
       "author": "yetone",
       "metrics": {
-        "stars": 7872,
-        "forks": 1222,
-        "open_issues": 927,
-        "watchers": 7872
+        "stars": 8152,
+        "forks": 1299,
+        "open_issues": 1163,
+        "watchers": 8152
       },
       "tags": [],
       "evidence": [
-        "+534 stars since last run",
-        "7,872 GitHub stars",
-        "1,222 forks",
+        "+280 stars since last run",
+        "8,152 GitHub stars",
+        "1,299 forks",
         "Created 2026-12-24"
       ],
       "raw_text": "yetone/alma AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android ",
@@ -264,84 +259,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+534 stars since last run；7,872 GitHub stars；1,222 forks",
+      "reason_to_contact_now": "+280 stars since last run；8,152 GitHub stars；1,299 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Go",
-        "updated_at": "2026-12-29T07:57:32Z",
+        "updated_at": "2026-12-30T07:42:15Z",
         "homepage": "https://alma.now",
         "agent_keyword_hits": [
           "ai agent"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 534.0,
-        "metric_velocity_per_day": 532.1890788289846
-      }
-    },
-    {
-      "id": "github-615ee924a848",
-      "source": "GitHub",
-      "name": "OnlyTerp/TerpPilot",
-      "url": "https://github.com/OnlyTerp/TerpPilot",
-      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-      "published_at": "2026-12-22T22:08:04Z",
-      "discovered_at": "2026-12-29T07:58:59+00:00",
-      "author": "OnlyTerp",
-      "metrics": {
-        "stars": 679,
-        "forks": 90,
-        "open_issues": 8,
-        "watchers": 679
-      },
-      "tags": [
-        "ai-agent",
-        "chatgpt",
-        "claude",
-        "computer-use",
-        "desktop-automation",
-        "llama-cpp",
-        "lm-studio",
-        "local-llm",
-        "mcp",
-        "ollama",
-        "voice-assistant",
-        "windows"
-      ],
-      "evidence": [
-        "679 GitHub stars",
-        "90 forks",
-        "Created 2026-12-22"
-      ],
-      "raw_text": "OnlyTerp/TerpPilot Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. ai-agent chatgpt claude computer-use desktop-automation llama-cpp lm-studio local-llm mcp ollama voice-assistant windows",
-      "opportunity_type": "OpenClaw型",
-      "score": 61.3,
-      "dimension_scores": {
-        "growth_speed": 92.1,
-        "agent_innovation": 35,
-        "community_signal": 100.0,
-        "api_consumption_potential": 32,
-        "commercialization": 18,
-        "kimi_strategic_fit": 47
-      },
-      "recommended_action": "持续观察",
-      "reason_to_contact_now": "679 GitHub stars；90 forks；Created 2026-12-22",
-      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "language": "Python",
-        "updated_at": "2026-12-29T03:28:15Z",
-        "homepage": null,
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "open source"
-        ]
+        "metric_delta": 280.0,
+        "metric_velocity_per_day": 282.61682242990656
       }
     },
     {
@@ -351,13 +283,13 @@
       "url": "https://github.com/sherwinvishesh/bungee",
       "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
       "published_at": "2026-12-23T04:07:08Z",
-      "discovered_at": "2026-12-29T07:58:59+00:00",
+      "discovered_at": "2026-12-30T07:45:39+00:00",
       "author": "sherwinvishesh",
       "metrics": {
-        "stars": 697,
-        "forks": 112,
+        "stars": 783,
+        "forks": 114,
         "open_issues": 0,
-        "watchers": 697
+        "watchers": 783
       },
       "tags": [
         "accessibility",
@@ -382,15 +314,16 @@
         "voice-control"
       ],
       "evidence": [
-        "697 GitHub stars",
-        "112 forks",
+        "+86 stars since last run",
+        "783 GitHub stars",
+        "114 forks",
         "Created 2026-12-23"
       ],
       "raw_text": "sherwinvishesh/bungee The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. accessibility ai-agent ai-agents anthropic automation claude-code codex computer-use desktop-agent desktop-automation gui-agent linux llm macos mcp mcp-server model-context-protocol ollama openai voice-control",
       "opportunity_type": "OpenClaw型",
-      "score": 60.8,
+      "score": 62.5,
       "dimension_scores": {
-        "growth_speed": 93.1,
+        "growth_speed": 100.0,
         "agent_innovation": 35,
         "community_signal": 100.0,
         "api_consumption_potential": 32,
@@ -398,37 +331,97 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "697 GitHub stars；112 forks；Created 2026-12-23",
+      "reason_to_contact_now": "+86 stars since last run；783 GitHub stars；114 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2026-12-29T07:47:38Z",
+        "updated_at": "2026-12-30T07:44:16Z",
         "homepage": "https://sherwinvishesh.github.io/bungee/",
         "agent_keyword_hits": [
           "mcp"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 86.0,
+        "metric_velocity_per_day": 86.80373831775701
       }
     },
     {
-      "id": "product-hunt-0004e733f6a0",
+      "id": "github-3b505e1ff3b6",
+      "source": "GitHub",
+      "name": "frankchu91/elemental-agent-skills",
+      "url": "https://github.com/frankchu91/elemental-agent-skills",
+      "description": "The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible.",
+      "published_at": "2026-12-29T00:56:22Z",
+      "discovered_at": "2026-12-30T07:45:39+00:00",
+      "author": "frankchu91",
+      "metrics": {
+        "stars": 170,
+        "forks": 34,
+        "open_issues": 1,
+        "watchers": 170
+      },
+      "tags": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "design-principles",
+        "empirical-research",
+        "skills"
+      ],
+      "evidence": [
+        "170 GitHub stars",
+        "34 forks",
+        "Created 2026-12-29"
+      ],
+      "raw_text": "frankchu91/elemental-agent-skills The 3 elemental agent skills: design-principles, project-goals, empirical-research — one closed loop for autonomous agents. Claude Code / Codex compatible. agent-skills ai-agents claude-code codex design-principles empirical-research skills",
+      "opportunity_type": "OpenClaw型",
+      "score": 62.1,
+      "dimension_scores": {
+        "growth_speed": 95.4,
+        "agent_innovation": 35,
+        "community_signal": 100.0,
+        "api_consumption_potential": 32,
+        "commercialization": 18,
+        "kimi_strategic_fit": 47
+      },
+      "recommended_action": "持续观察",
+      "reason_to_contact_now": "170 GitHub stars；34 forks；Created 2026-12-29",
+      "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "language": "Python",
+        "updated_at": "2026-12-30T07:44:51Z",
+        "homepage": null,
+        "agent_keyword_hits": [
+          "autonomous agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": [
+          "skill"
+        ]
+      }
+    },
+    {
+      "id": "product-hunt-37028668346a",
       "source": "Product Hunt",
-      "name": "Lanes by Polylane",
-      "url": "https://www.producthunt.com/products/polylane",
-      "description": "Autonomous agents that continually improve your software Discussion | Link",
-      "published_at": "2026-12-21T13:16:29-08:00",
-      "discovered_at": "2026-12-29T07:59:01+00:00",
-      "author": "fmerian",
+      "name": "NVIDIA Open Computer Agent (NOCA)",
+      "url": "https://www.producthunt.com/products/nvidia",
+      "description": "Open-source AI agent for secure computer automation Discussion | Link",
+      "published_at": "2026-12-28T20:33:00-08:00",
+      "discovered_at": "2026-12-30T07:45:42+00:00",
+      "author": "Deepak 🏆",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-21T13:16:29-08:00"
+        "2026-12-28T20:33:00-08:00"
       ],
-      "raw_text": "Lanes by Polylane Autonomous agents that continually improve your software Discussion | Link ",
+      "raw_text": "NVIDIA Open Computer Agent (NOCA) Open-source AI agent for secure computer automation Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -440,16 +433,16 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-21T13:16:29-08:00；Agent signals: autonomous agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-28T20:33:00-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Lanes by Polylane",
+        "original_title": "NVIDIA Open Computer Agent (NOCA)",
         "agent_keyword_hits": [
-          "autonomous agent"
+          "ai agent"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
@@ -462,7 +455,7 @@
       "url": "https://www.producthunt.com/products/visiongrep",
       "description": "grep for images, built for AI agents Discussion | Link",
       "published_at": "2026-12-27T04:51:26-08:00",
-      "discovered_at": "2026-12-29T07:59:01+00:00",
+      "discovered_at": "2026-12-30T07:45:42+00:00",
       "author": "Uday",
       "metrics": {},
       "tags": [],
@@ -498,87 +491,83 @@
       }
     },
     {
-      "id": "product-hunt-617215bc4c28",
+      "id": "product-hunt-a06e1f2a8f73",
       "source": "Product Hunt",
-      "name": "Airgen",
-      "url": "https://www.producthunt.com/products/airgen",
-      "description": "Self-improving AI agent teams in your own cloud Discussion | Link",
-      "published_at": "2026-12-23T02:49:38-08:00",
-      "discovered_at": "2026-12-29T07:59:01+00:00",
-      "author": "Aakash Bhadana",
+      "name": "Stint Browser",
+      "url": "https://www.producthunt.com/products/stint",
+      "description": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link",
+      "published_at": "2026-12-28T11:52:43-08:00",
+      "discovered_at": "2026-12-30T07:45:42+00:00",
+      "author": "Vijaydeep Dhanda",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-23T02:49:38-08:00"
+        "2026-12-28T11:52:43-08:00"
       ],
-      "raw_text": "Airgen Self-improving AI agent teams in your own cloud Discussion | Link ",
+      "raw_text": "Stint Browser A headless browser in Rust for scripts, crawlers and agents Discussion | Link ",
       "opportunity_type": "Manus型",
-      "score": 29.6,
-      "dimension_scores": {
-        "growth_speed": 30.0,
-        "agent_innovation": 35,
-        "community_signal": 18.0,
-        "api_consumption_potential": 32,
-        "commercialization": 36,
-        "kimi_strategic_fit": 31
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-23T02:49:38-08:00；Agent signals: ai agent",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "feed_url": "https://www.producthunt.com/feed",
-        "content_kind": "product_launch",
-        "original_title": "Airgen",
-        "agent_keyword_hits": [
-          "ai agent"
-        ],
-        "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-4a528c2985a1",
-      "source": "Product Hunt",
-      "name": "Google Stitch Skills",
-      "url": "https://www.producthunt.com/products/stitch-by-google",
-      "description": "Give AI coding agents the power of Google Stitch Discussion | Link",
-      "published_at": "2026-12-25T11:48:52-08:00",
-      "discovered_at": "2026-12-29T07:59:01+00:00",
-      "author": "Shivam👾",
-      "metrics": {},
-      "tags": [],
-      "evidence": [
-        "Published via Product Hunt",
-        "2026-12-25T11:48:52-08:00"
-      ],
-      "raw_text": "Google Stitch Skills Give AI coding agents the power of Google Stitch Discussion | Link ",
-      "opportunity_type": "Manus型",
-      "score": 26.6,
+      "score": 25.8,
       "dimension_scores": {
         "growth_speed": 30.0,
         "agent_innovation": 24,
         "community_signal": 18.0,
         "api_consumption_potential": 25,
         "commercialization": 36,
-        "kimi_strategic_fit": 33
+        "kimi_strategic_fit": 25
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-25T11:48:52-08:00",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-28T11:52:43-08:00",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "Google Stitch Skills",
+        "original_title": "Stint Browser",
         "agent_keyword_hits": [],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [
-          "skill"
-        ]
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-982611eb8728",
+      "source": "Product Hunt",
+      "name": "Step Code",
+      "url": "https://www.producthunt.com/products/step-3-5-flash",
+      "description": "StepFun’s coding agent for long-running tasks Discussion | Link",
+      "published_at": "2026-12-28T19:06:07-08:00",
+      "discovered_at": "2026-12-30T07:45:42+00:00",
+      "author": "Zac Zuo",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-28T19:06:07-08:00"
+      ],
+      "raw_text": "Step Code StepFun’s coding agent for long-running tasks Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 25.8,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 24,
+        "community_signal": 18.0,
+        "api_consumption_potential": 25,
+        "commercialization": 36,
+        "kimi_strategic_fit": 25
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-28T19:06:07-08:00",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Step Code",
+        "agent_keyword_hits": [],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
       }
     }
   ]
