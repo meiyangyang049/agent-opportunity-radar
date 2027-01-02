@@ -1294,3 +1294,13 @@ run_at,id,name,source,score,opportunity_type,recommended_action,metric_name,metr
 2027-01-01T07:59:02+00:00,hackernews-fc1e929bb053,Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1),Hacker News,33.2,Manus型,暂不跟进,points,1.0
 2027-01-01T07:59:02+00:00,product-hunt-a160b557f260,CPM-o Desktop,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
 2027-01-01T07:59:02+00:00,product-hunt-dcec5379d571,AI USB Hub,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2027-01-02T07:38:04+00:00,github-160e4526dea5,andrew-babo/gflow4ai,GitHub,68.5,OpenClaw型,持续观察,stars,2180.0
+2027-01-02T07:38:04+00:00,github-450299a573c1,Accio-org/SkyCUA,GitHub,65.2,OpenClaw型,持续观察,stars,1310.0
+2027-01-02T07:38:04+00:00,github-fff602fe385f,7shdcd77cb-ship-it/awesome-free-ai-apis,GitHub,64.7,OpenClaw型,持续观察,stars,381.0
+2027-01-02T07:38:04+00:00,github-5fbc8b7c01bb,farrashaykar/not-just-x,GitHub,64.1,OpenClaw型,持续观察,stars,1214.0
+2027-01-02T07:38:04+00:00,github-3485020a0d6d,DeadInternetStudios/wet-pixels,GitHub,63.3,OpenClaw型,持续观察,stars,5557.0
+2027-01-02T07:38:04+00:00,github-90489f6239cf,anomalyco/bleed,GitHub,62.5,OpenClaw型,持续观察,stars,2275.0
+2027-01-02T07:38:04+00:00,product-hunt-ae08c78e72bd,Skope,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2027-01-02T07:38:04+00:00,product-hunt-8e17bee74cf6,Sturdy,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2027-01-02T07:38:04+00:00,product-hunt-dcec5379d571,AI USB Hub,Product Hunt,29.6,Manus型,暂不跟进,none,0.0
+2027-01-02T07:38:04+00:00,product-hunt-307e2fc79ec5,mindmirror,Product Hunt,25.8,Manus型,暂不跟进,none,0.0

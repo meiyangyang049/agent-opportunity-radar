@@ -1,8 +1,8 @@
 {
   "meta": {
     "project": "Agent Opportunity Radar",
-    "generated_at": "2027-01-01T07:59:02+00:00",
-    "generated_at_display": "2027-01-01 15:59 CST",
+    "generated_at": "2027-01-02T07:38:04+00:00",
+    "generated_at_display": "2027-01-02 15:38 CST",
     "mode": "公开信号实时运行",
     "sources": [
       "GitHub",
@@ -16,17 +16,17 @@
     "notices": [
       "Kimi评分部分失败（20项：RateLimitError (exceeded_current_quota_error)×20），已保留规则分数。"
     ],
-    "candidate_pool_size": 50,
+    "candidate_pool_size": 53,
     "pool_by_source": {
       "GitHub": 17,
-      "Hacker News": 21,
-      "Product Hunt": 10,
-      "AI News & Artificial Intelligence | TechCrunch": 2
+      "Hacker News": 22,
+      "Product Hunt": 13,
+      "AI News & Artificial Intelligence | TechCrunch": 1
     },
     "pool_by_type": {
-      "OpenClaw型": 19,
-      "其他Agent": 20,
-      "Manus型": 11
+      "OpenClaw型": 18,
+      "其他Agent": 23,
+      "Manus型": 12
     },
     "shortlist_policy": "Top 10；OpenClaw型/Manus型各至少4个（候选充足时）",
     "kimi_model": "kimi-k2.6"
@@ -39,13 +39,13 @@
       "url": "https://github.com/andrew-babo/gflow4ai",
       "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
       "published_at": "2026-12-29T09:47:29Z",
-      "discovered_at": "2027-01-01T07:58:57+00:00",
+      "discovered_at": "2027-01-02T07:38:00+00:00",
       "author": "andrew-babo",
       "metrics": {
-        "stars": 2164,
-        "forks": 68,
-        "open_issues": 1,
-        "watchers": 2164
+        "stars": 2180,
+        "forks": 69,
+        "open_issues": 2,
+        "watchers": 2180
       },
       "tags": [
         "ai-agents",
@@ -65,9 +65,9 @@
         "windows"
       ],
       "evidence": [
-        "+26 stars since last run",
-        "2,164 GitHub stars",
-        "68 forks",
+        "+16 stars since last run",
+        "2,180 GitHub stars",
+        "69 forks",
         "Created 2026-12-29"
       ],
       "raw_text": "andrew-babo/gflow4ai GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts. ai-agents chatgpt claude cursor desktop-app electron google-flow image-generation mcp mcp-server open-source rest-api veo video-generation windows",
@@ -82,13 +82,13 @@
         "kimi_strategic_fit": 45
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+26 stars since last run；2,164 GitHub stars；68 forks",
+      "reason_to_contact_now": "+16 stars since last run；2,180 GitHub stars；69 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "TypeScript",
-        "updated_at": "2027-01-01T07:40:43Z",
+        "updated_at": "2027-01-02T05:44:18Z",
         "homepage": "https://gflow4ai.andrewbabo.com",
         "agent_keyword_hits": [
           "ai agent",
@@ -98,44 +98,32 @@
           "api"
         ],
         "ecosystem_keyword_hits": [],
-        "metric_delta": 26.0,
-        "metric_velocity_per_day": 25.814458578963702
+        "metric_delta": 16.0,
+        "metric_velocity_per_day": 16.236405064480515
       }
     },
     {
-      "id": "github-d76d6eebd15b",
+      "id": "github-450299a573c1",
       "source": "GitHub",
-      "name": "AliSharjeell/BUADive",
-      "url": "https://github.com/AliSharjeell/BUADive",
-      "description": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "published_at": "2026-12-25T15:26:17Z",
-      "discovered_at": "2027-01-01T07:58:57+00:00",
-      "author": "AliSharjeell",
+      "name": "Accio-org/SkyCUA",
+      "url": "https://github.com/Accio-org/SkyCUA",
+      "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "published_at": "2026-12-30T15:14:54Z",
+      "discovered_at": "2027-01-02T07:38:01+00:00",
+      "author": "Accio-org",
       "metrics": {
-        "stars": 1493,
-        "forks": 232,
-        "open_issues": 31,
-        "watchers": 1493
+        "stars": 1310,
+        "forks": 84,
+        "open_issues": 21,
+        "watchers": 1310
       },
-      "tags": [
-        "ai-agent",
-        "computer-use",
-        "computer-vision",
-        "desktop-automation",
-        "local-first",
-        "rust",
-        "speech-recognition",
-        "ui-automation",
-        "voice-control",
-        "windows"
-      ],
+      "tags": [],
       "evidence": [
-        "+147 stars since last run",
-        "1,493 GitHub stars",
-        "232 forks",
-        "Created 2026-12-25"
+        "1,310 GitHub stars",
+        "84 forks",
+        "Created 2026-12-30"
       ],
-      "raw_text": "AliSharjeell/BUADive an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task ai-agent computer-use computer-vision desktop-automation local-first rust speech-recognition ui-automation voice-control windows",
+      "raw_text": "Accio-org/SkyCUA ⚡ SkyCUA | Real-time computer use — act fast, think when needed. ",
       "opportunity_type": "OpenClaw型",
       "score": 65.2,
       "dimension_scores": {
@@ -147,57 +135,58 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+147 stars since last run；1,493 GitHub stars；232 forks",
+      "reason_to_contact_now": "1,310 GitHub stars；84 forks；Created 2026-12-30",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "Rust",
-        "updated_at": "2027-01-01T07:58:38Z",
-        "homepage": "",
+        "language": "Python",
+        "updated_at": "2027-01-02T07:32:58Z",
+        "homepage": "https://accio-org.github.io/SkyCUA/",
         "agent_keyword_hits": [
           "computer use"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 147.0,
-        "metric_velocity_per_day": 145.95097735029478
+        "ecosystem_keyword_hits": []
       }
     },
     {
-      "id": "github-b7d30bbc2318",
+      "id": "github-fff602fe385f",
       "source": "GitHub",
-      "name": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "published_at": "2026-12-25T22:36:33Z",
-      "discovered_at": "2027-01-01T07:58:57+00:00",
-      "author": "context-dot-dev",
+      "name": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+      "description": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+      "published_at": "2027-01-01T09:25:23Z",
+      "discovered_at": "2027-01-02T07:38:00+00:00",
+      "author": "7shdcd77cb-ship-it",
       "metrics": {
-        "stars": 6012,
-        "forks": 489,
-        "open_issues": 291,
-        "watchers": 6012
+        "stars": 381,
+        "forks": 8,
+        "open_issues": 3,
+        "watchers": 381
       },
       "tags": [
-        "automation",
-        "blood",
-        "browser",
-        "cdp",
-        "headless-browser",
+        "ai-agents",
+        "awesome",
+        "awesome-list",
+        "claude-code",
+        "developer-tools",
+        "free-ai-api",
+        "free-apis",
+        "free-tier",
+        "llm",
         "mcp",
-        "playwright",
-        "puppeteer",
-        "selenium",
+        "openai-compatible",
+        "osint",
+        "serp-api",
         "web-scraping"
       ],
       "evidence": [
-        "+353 stars since last run",
-        "6,012 GitHub stars",
-        "489 forks",
-        "Created 2026-12-25"
+        "381 GitHub stars",
+        "8 forks",
+        "Created 2027-01-01"
       ],
-      "raw_text": "context-dot-dev/blood-browser A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file automation blood browser cdp headless-browser mcp playwright puppeteer selenium web-scraping",
+      "raw_text": "7shdcd77cb-ship-it/awesome-free-ai-apis 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack ai-agents awesome awesome-list claude-code developer-tools free-ai-api free-apis free-tier llm mcp openai-compatible osint serp-api web-scraping",
       "opportunity_type": "OpenClaw型",
       "score": 64.7,
       "dimension_scores": {
@@ -209,23 +198,21 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+353 stars since last run；6,012 GitHub stars；489 forks",
+      "reason_to_contact_now": "381 GitHub stars；8 forks；Created 2027-01-01",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
-        "language": "JavaScript",
-        "updated_at": "2027-01-01T07:47:36Z",
-        "homepage": "https://bloodbrowser.context.dev",
+        "language": "Python",
+        "updated_at": "2027-01-02T07:19:20Z",
+        "homepage": "https://7shdcd77cb-ship-it.github.io/awesome-free-ai-apis/",
         "agent_keyword_hits": [
           "mcp"
         ],
         "commercial_keyword_hits": [
           "api"
         ],
-        "ecosystem_keyword_hits": [],
-        "metric_delta": 353.0,
-        "metric_velocity_per_day": 350.4809183990072
+        "ecosystem_keyword_hits": []
       }
     },
     {
@@ -235,13 +222,13 @@
       "url": "https://github.com/farrashaykar/not-just-x",
       "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
       "published_at": "2026-12-28T07:09:24Z",
-      "discovered_at": "2027-01-01T07:58:57+00:00",
+      "discovered_at": "2027-01-02T07:38:00+00:00",
       "author": "farrashaykar",
       "metrics": {
-        "stars": 1182,
+        "stars": 1214,
         "forks": 199,
         "open_issues": 2,
-        "watchers": 1182
+        "watchers": 1214
       },
       "tags": [
         "agent-skills",
@@ -266,7 +253,8 @@
         "ux-writing"
       ],
       "evidence": [
-        "1,182 GitHub stars",
+        "+32 stars since last run",
+        "1,214 GitHub stars",
         "199 forks",
         "Created 2026-12-28"
       ],
@@ -282,13 +270,13 @@
         "kimi_strategic_fit": 55
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "1,182 GitHub stars；199 forks；Created 2026-12-28",
+      "reason_to_contact_now": "+32 stars since last run；1,214 GitHub stars；199 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "JavaScript",
-        "updated_at": "2027-01-01T07:18:14Z",
+        "updated_at": "2027-01-02T07:34:38Z",
         "homepage": "https://farrashaykar.github.io/not-just-x/",
         "agent_keyword_hits": [
           "mcp"
@@ -297,7 +285,9 @@
         "ecosystem_keyword_hits": [
           "plugin",
           "skill"
-        ]
+        ],
+        "metric_delta": 32.0,
+        "metric_velocity_per_day": 32.47281012896103
       }
     },
     {
@@ -307,13 +297,13 @@
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "published_at": "2026-12-30T17:21:59Z",
-      "discovered_at": "2027-01-01T07:58:57+00:00",
+      "discovered_at": "2027-01-02T07:38:00+00:00",
       "author": "DeadInternetStudios",
       "metrics": {
-        "stars": 4325,
-        "forks": 236,
-        "open_issues": 2,
-        "watchers": 4325
+        "stars": 5557,
+        "forks": 281,
+        "open_issues": 4,
+        "watchers": 5557
       },
       "tags": [
         "2d-graphics",
@@ -338,9 +328,9 @@
         "weather-effects"
       ],
       "evidence": [
-        "+1,508 stars since last run",
-        "4,325 GitHub stars",
-        "236 forks",
+        "+1,232 stars since last run",
+        "5,557 GitHub stars",
+        "281 forks",
         "Created 2026-12-30"
       ],
       "raw_text": "DeadInternetStudios/wet-pixels Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. 2d-graphics agent-skills ai-agents aseprite claude-code codex dynamic-lighting game-art game-development gamedev godot godot4 normal-mapping pillow pixel-art python sprite-animation sprite-sheet sprites weather-effects",
@@ -355,13 +345,13 @@
         "kimi_strategic_fit": 47
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "+1,508 stars since last run；4,325 GitHub stars；236 forks",
+      "reason_to_contact_now": "+1,232 stars since last run；5,557 GitHub stars；281 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": "Python",
-        "updated_at": "2027-01-01T07:58:43Z",
+        "updated_at": "2027-01-02T07:36:05Z",
         "homepage": null,
         "agent_keyword_hits": [
           "ai agent"
@@ -370,8 +360,8 @@
         "ecosystem_keyword_hits": [
           "skill"
         ],
-        "metric_delta": 1508.0,
-        "metric_velocity_per_day": 1497.2385975798948
+        "metric_delta": 1232.0,
+        "metric_velocity_per_day": 1250.2031899649996
       }
     },
     {
@@ -381,13 +371,13 @@
       "url": "https://github.com/anomalyco/bleed",
       "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "published_at": "2026-12-29T14:47:44Z",
-      "discovered_at": "2027-01-01T07:58:59+00:00",
+      "discovered_at": "2027-01-02T07:38:00+00:00",
       "author": "anomalyco",
       "metrics": {
-        "stars": 1279,
-        "forks": 73,
-        "open_issues": 12,
-        "watchers": 1279
+        "stars": 2275,
+        "forks": 126,
+        "open_issues": 24,
+        "watchers": 2275
       },
       "tags": [
         "blood",
@@ -400,8 +390,9 @@
         "webgpu"
       ],
       "evidence": [
-        "1,279 GitHub stars",
-        "73 forks",
+        "+996 stars since last run",
+        "2,275 GitHub stars",
+        "126 forks",
         "Created 2026-12-29"
       ],
       "raw_text": "anomalyco/bleed A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account. blood design-tool graphics-editor local-first mcp photo-editor webassembly webgpu",
@@ -416,128 +407,39 @@
         "kimi_strategic_fit": 39
       },
       "recommended_action": "持续观察",
-      "reason_to_contact_now": "1,279 GitHub stars；73 forks；Created 2026-12-29",
+      "reason_to_contact_now": "+996 stars since last run；2,275 GitHub stars；126 forks",
       "commercial_summary": "开发者生态型机会，优先判断模型接入、默认Provider和联合社区合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "language": null,
-        "updated_at": "2027-01-01T07:58:06Z",
+        "updated_at": "2027-01-02T07:37:43Z",
         "homepage": "https://bleed.build",
         "agent_keyword_hits": [
           "mcp"
         ],
         "commercial_keyword_hits": [],
-        "ecosystem_keyword_hits": []
+        "ecosystem_keyword_hits": [],
+        "metric_delta": 996.0,
+        "metric_velocity_per_day": 1010.7162152639121
       }
     },
     {
-      "id": "hackernews-cd50654bb335",
-      "source": "Hacker News",
-      "name": "Ostaurus – AI intake, 50/50 checkout, and client OS for custom automations",
-      "url": "https://news.ycombinator.com/item?id=51143729",
-      "description": "Hi HN, I built Ostaurus (https://ostaurus.com), a site and client portal for scoping and delivering custom workflow automations (missed-call follow-up, speed-to-lead, lead reactivation, intake dashboards) for small service teams. Most automation agencies hide pricing behind a discovery call and run delivery across scattered spreadsheets. I wanted a single flow: Prospective clients select an industry/bottleneck or talk to an intake agent that maps scope to a bounded USD/NGN estimate. Checkout takes a 50% deposit via Paystack (with server-side verification and idempotent status checks) before unlocking calendar booking. After payment, both client and admin operate inside Ostaurus OS (/os): rolling 9-slot availability pool backed by Firestore + Google Calendar, milestone tracking, payments ledger, and access handoff. Stack: Next.js App Router, TypeScript, Firebase Auth/Firestore, Paystack, Google Calendar API, Resend (with optional SMTP fallback). Happy to answer technical questions about the Firestore security model, Paystack NGN/international card handling, or preventing stale booking collisions.",
-      "published_at": "1798786427",
-      "discovered_at": "2027-01-01T07:59:01+00:00",
-      "author": "ostaurus",
-      "metrics": {
-        "points": 1,
-        "comments": 0
-      },
-      "tags": [],
-      "evidence": [
-        "1 HN points",
-        "0 comments"
-      ],
-      "raw_text": "Ostaurus – AI intake, 50/50 checkout, and client OS for custom automations Hi HN, I built Ostaurus (https://ostaurus.com), a site and client portal for scoping and delivering custom workflow automations (missed-call follow-up, speed-to-lead, lead reactivation, intake dashboards) for small service teams. Most automation agencies hide pricing behind a discovery call and run delivery across scattered spreadsheets. I wanted a single flow: Prospective clients select an industry/bottleneck or talk to an intake agent that maps scope to a bounded USD/NGN estimate. Checkout takes a 50% deposit via Paystack (with server-side verification and idempotent status checks) before unlocking calendar booking. After payment, both client and admin operate inside Ostaurus OS (/os): rolling 9-slot availability pool backed by Firestore + Google Calendar, milestone tracking, payments ledger, and access handoff. Stack: Next.js App Router, TypeScript, Firebase Auth/Firestore, Paystack, Google Calendar API, Resend (with optional SMTP fallback). Happy to answer technical questions about the Firestore security model, Paystack NGN/international card handling, or preventing stale booking collisions.",
-      "opportunity_type": "Manus型",
-      "score": 35.3,
-      "dimension_scores": {
-        "growth_speed": 27.5,
-        "agent_innovation": 35,
-        "community_signal": 33.2,
-        "api_consumption_potential": 42,
-        "commercialization": 46,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "1 HN points；0 comments；Agent signals: workflow automation",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51143729",
-        "agent_keyword_hits": [
-          "workflow automation"
-        ],
-        "commercial_keyword_hits": [
-          "api",
-          "pricing"
-        ],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "hackernews-fc1e929bb053",
-      "source": "Hacker News",
-      "name": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
-      "url": "https://wyun100.github.io/ai-video-mcp-cookbook/posts/mcp-server-zero-auth-usd-pricing-and-video-generation-claude-cursor/",
-      "description": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1)",
-      "published_at": "1798784518",
-      "discovered_at": "2027-01-01T07:59:01+00:00",
-      "author": "wyun100",
-      "metrics": {
-        "points": 1,
-        "comments": 0
-      },
-      "tags": [],
-      "evidence": [
-        "1 HN points",
-        "0 comments"
-      ],
-      "raw_text": "Zero-Auth USD Pricing and SSRF Guardrails in an AI Video MCP Server (v0.3.1) ",
-      "opportunity_type": "Manus型",
-      "score": 33.2,
-      "dimension_scores": {
-        "growth_speed": 27.5,
-        "agent_innovation": 35,
-        "community_signal": 33.2,
-        "api_consumption_potential": 37,
-        "commercialization": 32,
-        "kimi_strategic_fit": 39
-      },
-      "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "1 HN points；0 comments；Agent signals: mcp",
-      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
-      "confidence": "medium",
-      "scoring_mode": "规则预评分",
-      "metadata": {
-        "discussion_url": "https://news.ycombinator.com/item?id=51143572",
-        "agent_keyword_hits": [
-          "mcp"
-        ],
-        "commercial_keyword_hits": [
-          "pricing"
-        ],
-        "ecosystem_keyword_hits": []
-      }
-    },
-    {
-      "id": "product-hunt-a160b557f260",
+      "id": "product-hunt-ae08c78e72bd",
       "source": "Product Hunt",
-      "name": "CPM-o Desktop",
-      "url": "https://www.producthunt.com/products/minicpm-4-0",
-      "description": "Talk to your AI agent while it works Discussion | Link",
-      "published_at": "2026-12-29T18:56:05-08:00",
-      "discovered_at": "2027-01-01T07:59:01+00:00",
-      "author": "Zac Zuo",
+      "name": "Skope",
+      "url": "https://www.producthunt.com/products/skope-4",
+      "description": "Give your AI agent taste in design Discussion | Link",
+      "published_at": "2026-12-31T00:56:40-08:00",
+      "discovered_at": "2027-01-02T07:38:04+00:00",
+      "author": "Varun",
       "metrics": {},
       "tags": [],
       "evidence": [
         "Published via Product Hunt",
-        "2026-12-29T18:56:05-08:00"
+        "2026-12-31T00:56:40-08:00"
       ],
-      "raw_text": "CPM-o Desktop Talk to your AI agent while it works Discussion | Link ",
+      "raw_text": "Skope Give your AI agent taste in design Discussion | Link ",
       "opportunity_type": "Manus型",
       "score": 29.6,
       "dimension_scores": {
@@ -549,16 +451,58 @@
         "kimi_strategic_fit": 31
       },
       "recommended_action": "暂不跟进",
-      "reason_to_contact_now": "Published via Product Hunt；2026-12-29T18:56:05-08:00；Agent signals: ai agent",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-31T00:56:40-08:00；Agent signals: ai agent",
       "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
       "confidence": "medium",
       "scoring_mode": "规则预评分",
       "metadata": {
         "feed_url": "https://www.producthunt.com/feed",
         "content_kind": "product_launch",
-        "original_title": "CPM-o Desktop",
+        "original_title": "Skope",
         "agent_keyword_hits": [
           "ai agent"
+        ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-8e17bee74cf6",
+      "source": "Product Hunt",
+      "name": "Sturdy",
+      "url": "https://www.producthunt.com/products/sturdy-2",
+      "description": "Workflow automation that doesn't crash in production Discussion | Link",
+      "published_at": "2026-12-29T07:30:03-08:00",
+      "discovered_at": "2027-01-02T07:38:04+00:00",
+      "author": "Patel Darshit",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-29T07:30:03-08:00"
+      ],
+      "raw_text": "Sturdy Workflow automation that doesn't crash in production Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 29.6,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 35,
+        "community_signal": 18.0,
+        "api_consumption_potential": 32,
+        "commercialization": 36,
+        "kimi_strategic_fit": 31
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-29T07:30:03-08:00；Agent signals: workflow automation",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "Sturdy",
+        "agent_keyword_hits": [
+          "workflow automation"
         ],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
@@ -571,7 +515,7 @@
       "url": "https://www.producthunt.com/products/ai-usb-hub",
       "description": "Let your AI agent reboot one USB device at a time Discussion | Link",
       "published_at": "2026-12-29T21:44:16-08:00",
-      "discovered_at": "2027-01-01T07:59:01+00:00",
+      "discovered_at": "2027-01-02T07:38:04+00:00",
       "author": "Gennadi",
       "metrics": {},
       "tags": [],
@@ -602,6 +546,46 @@
         "agent_keyword_hits": [
           "ai agent"
         ],
+        "commercial_keyword_hits": [],
+        "ecosystem_keyword_hits": []
+      }
+    },
+    {
+      "id": "product-hunt-307e2fc79ec5",
+      "source": "Product Hunt",
+      "name": "mindmirror",
+      "url": "https://www.producthunt.com/products/mindmirror-4",
+      "description": "A Mac notes app where your agent answers in the note Discussion | Link",
+      "published_at": "2026-12-31T10:49:02-08:00",
+      "discovered_at": "2027-01-02T07:38:04+00:00",
+      "author": "Raj Parekh",
+      "metrics": {},
+      "tags": [],
+      "evidence": [
+        "Published via Product Hunt",
+        "2026-12-31T10:49:02-08:00"
+      ],
+      "raw_text": "mindmirror A Mac notes app where your agent answers in the note Discussion | Link ",
+      "opportunity_type": "Manus型",
+      "score": 25.8,
+      "dimension_scores": {
+        "growth_speed": 30.0,
+        "agent_innovation": 24,
+        "community_signal": 18.0,
+        "api_consumption_potential": 25,
+        "commercialization": 36,
+        "kimi_strategic_fit": 25
+      },
+      "recommended_action": "暂不跟进",
+      "reason_to_contact_now": "Published via Product Hunt；2026-12-31T10:49:02-08:00",
+      "commercial_summary": "产品型机会，优先判断API调用规模、付费增长和战略客户合作空间。",
+      "confidence": "medium",
+      "scoring_mode": "规则预评分",
+      "metadata": {
+        "feed_url": "https://www.producthunt.com/feed",
+        "content_kind": "product_launch",
+        "original_title": "mindmirror",
+        "agent_keyword_hits": [],
         "commercial_keyword_hits": [],
         "ecosystem_keyword_hits": []
       }
